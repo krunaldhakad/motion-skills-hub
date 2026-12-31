@@ -1,0 +1,1217 @@
+[
+  {
+    "repo": "199-biotechnologies/motion-dev-animations-skill",
+    "slug": "199-biotechnologies__motion-dev-animations-skill",
+    "path": "/home/antigravity/motion-skills-hub/repos/199-biotechnologies__motion-dev-animations-skill",
+    "actions": [],
+    "venv": null,
+    "node_installed": false,
+    "status": "skills-ready",
+    "notes": [],
+    "seconds": 0.0
+  },
+  {
+    "repo": "Aaryan1524/Visualize",
+    "slug": "Aaryan1524__Visualize",
+    "path": "/home/antigravity/motion-skills-hub/repos/Aaryan1524__Visualize",
+    "actions": [
+      {
+        "type": "node",
+        "rel": "package.json",
+        "cmd": "sh /opt/nvm/current/bin/pnpm install",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": null,
+    "node_installed": true,
+    "status": "installed",
+    "notes": [],
+    "seconds": 13.6
+  },
+  {
+    "repo": "Aaryan6/ai-video-library",
+    "slug": "Aaryan6__ai-video-library",
+    "path": "/home/antigravity/motion-skills-hub/repos/Aaryan6__ai-video-library",
+    "actions": [
+      {
+        "type": "node",
+        "rel": "package.json",
+        "cmd": "npm install --no-audit --no-fund",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": null,
+    "node_installed": true,
+    "status": "installed",
+    "notes": [],
+    "seconds": 0.4
+  },
+  {
+    "repo": "adithya-s-k/manim_skill",
+    "slug": "adithya-s-k__manim_skill",
+    "path": "/home/antigravity/motion-skills-hub/repos/adithya-s-k__manim_skill",
+    "actions": [],
+    "venv": null,
+    "node_installed": false,
+    "status": "skills-ready",
+    "notes": [],
+    "seconds": 0.0
+  },
+  {
+    "repo": "AgriciDaniel/claude-seo",
+    "slug": "AgriciDaniel__claude-seo",
+    "path": "/home/antigravity/motion-skills-hub/repos/AgriciDaniel__claude-seo",
+    "actions": [
+      {
+        "type": "python-req",
+        "rel": "requirements.txt",
+        "rc": 0,
+        "err": ""
+      },
+      {
+        "type": "python-pkg",
+        "rel": "pyproject.toml",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": "/home/antigravity/motion-skills-hub/venvs/AgriciDaniel__claude-seo",
+    "node_installed": false,
+    "status": "installed",
+    "notes": [],
+    "seconds": 1.3
+  },
+  {
+    "repo": "airbnb/lottie-ios",
+    "slug": "airbnb__lottie-ios",
+    "path": "/home/antigravity/motion-skills-hub/repos/airbnb__lottie-ios",
+    "actions": [
+      {
+        "type": "node",
+        "rel": "package.json",
+        "cmd": "npm install --no-audit --no-fund",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": null,
+    "node_installed": true,
+    "status": "installed",
+    "notes": [
+      "iOS/SwiftUI/Xcode target: source & skills installed; native Xcode compilation requires macOS."
+    ],
+    "seconds": 0.4
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "slug": "alirezarezvani__claude-skills",
+    "path": "/home/antigravity/motion-skills-hub/repos/alirezarezvani__claude-skills",
+    "actions": [
+      {
+        "type": "python-req",
+        "rel": "requirements-dev.txt",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": "/home/antigravity/motion-skills-hub/venvs/alirezarezvani__claude-skills",
+    "node_installed": false,
+    "status": "installed",
+    "notes": [],
+    "seconds": 0.0
+  },
+  {
+    "repo": "artemnovitckii/claude-animation-skills",
+    "slug": "artemnovitckii__claude-animation-skills",
+    "path": "/home/antigravity/motion-skills-hub/repos/artemnovitckii__claude-animation-skills",
+    "actions": [
+      {
+        "type": "node",
+        "rel": "kit/package.json",
+        "cmd": "npm install --no-audit --no-fund",
+        "rc": 0,
+        "err": ""
+      },
+      {
+        "type": "asset",
+        "rel": "kit/vendor/gsap.min.js",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": null,
+    "node_installed": true,
+    "status": "installed",
+    "notes": [],
+    "seconds": 2.5
+  },
+  {
+    "repo": "astrofox-io/astrofox",
+    "slug": "astrofox-io__astrofox",
+    "path": "/home/antigravity/motion-skills-hub/repos/astrofox-io__astrofox",
+    "actions": [
+      {
+        "type": "node",
+        "rel": "package.json",
+        "cmd": "sh /opt/nvm/current/bin/pnpm install",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": null,
+    "node_installed": true,
+    "status": "installed",
+    "notes": [
+      "Electron desktop visualizer app: Node dependencies installed with ELECTRON_SKIP_BINARY_DOWNLOAD=1."
+    ],
+    "seconds": 26.6
+  },
+  {
+    "repo": "Barty-Bart/motion-graphics",
+    "slug": "Barty-Bart__motion-graphics",
+    "path": "/home/antigravity/motion-skills-hub/repos/Barty-Bart__motion-graphics",
+    "actions": [],
+    "venv": null,
+    "node_installed": false,
+    "status": "skills-ready",
+    "notes": [],
+    "seconds": 0.0
+  },
+  {
+    "repo": "bernie-g/geckolib",
+    "slug": "bernie-g__geckolib",
+    "path": "/home/antigravity/motion-skills-hub/repos/bernie-g__geckolib",
+    "actions": [],
+    "venv": null,
+    "node_installed": false,
+    "status": "source-ready",
+    "notes": [
+      "Minecraft Java mod library (Gradle): source & skills installed."
+    ],
+    "seconds": 0.0
+  },
+  {
+    "repo": "charlie947/motion-graphics-skills",
+    "slug": "charlie947__motion-graphics-skills",
+    "path": "/home/antigravity/motion-skills-hub/repos/charlie947__motion-graphics-skills",
+    "actions": [],
+    "venv": null,
+    "node_installed": false,
+    "status": "skills-ready",
+    "notes": [],
+    "seconds": 0.0
+  },
+  {
+    "repo": "Chrixtia/open-mograph",
+    "slug": "Chrixtia__open-mograph",
+    "path": "/home/antigravity/motion-skills-hub/repos/Chrixtia__open-mograph",
+    "actions": [
+      {
+        "type": "node",
+        "rel": "package.json",
+        "cmd": "npm install --no-audit --no-fund",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": null,
+    "node_installed": true,
+    "status": "installed",
+    "notes": [],
+    "seconds": 16.0
+  },
+  {
+    "repo": "codesiddhant/3d-animator-lite",
+    "slug": "codesiddhant__3d-animator-lite",
+    "path": "/home/antigravity/motion-skills-hub/repos/codesiddhant__3d-animator-lite",
+    "actions": [
+      {
+        "type": "node",
+        "rel": "skills/3d-animator-lite/package.json",
+        "cmd": "npm install --no-audit --no-fund",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": null,
+    "node_installed": true,
+    "status": "installed",
+    "notes": [],
+    "seconds": 6.0
+  },
+  {
+    "repo": "ComposioHQ/awesome-claude-skills",
+    "slug": "ComposioHQ__awesome-claude-skills",
+    "path": "/home/antigravity/motion-skills-hub/repos/ComposioHQ__awesome-claude-skills",
+    "actions": [
+      {
+        "type": "python-req",
+        "rel": "slack-gif-creator/requirements.txt",
+        "rc": 0,
+        "err": ""
+      },
+      {
+        "type": "python-req",
+        "rel": "mcp-builder/scripts/requirements.txt",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": "/home/antigravity/motion-skills-hub/venvs/ComposioHQ__awesome-claude-skills",
+    "node_installed": false,
+    "status": "installed",
+    "notes": [],
+    "seconds": 2.0
+  },
+  {
+    "repo": "ConardLi/garden-skills",
+    "slug": "ConardLi__garden-skills",
+    "path": "/home/antigravity/motion-skills-hub/repos/ConardLi__garden-skills",
+    "actions": [
+      {
+        "type": "node",
+        "rel": "package.json",
+        "cmd": "npm install --no-audit --no-fund",
+        "rc": 0,
+        "err": ""
+      },
+      {
+        "type": "node",
+        "rel": "skills/gpt-image-2/scripts/package.json",
+        "cmd": "npm install --no-audit --no-fund",
+        "rc": 0,
+        "err": ""
+      },
+      {
+        "type": "node",
+        "rel": "skills/motion-showreel/scripts/package.json",
+        "cmd": "npm install --no-audit --no-fund",
+        "rc": 0,
+        "err": ""
+      },
+      {
+        "type": "python-req",
+        "rel": "skills/sound-studio/requirements.txt",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": "/home/antigravity/motion-skills-hub/venvs/ConardLi__garden-skills",
+    "node_installed": true,
+    "status": "installed",
+    "notes": [],
+    "seconds": 3.8
+  },
+  {
+    "repo": "doorlessai/explainer-video",
+    "slug": "doorlessai__explainer-video",
+    "path": "/home/antigravity/motion-skills-hub/repos/doorlessai__explainer-video",
+    "actions": [
+      {
+        "type": "node",
+        "rel": "package.json",
+        "cmd": "npm install --no-audit --no-fund",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": null,
+    "node_installed": true,
+    "status": "installed",
+    "notes": [],
+    "seconds": 2.2
+  },
+  {
+    "repo": "doorlessai/stickman-video-director",
+    "slug": "doorlessai__stickman-video-director",
+    "path": "/home/antigravity/motion-skills-hub/repos/doorlessai__stickman-video-director",
+    "actions": [
+      {
+        "type": "node",
+        "rel": "skills/directing-stickman-videos/package.json",
+        "cmd": "npm install --no-audit --no-fund",
+        "rc": 0,
+        "err": ""
+      },
+      {
+        "type": "python-req",
+        "rel": "skills/directing-stickman-videos/scripts/requirements-b8.txt",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": "/home/antigravity/motion-skills-hub/venvs/doorlessai__stickman-video-director",
+    "node_installed": true,
+    "status": "installed",
+    "notes": [],
+    "seconds": 10.4
+  },
+  {
+    "repo": "EasyDarwin/EasyDarwin",
+    "slug": "EasyDarwin__EasyDarwin",
+    "path": "/home/antigravity/motion-skills-hub/repos/EasyDarwin__EasyDarwin",
+    "actions": [
+      {
+        "type": "node",
+        "rel": "web-src/package.json",
+        "cmd": "yarn install",
+        "rc": 0,
+        "err": ""
+      },
+      {
+        "type": "go",
+        "rel": "go.mod",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": null,
+    "node_installed": true,
+    "status": "installed",
+    "notes": [],
+    "seconds": 208.7
+  },
+  {
+    "repo": "EL4CTEO/blender-skills",
+    "slug": "EL4CTEO__blender-skills",
+    "path": "/home/antigravity/motion-skills-hub/repos/EL4CTEO__blender-skills",
+    "actions": [
+      {
+        "type": "node",
+        "rel": "package.json",
+        "cmd": "npm install --no-audit --no-fund",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": null,
+    "node_installed": true,
+    "status": "installed",
+    "notes": [],
+    "seconds": 0.5
+  },
+  {
+    "repo": "elevenlabs/skills",
+    "slug": "elevenlabs__skills",
+    "path": "/home/antigravity/motion-skills-hub/repos/elevenlabs__skills",
+    "actions": [],
+    "venv": null,
+    "node_installed": false,
+    "status": "skills-ready",
+    "notes": [],
+    "seconds": 0.0
+  },
+  {
+    "repo": "erwtj/IkSound",
+    "slug": "erwtj__IkSound",
+    "path": "/home/antigravity/motion-skills-hub/repos/erwtj__IkSound",
+    "actions": [
+      {
+        "type": "node",
+        "rel": "iksound-vue/package.json",
+        "cmd": "npm install --no-audit --no-fund",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": null,
+    "node_installed": true,
+    "status": "installed",
+    "notes": [],
+    "seconds": 5.5
+  },
+  {
+    "repo": "facebookarchive/Keyframes",
+    "slug": "facebookarchive__Keyframes",
+    "path": "/home/antigravity/motion-skills-hub/repos/facebookarchive__Keyframes",
+    "actions": [
+      {
+        "type": "node",
+        "rel": "scripts/package.json",
+        "cmd": "npm install --no-audit --no-fund",
+        "rc": 0,
+        "err": ""
+      },
+      {
+        "type": "node",
+        "rel": "js/package.json",
+        "cmd": "yarn install",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": null,
+    "node_installed": true,
+    "status": "installed",
+    "notes": [
+      "iOS/SwiftUI/Xcode target: source & skills installed; native Xcode compilation requires macOS."
+    ],
+    "seconds": 17.7
+  },
+  {
+    "repo": "frankxai/awesome-motion-design-agent-skills",
+    "slug": "frankxai__awesome-motion-design-agent-skills",
+    "path": "/home/antigravity/motion-skills-hub/repos/frankxai__awesome-motion-design-agent-skills",
+    "actions": [
+      {
+        "type": "node",
+        "rel": "mcp/package.json",
+        "cmd": "npm install --no-audit --no-fund",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": null,
+    "node_installed": true,
+    "status": "installed",
+    "notes": [],
+    "seconds": 3.5
+  },
+  {
+    "repo": "gre/bezier-easing",
+    "slug": "gre__bezier-easing",
+    "path": "/home/antigravity/motion-skills-hub/repos/gre__bezier-easing",
+    "actions": [
+      {
+        "type": "node",
+        "rel": "package.json",
+        "cmd": "npm install --no-audit --no-fund",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": null,
+    "node_installed": true,
+    "status": "installed",
+    "notes": [],
+    "seconds": 6.0
+  },
+  {
+    "repo": "haidrrrry/claude-remotion-skill",
+    "slug": "haidrrrry__claude-remotion-skill",
+    "path": "/home/antigravity/motion-skills-hub/repos/haidrrrry__claude-remotion-skill",
+    "actions": [],
+    "venv": null,
+    "node_installed": false,
+    "status": "skills-ready",
+    "notes": [],
+    "seconds": 0.0
+  },
+  {
+    "repo": "heygen-com/hyperframes",
+    "slug": "heygen-com__hyperframes",
+    "path": "/home/antigravity/motion-skills-hub/repos/heygen-com__hyperframes",
+    "actions": [
+      {
+        "type": "node",
+        "rel": "package.json",
+        "cmd": "bun install",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": null,
+    "node_installed": true,
+    "status": "installed",
+    "notes": [],
+    "seconds": 87.0
+  },
+  {
+    "repo": "hypit-ai/hypit",
+    "slug": "hypit-ai__hypit",
+    "path": "/home/antigravity/motion-skills-hub/repos/hypit-ai__hypit",
+    "actions": [
+      {
+        "type": "node",
+        "rel": "package.json",
+        "cmd": "sh /opt/nvm/current/bin/pnpm install",
+        "rc": 0,
+        "err": ""
+      },
+      {
+        "type": "python-pkg",
+        "rel": "packages/yt-dlp/runtime/pyproject.toml",
+        "rc": 0,
+        "err": ""
+      },
+      {
+        "type": "python-pkg",
+        "rel": "packages/provider-image-opencv-local/runtime/pyproject.toml",
+        "rc": 0,
+        "err": ""
+      },
+      {
+        "type": "python-pkg",
+        "rel": "packages/provider-whisperx-local/runtime/pyproject.toml",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": "/home/antigravity/motion-skills-hub/venvs/hypit-ai__hypit",
+    "node_installed": true,
+    "status": "installed",
+    "notes": [],
+    "seconds": 5.6
+  },
+  {
+    "repo": "Jackywxsz/motioncool",
+    "slug": "Jackywxsz__motioncool",
+    "path": "/home/antigravity/motion-skills-hub/repos/Jackywxsz__motioncool",
+    "actions": [],
+    "venv": null,
+    "node_installed": false,
+    "status": "skills-ready",
+    "notes": [],
+    "seconds": 0.0
+  },
+  {
+    "repo": "jeremyckahn/rekapi",
+    "slug": "jeremyckahn__rekapi",
+    "path": "/home/antigravity/motion-skills-hub/repos/jeremyckahn__rekapi",
+    "actions": [
+      {
+        "type": "node",
+        "rel": "package.json",
+        "cmd": "npm install --no-audit --no-fund",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": null,
+    "node_installed": true,
+    "status": "installed",
+    "notes": [],
+    "seconds": 14.3
+  },
+  {
+    "repo": "kajisho5/ffmpeg-skill",
+    "slug": "kajisho5__ffmpeg-skill",
+    "path": "/home/antigravity/motion-skills-hub/repos/kajisho5__ffmpeg-skill",
+    "actions": [
+      {
+        "type": "rust-build",
+        "rel": "Cargo.toml",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": null,
+    "node_installed": false,
+    "status": "installed",
+    "notes": [],
+    "seconds": 169.1
+  },
+  {
+    "repo": "kelano86/reverse-video",
+    "slug": "kelano86__reverse-video",
+    "path": "/home/antigravity/motion-skills-hub/repos/kelano86__reverse-video",
+    "actions": [
+      {
+        "type": "python-req",
+        "rel": "scripts/requirements.txt",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": "/home/antigravity/motion-skills-hub/venvs/kelano86__reverse-video",
+    "node_installed": false,
+    "status": "installed",
+    "notes": [],
+    "seconds": 362.0
+  },
+  {
+    "repo": "kiselas/every-frame-is-code",
+    "slug": "kiselas__every-frame-is-code",
+    "path": "/home/antigravity/motion-skills-hub/repos/kiselas__every-frame-is-code",
+    "actions": [
+      {
+        "type": "node",
+        "rel": "render/package.json",
+        "cmd": "npm install --no-audit --no-fund",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": null,
+    "node_installed": true,
+    "status": "installed",
+    "notes": [],
+    "seconds": 0.9
+  },
+  {
+    "repo": "kubai087/kubai-icons",
+    "slug": "kubai087__kubai-icons",
+    "path": "/home/antigravity/motion-skills-hub/repos/kubai087__kubai-icons",
+    "actions": [
+      {
+        "type": "node",
+        "rel": "package.json",
+        "cmd": "npm install --no-audit --no-fund",
+        "rc": 0,
+        "err": ""
+      },
+      {
+        "type": "go",
+        "rel": "packages/mygo/go.mod",
+        "rc": 0,
+        "err": ""
+      },
+      {
+        "type": "go",
+        "rel": "packages/nsgo/go.mod",
+        "rc": 0,
+        "err": ""
+      },
+      {
+        "type": "rust-fetch",
+        "rel": "packages/nsh/Cargo.toml",
+        "rc": 0,
+        "err": ""
+      },
+      {
+        "type": "rust-fetch",
+        "rel": "packages/rust/Cargo.toml",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": null,
+    "node_installed": true,
+    "status": "installed",
+    "notes": [
+      "iOS/SwiftUI/Xcode target: source & skills installed; native Xcode compilation requires macOS."
+    ],
+    "seconds": 114.2
+  },
+  {
+    "repo": "Leonxlnx/earshot",
+    "slug": "Leonxlnx__earshot",
+    "path": "/home/antigravity/motion-skills-hub/repos/Leonxlnx__earshot",
+    "actions": [
+      {
+        "type": "python-req",
+        "rel": "tests/requirements-fast.txt",
+        "rc": 0,
+        "err": ""
+      },
+      {
+        "type": "python-pkg",
+        "rel": "pyproject.toml",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": "/home/antigravity/motion-skills-hub/venvs/Leonxlnx__earshot",
+    "node_installed": false,
+    "status": "installed",
+    "notes": [],
+    "seconds": 52.0
+  },
+  {
+    "repo": "LottieFiles/motion-design-skill",
+    "slug": "LottieFiles__motion-design-skill",
+    "path": "/home/antigravity/motion-skills-hub/repos/LottieFiles__motion-design-skill",
+    "actions": [],
+    "venv": null,
+    "node_installed": false,
+    "status": "skills-ready",
+    "notes": [],
+    "seconds": 0.0
+  },
+  {
+    "repo": "marcohildebrandmh-ops/booca-all-sports",
+    "slug": "marcohildebrandmh-ops__booca-all-sports",
+    "path": "/home/antigravity/motion-skills-hub/repos/marcohildebrandmh-ops__booca-all-sports",
+    "actions": [
+      {
+        "type": "python-req",
+        "rel": "studio/requirements.txt",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": "/home/antigravity/motion-skills-hub/venvs/marcohildebrandmh-ops__booca-all-sports",
+    "node_installed": false,
+    "status": "installed",
+    "notes": [],
+    "seconds": 0.7
+  },
+  {
+    "repo": "mattypark/Motion-graphics-skill",
+    "slug": "mattypark__Motion-graphics-skill",
+    "path": "/home/antigravity/motion-skills-hub/repos/mattypark__Motion-graphics-skill",
+    "actions": [],
+    "venv": null,
+    "node_installed": false,
+    "status": "skills-ready",
+    "notes": [],
+    "seconds": 0.0
+  },
+  {
+    "repo": "mirli-ai/soundbox",
+    "slug": "mirli-ai__soundbox",
+    "path": "/home/antigravity/motion-skills-hub/repos/mirli-ai__soundbox",
+    "actions": [
+      {
+        "type": "node",
+        "rel": "package.json",
+        "cmd": "npm install --no-audit --no-fund",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": null,
+    "node_installed": true,
+    "status": "installed",
+    "notes": [
+      "Node/Tauri workspace installed; open-weight AI audio models can be downloaded separately when needed."
+    ],
+    "seconds": 40.3
+  },
+  {
+    "repo": "Moh4696/open-3d-skills",
+    "slug": "Moh4696__open-3d-skills",
+    "path": "/home/antigravity/motion-skills-hub/repos/Moh4696__open-3d-skills",
+    "actions": [
+      {
+        "type": "python-req",
+        "rel": "requirements.txt",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": "/home/antigravity/motion-skills-hub/venvs/Moh4696__open-3d-skills",
+    "node_installed": false,
+    "status": "installed",
+    "notes": [],
+    "seconds": 1.0
+  },
+  {
+    "repo": "mojs/mojs",
+    "slug": "mojs__mojs",
+    "path": "/home/antigravity/motion-skills-hub/repos/mojs__mojs",
+    "actions": [
+      {
+        "type": "node",
+        "rel": "package.json",
+        "cmd": "npm install --no-audit --no-fund",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": null,
+    "node_installed": true,
+    "status": "installed",
+    "notes": [],
+    "seconds": 17.4
+  },
+  {
+    "repo": "motiondivision/motion",
+    "slug": "motiondivision__motion",
+    "path": "/home/antigravity/motion-skills-hub/repos/motiondivision__motion",
+    "actions": [
+      {
+        "type": "node",
+        "rel": "package.json",
+        "cmd": "yarn install",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": null,
+    "node_installed": true,
+    "status": "installed",
+    "notes": [],
+    "seconds": 104.1
+  },
+  {
+    "repo": "mromidev/claude-blender-skills",
+    "slug": "mromidev__claude-blender-skills",
+    "path": "/home/antigravity/motion-skills-hub/repos/mromidev__claude-blender-skills",
+    "actions": [],
+    "venv": null,
+    "node_installed": false,
+    "status": "skills-ready",
+    "notes": [],
+    "seconds": 0.0
+  },
+  {
+    "repo": "Naresh-Khatri/3d-portfolio",
+    "slug": "Naresh-Khatri__3d-portfolio",
+    "path": "/home/antigravity/motion-skills-hub/repos/Naresh-Khatri__3d-portfolio",
+    "actions": [
+      {
+        "type": "node",
+        "rel": "package.json",
+        "cmd": "sh /opt/nvm/current/bin/pnpm install",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": null,
+    "node_installed": true,
+    "status": "installed",
+    "notes": [],
+    "seconds": 84.1
+  },
+  {
+    "repo": "nexu-io/openmotion",
+    "slug": "nexu-io__openmotion",
+    "path": "/home/antigravity/motion-skills-hub/repos/nexu-io__openmotion",
+    "actions": [
+      {
+        "type": "node",
+        "rel": "package.json",
+        "cmd": "npm install --no-audit --no-fund",
+        "rc": 0,
+        "err": ""
+      },
+      {
+        "type": "node",
+        "rel": "tracking/package.json",
+        "cmd": "npm install --no-audit --no-fund",
+        "rc": 0,
+        "err": ""
+      },
+      {
+        "type": "node",
+        "rel": "integrations/dsh/package.json",
+        "cmd": "npm install --no-audit --no-fund",
+        "rc": 0,
+        "err": ""
+      },
+      {
+        "type": "node",
+        "rel": "integrations/dsh/plugin/package.json",
+        "cmd": "npm install --no-audit --no-fund",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": null,
+    "node_installed": true,
+    "status": "installed",
+    "notes": [
+      "openmotion root + tracking + plugins installed; desktop/ Electron wrapper skipped (requires git+ssh electron/node-gyp)."
+    ],
+    "seconds": 11.5
+  },
+  {
+    "repo": "NiazMorshed2007/reanimate",
+    "slug": "NiazMorshed2007__reanimate",
+    "path": "/home/antigravity/motion-skills-hub/repos/NiazMorshed2007__reanimate",
+    "actions": [
+      {
+        "type": "node",
+        "rel": "skills/reanimate/scripts/package.json",
+        "cmd": "bun install",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": null,
+    "node_installed": true,
+    "status": "installed",
+    "notes": [],
+    "seconds": 3.4
+  },
+  {
+    "repo": "nocodehack/film-director",
+    "slug": "nocodehack__film-director",
+    "path": "/home/antigravity/motion-skills-hub/repos/nocodehack__film-director",
+    "actions": [],
+    "venv": null,
+    "node_installed": false,
+    "status": "skills-ready",
+    "notes": [],
+    "seconds": 0.0
+  },
+  {
+    "repo": "Nutlope/hallmark",
+    "slug": "Nutlope__hallmark",
+    "path": "/home/antigravity/motion-skills-hub/repos/Nutlope__hallmark",
+    "actions": [
+      {
+        "type": "node",
+        "rel": "package.json",
+        "cmd": "npm install --no-audit --no-fund",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": null,
+    "node_installed": true,
+    "status": "installed",
+    "notes": [],
+    "seconds": 0.3
+  },
+  {
+    "repo": "OpenMontageInc/OpenMontage",
+    "slug": "OpenMontageInc__OpenMontage",
+    "path": "/home/antigravity/motion-skills-hub/repos/OpenMontageInc__OpenMontage",
+    "actions": [
+      {
+        "type": "node",
+        "rel": "remotion-composer/package.json",
+        "cmd": "npm install --no-audit --no-fund",
+        "rc": 0,
+        "err": ""
+      },
+      {
+        "type": "python-req",
+        "rel": "requirements-dev.txt",
+        "rc": 0,
+        "err": ""
+      },
+      {
+        "type": "python-req",
+        "rel": "requirements.txt",
+        "rc": 0,
+        "err": ""
+      },
+      {
+        "type": "python-pkg",
+        "rel": "setup.py",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": "/home/antigravity/motion-skills-hub/venvs/OpenMontageInc__OpenMontage",
+    "node_installed": true,
+    "status": "installed",
+    "notes": [],
+    "seconds": 20.1
+  },
+  {
+    "repo": "patch-gg/pixelfx",
+    "slug": "patch-gg__pixelfx",
+    "path": "/home/antigravity/motion-skills-hub/repos/patch-gg__pixelfx",
+    "actions": [
+      {
+        "type": "node",
+        "rel": "package.json",
+        "cmd": "npm install --no-audit --no-fund",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": null,
+    "node_installed": true,
+    "status": "installed",
+    "notes": [],
+    "seconds": 0.9
+  },
+  {
+    "repo": "pireel/pireel",
+    "slug": "pireel__pireel",
+    "path": "/home/antigravity/motion-skills-hub/repos/pireel__pireel",
+    "actions": [
+      {
+        "type": "node",
+        "rel": "package.json",
+        "cmd": "sh /opt/nvm/current/bin/pnpm install",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": null,
+    "node_installed": true,
+    "status": "installed",
+    "notes": [],
+    "seconds": 52.7
+  },
+  {
+    "repo": "remi-kailli/blender-procedural-animation-skill",
+    "slug": "remi-kailli__blender-procedural-animation-skill",
+    "path": "/home/antigravity/motion-skills-hub/repos/remi-kailli__blender-procedural-animation-skill",
+    "actions": [],
+    "venv": null,
+    "node_installed": false,
+    "status": "skills-ready",
+    "notes": [],
+    "seconds": 0.0
+  },
+  {
+    "repo": "Robj1925/free-sfx-library",
+    "slug": "Robj1925__free-sfx-library",
+    "path": "/home/antigravity/motion-skills-hub/repos/Robj1925__free-sfx-library",
+    "actions": [],
+    "venv": null,
+    "node_installed": false,
+    "status": "skills-ready",
+    "notes": [],
+    "seconds": 0.0
+  },
+  {
+    "repo": "ronkenx9/motion-library-skill",
+    "slug": "ronkenx9__motion-library-skill",
+    "path": "/home/antigravity/motion-skills-hub/repos/ronkenx9__motion-library-skill",
+    "actions": [
+      {
+        "type": "python-req",
+        "rel": "motion-library/scripts/requirements.txt",
+        "rc": 0,
+        "err": ""
+      },
+      {
+        "type": "python-req",
+        "rel": "workbench/requirements.txt",
+        "rc": 0,
+        "err": ""
+      },
+      {
+        "type": "python-req",
+        "rel": "workbench/requirements-dev.txt",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": "/home/antigravity/motion-skills-hub/venvs/ronkenx9__motion-library-skill",
+    "node_installed": false,
+    "status": "installed",
+    "notes": [],
+    "seconds": 9.5
+  },
+  {
+    "repo": "signerlabs/ShipSwift",
+    "slug": "signerlabs__ShipSwift",
+    "path": "/home/antigravity/motion-skills-hub/repos/signerlabs__ShipSwift",
+    "actions": [],
+    "venv": null,
+    "node_installed": false,
+    "status": "skills-ready",
+    "notes": [
+      "iOS/SwiftUI/Xcode target: source & skills installed; native Xcode compilation requires macOS."
+    ],
+    "seconds": 0.0
+  },
+  {
+    "repo": "signerlabs/shipswift-skills",
+    "slug": "signerlabs__shipswift-skills",
+    "path": "/home/antigravity/motion-skills-hub/repos/signerlabs__shipswift-skills",
+    "actions": [],
+    "venv": null,
+    "node_installed": false,
+    "status": "skills-ready",
+    "notes": [],
+    "seconds": 0.0
+  },
+  {
+    "repo": "skyzhao1223/free-for-creators",
+    "slug": "skyzhao1223__free-for-creators",
+    "path": "/home/antigravity/motion-skills-hub/repos/skyzhao1223__free-for-creators",
+    "actions": [],
+    "venv": null,
+    "node_installed": false,
+    "status": "source-ready",
+    "notes": [],
+    "seconds": 0.0
+  },
+  {
+    "repo": "sxhzju/sfx",
+    "slug": "sxhzju__sfx",
+    "path": "/home/antigravity/motion-skills-hub/repos/sxhzju__sfx",
+    "actions": [],
+    "venv": null,
+    "node_installed": false,
+    "status": "skills-ready",
+    "notes": [],
+    "seconds": 0.0
+  },
+  {
+    "repo": "systoai-design/astra-animation",
+    "slug": "systoai-design__astra-animation",
+    "path": "/home/antigravity/motion-skills-hub/repos/systoai-design__astra-animation",
+    "actions": [],
+    "venv": null,
+    "node_installed": false,
+    "status": "skills-ready",
+    "notes": [],
+    "seconds": 0.0
+  },
+  {
+    "repo": "thednp/bezier-easing",
+    "slug": "thednp__bezier-easing",
+    "path": "/home/antigravity/motion-skills-hub/repos/thednp__bezier-easing",
+    "actions": [
+      {
+        "type": "node",
+        "rel": "package.json",
+        "cmd": "sh /opt/nvm/current/bin/pnpm install",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": null,
+    "node_installed": true,
+    "status": "installed",
+    "notes": [],
+    "seconds": 7.4
+  },
+  {
+    "repo": "Vincentwei1021/video-shotcraft",
+    "slug": "Vincentwei1021__video-shotcraft",
+    "path": "/home/antigravity/motion-skills-hub/repos/Vincentwei1021__video-shotcraft",
+    "actions": [
+      {
+        "type": "node",
+        "rel": "package.json",
+        "cmd": "npm install --no-audit --no-fund",
+        "rc": 0,
+        "err": ""
+      },
+      {
+        "type": "node",
+        "rel": "videos/readme-workflow/package.json",
+        "cmd": "npm install --no-audit --no-fund",
+        "rc": 0,
+        "err": ""
+      },
+      {
+        "type": "node",
+        "rel": "workbench/package.json",
+        "cmd": "npm install --no-audit --no-fund",
+        "rc": 0,
+        "err": ""
+      },
+      {
+        "type": "node",
+        "rel": "template/package.json",
+        "cmd": "npm install --no-audit --no-fund",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": null,
+    "node_installed": true,
+    "status": "installed",
+    "notes": [],
+    "seconds": 16.9
+  },
+  {
+    "repo": "VoltAgent/claude-code-skills",
+    "slug": "VoltAgent__claude-code-skills",
+    "path": "/home/antigravity/motion-skills-hub/repos/VoltAgent__claude-code-skills",
+    "actions": [],
+    "venv": null,
+    "node_installed": false,
+    "status": "source-ready",
+    "notes": [],
+    "seconds": 0.0
+  },
+  {
+    "repo": "Volumetenrectify/ae-motion-compiler",
+    "slug": "Volumetenrectify__ae-motion-compiler",
+    "path": "/home/antigravity/motion-skills-hub/repos/Volumetenrectify__ae-motion-compiler",
+    "actions": [],
+    "venv": null,
+    "node_installed": false,
+    "status": "source-ready",
+    "notes": [
+      "Adobe After Effects scripts: source & skills installed; AE execution requires Adobe After Effects CC 2024+."
+    ],
+    "seconds": 0.0
+  }
+]

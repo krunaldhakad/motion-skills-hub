@@ -1,0 +1,11 @@
+{
+  "name": "motion-skills-hub",
+  "version": "1.0.0",
+  "description": "All 63 GitHub repositories, their installed runtimes/dependencies, and their detailed Antigravity skills live inside this single unified folder.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "type": "commonjs"
+}

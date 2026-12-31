@@ -1,0 +1,15 @@
+# Upstream cloned repos, virtual environments, and heavy binary toolchains
+# Recreate via scripts/clone_all.py and scripts/install_all.py
+repos/
+venvs/
+tools/
+
+# Dependencies and caches
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+.DS_Store
+*.log
