@@ -19,17 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-Third-Party Skills & Referenced Works Notice:
-
-The MIT license above applies to the Motion Skills Hub orchestration scripts
-(`scripts/`), hub CLI (`hub.py`), catalog metadata (`repos.json`, `CATALOG.md`,
-`manifest.json`), and original documentation in this repository.
-
-Each indexed skill directory under `skills/<skill-name>/` preserves documentation,
-sub-skills (`subskills/`), and reference excerpts from its respective upstream
-open-source repository. All upstream files remain governed by their original
-authors' copyright and license terms (MIT, Apache-2.0, BSD, GPL, AGPL, CC0, etc.).
-See `NOTICE.md` for full per-repository attribution and license references.
