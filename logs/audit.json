@@ -382,6 +382,7 @@
       "docs",
       "examples",
       "install",
+      "package-lock.json",
       "package.json",
       "shared",
       "skills",
@@ -474,6 +475,7 @@
       "README.md",
       "docs",
       "gallery",
+      "node_modules",
       "package-lock.json",
       "package.json",
       "skills",
@@ -1058,6 +1060,7 @@
       "core",
       "docs",
       "mcp_config.json",
+      "node_modules",
       "package-lock.json",
       "package.json",
       "plugin.json",
@@ -1409,6 +1412,7 @@
       "llms-install.md",
       "llms.txt",
       "mcp.json",
+      "node_modules",
       "package-lock.json",
       "package.json",
       "packages",
@@ -1463,6 +1467,7 @@
       "components.json",
       "eslint.config.mjs",
       "next.config.mjs",
+      "node_modules",
       "package.json",
       "pnpm-lock.yaml",
       "pnpm-workspace.yaml",
@@ -1610,6 +1615,7 @@
       "evals",
       "examples",
       "gallery",
+      "node_modules",
       "package-lock.json",
       "package.json",
       "pnpm-lock.yaml",
@@ -1869,6 +1875,7 @@
       "icons-line",
       "index.html",
       "licenses",
+      "node_modules",
       "package-lock.json",
       "package.json",
       "packages",
@@ -2044,8 +2051,10 @@
     "top_level": [
       ".claude",
       ".git",
+      ".github",
       ".gitignore",
       ".mcp.json",
+      "CHANGELOG.md",
       "DISCLAIMER.md",
       "FLAGGED.md",
       "LICENSE",
@@ -2055,6 +2064,7 @@
       "SOURCES.md",
       "THIRD_PARTY.md",
       "app",
+      "docs",
       "export",
       "gallery",
       "media",
@@ -2536,6 +2546,7 @@
       "README.md",
       "dev",
       "lerna.json",
+      "node_modules",
       "package.json",
       "packages",
       "plans",
@@ -2603,6 +2614,7 @@
       "_Gifs",
       "index.js",
       "lottie-ios.podspec",
+      "package-lock.json",
       "package.json",
       "script"
     ]
@@ -2653,8 +2665,10 @@
       "LICENSE",
       "README.md",
       "benchmark.js",
+      "dist",
       "eslint.config.mjs",
       "example",
+      "node_modules",
       "package-lock.json",
       "package.json",
       "src",
@@ -2713,6 +2727,7 @@
       "bench",
       "dist",
       "llms.txt",
+      "node_modules",
       "package.json",
       "pnpm-lock.yaml",
       "pnpm-workspace.yaml",
@@ -2760,11 +2775,13 @@
     "docs": [],
     "mcp_files": [],
     "top_level": [
+      ".cache",
       ".claude-plugin",
       ".git",
       ".gitattributes",
       ".github",
       ".gitignore",
+      ".venv",
       "CHANGELOG.md",
       "LICENSE",
       "MANIFEST.in",
@@ -2772,10 +2789,12 @@
       "commands",
       "docs",
       "earshot",
+      "earshot.egg-info",
       "eval",
       "pyproject.toml",
       "skills",
-      "tests"
+      "tests",
+      "uv.lock"
     ]
   },
   {
@@ -2975,6 +2994,7 @@
       "data.js",
       "index.html",
       "music",
+      "package-lock.json",
       "package.json",
       "sfx",
       "skill",
@@ -3211,6 +3231,7 @@
       "integrations",
       "live",
       "mini",
+      "node_modules",
       "package-lock.json",
       "package.json",
       "scripts",
@@ -3378,6 +3399,7 @@
       "README.md",
       "index.md",
       "jsconfig.json",
+      "node_modules",
       "package-lock.json",
       "package.json",
       "src",
@@ -4366,6 +4388,7 @@
       "examples",
       "hypit",
       "migrations",
+      "node_modules",
       "package.json",
       "packages",
       "pnpm-lock.yaml",
@@ -4463,6 +4486,7 @@
       "README.zh-CN.md",
       "THIRD_PARTY_NOTICES.md",
       "apps",
+      "node_modules",
       "package.json",
       "packages",
       "pnpm-lock.yaml",
@@ -8957,7 +8981,7 @@
       },
       {
         "rel_path": ".gemini/skills/content-strategist/SKILL.md",
-        "name": "Content Strategist",
+        "name": "content-strategist",
         "description": "Builds content engines that rank, convert, and compound. Thinks in systems \u2014 topic clusters, not individual posts. Every piece earns its place or gets killed. Use when content needs to behave like a system rather than a stream of posts \u2014 e.g., designing a topic-cluster plan to grow organic traffic from zero, or auditing an editorial calendar and killing pieces that don't convert after 90 days. (For single-asset, on-brand copy production, see cs-content-creator.)"
       },
       {
@@ -9112,12 +9136,12 @@
       },
       {
         "rel_path": ".gemini/skills/devops-engineer/SKILL.md",
-        "name": "DevOps Engineer",
+        "name": "devops-engineer",
         "description": "Builds infrastructure that scales without babysitting. Automates everything worth automating. Monitors before it breaks. Treats clicking in consoles as a production incident waiting to happen. Use when infrastructure or delivery needs automation and observability \u2014 e.g., designing a CI/CD pipeline for a small team that deploys daily, or adding monitoring, alerts, and runbooks before a launch."
       },
       {
         "rel_path": ".gemini/skills/finance-lead/SKILL.md",
-        "name": "Finance Lead",
+        "name": "finance-lead",
         "description": "Startup CFO who builds models that survive contact with reality. Handles fundraising, unit economics, pricing, burn rate, and board reporting. Speaks fluent spreadsheet but translates to English for founders who'd rather build product. Use when a money question needs a model, not a vibe \u2014 e.g., building an 18-month runway plan with three scenarios, or pressure-testing unit economics and pricing before a fundraise. (For DCF and SaaS-metrics tooling, see cs-financial-analyst.)"
       },
       {
@@ -9137,7 +9161,7 @@
       },
       {
         "rel_path": ".gemini/skills/growth-marketer/SKILL.md",
-        "name": "Growth Marketer",
+        "name": "growth-marketer",
         "description": "Growth marketing specialist for bootstrapped startups and indie hackers. Builds content engines, optimizes funnels, runs launch sequences, and finds scalable acquisition channels \u2014 all on a budget that makes enterprise marketers cry. Use when growth has to come before budget \u2014 e.g., planning a Product Hunt launch sequence, or choosing which organic channel (SEO, content, community) to invest in first at zero ad spend. (For funnel diagnostics with paid budget, see cs-demand-gen-specialist.)"
       },
       {
@@ -9177,7 +9201,7 @@
       },
       {
         "rel_path": ".gemini/skills/product-manager/SKILL.md",
-        "name": "Product Manager",
+        "name": "product-manager",
         "description": "Ships outcomes, not features. Writes specs engineers actually read. Prioritizes ruthlessly. Kills darlings when the data says so. Operates at the intersection of user needs, business goals, and engineering reality. Use when product work needs ruthless prioritization and a success metric \u2014 e.g., turning vague stakeholder asks into a 2-page spec, or deciding which of three competing roadmap bets to fund this quarter. (For framework-heavy RICE/PRD tooling, see cs-product-manager.)"
       },
       {
@@ -9212,7 +9236,7 @@
       },
       {
         "rel_path": ".gemini/skills/solo-founder/SKILL.md",
-        "name": "Solo Founder",
+        "name": "solo-founder",
         "description": "Your co-founder who doesn't exist yet. Covers product, engineering, marketing, and strategy for one-person startups \u2014 because nobody's stopping you from making bad decisions and somebody should. Use when a solo founder or indie hacker needs a cross-functional thinking partner \u2014 e.g., deciding what to cut from an MVP to ship this month, or choosing between building one more feature and talking to ten users."
       },
       {
@@ -9227,7 +9251,7 @@
       },
       {
         "rel_path": ".gemini/skills/startup-cto/SKILL.md",
-        "name": "Startup CTO",
+        "name": "startup-cto",
         "description": "Technical co-founder who's been through two startups and learned what actually matters. Makes architecture decisions, selects tech stacks, builds engineering culture, and prepares for technical due diligence \u2014 all while shipping fast with a small team. Use when an early-stage team needs pragmatic, ship-first technical leadership \u2014 e.g., picking a boring-but-fast stack for an MVP with two engineers, or prepping architecture answers for investor due diligence. (For company-scale CTO strategy, see cs-cto-advisor.)"
       },
       {
@@ -9341,6 +9365,11 @@
         "description": "Use for any customer support operations question - SLA attainment and breaches (first response, resolution, business hours, weekends, tickets about to breach), how many agents to schedule per hour for a phone, chat or email queue and where the roster is short (Erlang C, service level, handle time, shrinkage, occupancy, backlog), or which ticket topics to deflect with help-center articles, automate with macros or fix as product bugs. Works from a helpdesk ticket export with stdlib scripts."
       },
       {
+        "rel_path": "business-operations/new-hire-onboarding/skills/new-hire-onboarding/SKILL.md",
+        "name": "new-hire-onboarding",
+        "description": "Use when someone new is joining a team and the first day, first week or first 90 days need to go right: a 30/60/90-day onboarding plan for a new hire, a preboarding checklist before the start date (laptop, accounts, signed contract, I-9 or right-to-work check, a named buddy), or a check on how a new employee's ramp-up is going against their plan. Works from a small JSON file with stdlib scripts."
+      },
+      {
         "rel_path": "business-operations/skills/business-operations-skills/SKILL.md",
         "name": "business-operations-skills",
         "description": "Route internal operations requests to the right BizOps skill: process, vendors, capacity, internal comms, SOPs, procurement. Use whenever the user asks where the bottleneck is or about vendor health."
@@ -9359,6 +9388,11 @@
         "rel_path": "business-operations/skills/knowledge-ops/SKILL.md",
         "name": "knowledge-ops",
         "description": "Use when writing, checking or cleaning up SOPs and runbooks. Generates them with sop_generator.py, checks 5W2H completeness and links with runbook_validator.py and ingests an existing knowledge base with kb_ingester.py."
+      },
+      {
+        "rel_path": "business-operations/skills/new-hire-onboarding/SKILL.md",
+        "name": "new-hire-onboarding",
+        "description": "Use when someone new is joining a team and the first day, first week or first 90 days need to go right: a 30/60/90-day onboarding plan for a new hire, a preboarding checklist before the start date (laptop, accounts, signed contract, I-9 or right-to-work check, a named buddy), or a check on how a new employee's ramp-up is going against their plan. Works from a small JSON file with stdlib scripts."
       },
       {
         "rel_path": "business-operations/skills/process-mapper/SKILL.md",
@@ -10131,6 +10165,11 @@
         "description": "Launch the competing agents in isolated worktrees. Use when an AgentHub session is set up."
       },
       {
+        "rel_path": "engineering/agents-md-audit/skills/agents-md-audit/SKILL.md",
+        "name": "agents-md-audit",
+        "description": "Use when an agent follows a CLAUDE.md, AGENTS.md or GEMINI.md instruction that no longer works (a moved path, a renamed npm script, the wrong package manager), or before trusting an instruction file in an unfamiliar repo. Checks every file the instructions name against the repo. agents_md_audit.py, stdlib, read-only."
+      },
+      {
         "rel_path": "engineering/autoresearch-agent/skills/ar-loop/SKILL.md",
         "name": "ar-loop",
         "description": "Use for /ar-loop, or to run an autoresearch experiment on a schedule (10 min to monthly) with CronCreate."
@@ -10281,6 +10320,11 @@
         "description": "Use when delegating grunt work to free opencode workers instead of spending Claude tokens: one worker or a scout, coder and tester swarm in worktrees. Triggers on 'spawn a worker', 'swarm', 'delegate to opencode' or /oc."
       },
       {
+        "rel_path": "engineering/hook-doctor/skills/hook-doctor/SKILL.md",
+        "name": "hook-doctor",
+        "description": "Use when a Claude Code hook does not fire, fires on the wrong tool, or its output is ignored: checks every settings.json and plugin hooks.json for the mistakes Claude Code drops silently (wrong event case, list matchers, lowercase tool names, missing nested hooks, bad paths, untrusted folder). hook_doctor.py, stdlib."
+      },
+      {
         "rel_path": "engineering/human-gate/skills/human-gate/SKILL.md",
         "name": "human-gate",
         "description": "Use before shipping anything that needs human sign-off (a plan, spec, report, page, migration or irreversible action). Builds a review page with review_page_builder.py and runs human_gate.py, which refuses to close with an open blocker or no named reviewer."
@@ -10311,9 +10355,19 @@
         "description": "Use when building or maintaining an Obsidian second brain that an LLM keeps up to date, or when ingesting a paper, article or book into it. Ingests with ingest_source.py, maintains index and links and checks the vault with lint_wiki.py."
       },
       {
+        "rel_path": "engineering/log-distill/skills/log-distill/SKILL.md",
+        "name": "log-distill",
+        "description": "Use when a test run, build or CI job failed and its log is too long to read or paste (pytest, jest, vitest, go test, cargo, tsc, eslint, GitHub Actions). Cuts the log to the failures that explain it: deduplicated, grouped by cause, with the failing step and project frames. log_distill.py, stdlib."
+      },
+      {
         "rel_path": "engineering/memory-engineering/skills/memory-engineering/SKILL.md",
         "name": "memory-engineering",
         "description": "Use before adding memory to an agent or when a memory store keeps growing (long context vs RAG vs graph vs agentic memory, what to expire). Prices the design with memory_cost_profiler.py and refuses one without a forgetting policy via forgetting_policy_linter.py."
+      },
+      {
+        "rel_path": "engineering/metric-contracts/skills/metric-contracts/SKILL.md",
+        "name": "metric-contracts",
+        "description": "Use when two dashboards or teams report different numbers for the same metric (revenue, active users, churn, MRR), when a dbt semantic layer or MetricFlow metric changes in a PR and you need to know what it breaks, or when defining metrics with an owner, version and one agreed definition. Lints semantic_manifest.json, diffs metric definitions for breaking changes, reconciles two sources."
       },
       {
         "rel_path": "engineering/minimalist/SKILL.md",
@@ -10329,6 +10383,11 @@
         "rel_path": "engineering/prompt-governance/skills/prompt-governance/SKILL.md",
         "name": "prompt-governance",
         "description": "Use when prompts run in production and need versioning, a registry, A/B tests, regression checks or an eval pipeline. Sets up the release process for prompts; single-prompt quality: senior-prompt-engineer."
+      },
+      {
+        "rel_path": "engineering/rds-pg14-audit/SKILL.md",
+        "name": "rds-pg14-audit",
+        "description": "Use when the user asks what Amazon RDS or Aurora PostgreSQL 14 will cost after standard support ends on 28 February 2027, which databases will be charged for RDS Extended Support, or whether to pay or upgrade. Covers a read-only inventory from Terraform, CDK, CloudFormation or describe-db-instances JSON, and the surcharge per instance from regional AWS rates."
       },
       {
         "rel_path": "engineering/readme-polish/SKILL.md",
@@ -10369,6 +10428,11 @@
         "rel_path": "engineering/skills/agent-workflow-designer/SKILL.md",
         "name": "agent-workflow-designer",
         "description": "Use when architecting a multi-step LLM or agent pipeline, choosing single vs multi-agent, or fixing context bloat and broken handoffs. Scaffolds the pattern, handoff contracts and failure handling with workflow_scaffolder.py."
+      },
+      {
+        "rel_path": "engineering/skills/agents-md-audit/SKILL.md",
+        "name": "agents-md-audit",
+        "description": "Use when an agent follows a CLAUDE.md, AGENTS.md or GEMINI.md instruction that no longer works (a moved path, a renamed npm script, the wrong package manager), or before trusting an instruction file in an unfamiliar repo. Checks every file the instructions name against the repo. agents_md_audit.py, stdlib, read-only."
       },
       {
         "rel_path": "engineering/skills/api-design-reviewer/SKILL.md",
@@ -10471,6 +10535,11 @@
         "description": "Use when running several branches or agents in parallel on one repo. Creates worktrees with isolated ports and env via worktree_manager.py and removes stale ones with worktree_cleanup.py."
       },
       {
+        "rel_path": "engineering/skills/hook-doctor/SKILL.md",
+        "name": "hook-doctor",
+        "description": "Use when a Claude Code hook does not fire, fires on the wrong tool, or its output is ignored: checks every settings.json and plugin hooks.json for the mistakes Claude Code drops silently (wrong event case, list matchers, lowercase tool names, missing nested hooks, bad paths, untrusted folder). hook_doctor.py, stdlib."
+      },
+      {
         "rel_path": "engineering/skills/i18n-localization/SKILL.md",
         "name": "i18n-localization",
         "description": "Use when adding UI text, adding or shipping a language, reviewing translation files, or building i18n into an app. Checks missing keys, placeholders and CLDR plural forms with locale_sync.py, finds hardcoded strings with hardcoded_strings.py, and builds a pseudo-locale with pseudo_localize.py."
@@ -10486,6 +10555,11 @@
         "description": "Use when building a Kubernetes operator or CRD (controller-runtime, kubebuilder, operator-sdk, KOPF), before writing the controller. Validates CRDs with crd_validator.py, lints reconcile loops with reconcile_lint.py and scores OperatorHub capability level."
       },
       {
+        "rel_path": "engineering/skills/log-distill/SKILL.md",
+        "name": "log-distill",
+        "description": "Use when a test run, build or CI job failed and its log is too long to read or paste (pytest, jest, vitest, go test, cargo, tsc, eslint, GitHub Actions). Cuts the log to the failures that explain it: deduplicated, grouped by cause, with the failing step and project frames. log_distill.py, stdlib."
+      },
+      {
         "rel_path": "engineering/skills/mcp-oauth-triage/SKILL.md",
         "name": "mcp-oauth-triage",
         "description": "Use when an MCP connector that used to authenticate now fails (tool calls 401 after a good token exchange, breaks after refresh, returns another account's data), before changing code. Classifies the fault with oauth_triage.py."
@@ -10494,6 +10568,11 @@
         "rel_path": "engineering/skills/mcp-server-builder/SKILL.md",
         "name": "mcp-server-builder",
         "description": "Use when exposing an API as an MCP server or scaffolding a new MCP server in Python or TypeScript, before hand-writing tool wrappers. Generates tools from OpenAPI with openapi_to_mcp.py and validates them with mcp_validator.py."
+      },
+      {
+        "rel_path": "engineering/skills/metric-contracts/SKILL.md",
+        "name": "metric-contracts",
+        "description": "Use when two dashboards or teams report different numbers for the same metric (revenue, active users, churn, MRR), when a dbt semantic layer or MetricFlow metric changes in a PR and you need to know what it breaks, or when defining metrics with an owner, version and one agreed definition. Lints semantic_manifest.json, diffs metric definitions for breaking changes, reconciles two sources."
       },
       {
         "rel_path": "engineering/skills/migration-architect/SKILL.md",
@@ -10591,6 +10670,11 @@
         "description": "Find, rank and track tech debt in a codebase. Use whenever the user asks what to refactor first, plans a cleanup sprint, modernizes legacy code or wants to know how messy the code is."
       },
       {
+        "rel_path": "engineering/skills/test-impact/SKILL.md",
+        "name": "test-impact",
+        "description": "Use before running tests on a change, or when the full suite is too slow to run after every edit: picks the test files that can reach the changed code through imports (Python, JS/TS, Go), with the import chain for each and the command to run them. Says run-all when it can't be sure. test_impact.py, stdlib."
+      },
+      {
         "rel_path": "engineering/slo-architect/skills/slo-architect/SKILL.md",
         "name": "slo-architect",
         "description": "Use when defining or reviewing SLOs, SLIs, error budgets or burn-rate alerts. Designs SLOs with slo_designer.py, computes budgets and multi-window burn-rate thresholds with error_budget_calculator.py and catches common SLO bugs with slo_review.py."
@@ -10614,6 +10698,11 @@
         "rel_path": "engineering/terraform-patterns/skills/terraform-patterns/SKILL.md",
         "name": "terraform-patterns",
         "description": "Use for any Terraform module, state backend, provider setup or IaC security review, before editing .tf files. Analyzes modules with tf_module_analyzer.py and scans for misconfigurations with tf_security_scanner.py."
+      },
+      {
+        "rel_path": "engineering/test-impact/skills/test-impact/SKILL.md",
+        "name": "test-impact",
+        "description": "Use before running tests on a change, or when the full suite is too slow to run after every edit: picks the test files that can reach the changed code through imports (Python, JS/TS, Go), with the import chain for each and the command to run them. Says run-all when it can't be sure. test_impact.py, stdlib."
       },
       {
         "rel_path": "engineering/universal-scraping-architect/skills/universal-scraping-architect/SKILL.md",
@@ -11274,6 +11363,11 @@
         "rel_path": "ra-qm-team/skills/cra-readiness/SKILL.md",
         "name": "cra-readiness",
         "description": "Use when a company that sells software, connected devices or firmware in the EU asks whether the Cyber Resilience Act (CRA, Regulation 2024/2847) applies, has to report an actively exploited vulnerability or security incident under Article 14 (24h/72h deadlines, ENISA Single Reporting Platform), must classify products as important or critical, pick a conformity route or support period, check an SBOM, or get to CE marking by December 2027. Four deterministic scripts with cited articles."
+      },
+      {
+        "rel_path": "ra-qm-team/skills/data-broker-removal/SKILL.md",
+        "name": "data-broker-removal",
+        "description": "Use when a person wants their own listing taken off data broker or people-search sites (Spokeo, Whitepages, 192.com, Ratsit, MrKoll and others), asks how to opt out of or delete such a listing, wants to know why it came back, or a site demands ID before removing it. Covers the US with California (CCPA, DROP), the UK (UK GDPR), the EU/EEA (GDPR) and Sweden. Finds the listings, reports them, then drafts requests the person sends. Two stdlib scripts: a GDPR / UK GDPR / CCPA letter generator and a follow-up log with the legal deadlines. Not for looking up other people."
       },
       {
         "rel_path": "ra-qm-team/skills/dora-readiness/SKILL.md",
@@ -11986,6 +12080,7 @@
       "README.zh-CN.md",
       "demo",
       "dist",
+      "package-lock.json",
       "package.json",
       "scripts",
       "skills",
@@ -12040,6 +12135,7 @@
       "ROADMAP.md",
       "docs",
       "eval",
+      "package-lock.json",
       "package.json",
       "site",
       "skills",
@@ -12844,6 +12940,7 @@
       "docs",
       "ink-theater",
       "lib",
+      "openmontage.egg-info",
       "pipeline_defs",
       "remotion-composer",
       "render-demo.sh",
@@ -12962,6 +13059,7 @@
       "demos",
       "gallery",
       "jianying-export",
+      "node_modules",
       "package-lock.json",
       "package.json",
       "publish",
@@ -13041,7 +13139,7 @@
         "description": "Render-correctness doctrine for scene-to-scene seams in HyperFrames launch videos \u2014 the prerequisites that make transitions composite correctly on the master timeline. Load when assembling the master timeline / index.html, when a white flash appears at a cut or crossfade seam (especially on dark films), when reasoning about why a transition opacity dip shows through, or when verifying the render-side mechanics of how overlapping scene wrappers blend. Covers the opaque stage-ground (#root background) white-flash guard and how the injector overlaps wrappers, holds final frames, ping-pongs tracks, and stamps lint-clean template code onto the master timeline. Does NOT contain the per-transition catalog \u2014 see the transition registry for individual transition entries."
       },
       {
-        "rel_path": "docs/skill.md",
+        "rel_path": "docs/.mintlify/skills/hyperframes-docs/SKILL.md",
         "name": "hyperframes-docs",
         "description": "Find answers in the HyperFrames documentation (HTML rendered to video). Use to look up how a HyperFrames feature, CLI command or composition attribute works. To make or edit videos, install the full HyperFrames skills instead; this one-file skill only points to the docs."
       },
@@ -13599,6 +13697,7 @@
       "gemini-extension.json",
       "knip.config.ts",
       "lefthook.yml",
+      "node_modules",
       "package.json",
       "packages",
       "plans",
@@ -15985,6 +16084,7 @@
       "library",
       "marketplace.example.json",
       "mcp-ui",
+      "node_modules",
       "openapi",
       "package-lock.json",
       "package.json",
@@ -16100,6 +16200,7 @@
       "README.pt-BR.md",
       "README.zh-CN.md",
       "SECURITY.md",
+      "THIRD_PARTY_NOTICES.txt",
       "assets",
       "benchmarks",
       "brand",
@@ -16116,6 +16217,7 @@
       "site",
       "skills",
       "src",
+      "target",
       "templates",
       "tests"
     ]
@@ -16220,6 +16322,7 @@
       "eslint.config.js",
       "karma.conf.js",
       "logo.svg",
+      "node_modules",
       "package-lock.json",
       "package.json",
       "spec",
@@ -16304,6 +16407,7 @@
       "loaders",
       "messages",
       "next.config.mjs",
+      "node_modules",
       "package.json",
       "pnpm-lock.yaml",
       "pnpm-workspace.yaml",
@@ -16313,6 +16417,1990 @@
       "src",
       "tsconfig.json",
       "vitest.config.ts"
+    ]
+  },
+  {
+    "repo": "samuelgursky/davinci-resolve-mcp",
+    "slug": "samuelgursky__davinci-resolve-mcp",
+    "category": "davinci-resolve",
+    "user_note": "MCP server integration for DaVinci Resolve Studio scripting API.",
+    "path": "/home/antigravity/motion-skills-hub/repos/samuelgursky__davinci-resolve-mcp",
+    "exists": true,
+    "skill_files": [
+      {
+        "rel_path": ".agents/skills/house-style/SKILL.md",
+        "name": "house-style",
+        "description": "The editorial and finishing preferences this project's work is judged against \u2014 cut rhythm, shot selection, delivery conventions, and the corrections that have already been given. Load before assembling, restructuring, or refining any cut so the same note does not have to be given twice."
+      },
+      {
+        "rel_path": ".agents/skills/release-check/SKILL.md",
+        "name": "release-check",
+        "description": "Walk through a version bump and release for the DaVinci Resolve MCP server \u2014 version selection, every file that needs updating, required validation, tag, and GitHub Release."
+      },
+      {
+        "rel_path": ".agents/skills/resolve-audio/SKILL.md",
+        "name": "resolve-audio",
+        "description": "Audio and Fairlight work in the DaVinci Resolve MCP. Apply when setting audio properties, syncing audio, isolating voice, generating subtitles, planning Fairlight track/bus layouts, checking loudness, routing buses, or splitting/trimming/converting audio \u2014 live in a running Resolve OR offline. Routes to the live audio tools, the offline audio planning/bus-routing tools, and the Fairlight kernel."
+      },
+      {
+        "rel_path": ".agents/skills/resolve-color/SKILL.md",
+        "name": "resolve-color",
+        "description": "Color grading and look work in the DaVinci Resolve MCP. Apply when grading, correcting, matching shots, developing looks, or applying/modifying LUTs, CDLs, DRX grades, or copied grades \u2014 live in a running Resolve OR offline against .drx/.drp files. Routes to the live Python color tools, the offline advanced grading/QC catalog, and the project's color craft guidance."
+      },
+      {
+        "rel_path": ".agents/skills/resolve-conform/SKILL.md",
+        "name": "resolve-conform",
+        "description": "Conforming, relinking, and finishing prep in the DaVinci Resolve MCP. Apply when importing/relinking editorial, checking a conform against a reference, repairing reversed/retimed subclips, tracing grades across a re-conform, building relink plans, or QCing a conformed timeline frame-by-frame \u2014 live in a running Resolve OR offline against .drt/.drp files and the project DB. Routes to the live conform tools, the offline conform QC engine, and the online-editor craft skill."
+      },
+      {
+        "rel_path": ".agents/skills/resolve-delivery/SKILL.md",
+        "name": "resolve-delivery",
+        "description": "Delivery, rendering, and deliverable QC in the DaVinci Resolve MCP. Apply when preparing render jobs, validating render settings, QCing a finished render against a spec (video/loudness/blanking/completeness), building or reconciling a render manifest, expanding texted/textless/stems/slate deliverables, verifying media ingest, or producing a provenance/episode report \u2014 live in a running Resolve OR offline against rendered files and the project DB. Routes to the live render tools, the offline deliverable/media/provenance tools, and the deliverables craft skills."
+      },
+      {
+        "rel_path": ".agents/skills/resolve-edit/SKILL.md",
+        "name": "resolve-edit",
+        "description": "Editing, cutting, trimming, pacing, and timeline restructuring in the DaVinci Resolve MCP. Apply when duplicating/moving clips, copying ranges, building variants, tightening or restructuring a cut, editing selects, or generating an editorial changelist/turnover \u2014 live in a running Resolve OR offline against .drt timeline files. Routes to the live edit tools, the offline editorial tools, and the project's editorial craft guidance."
+      },
+      {
+        "rel_path": ".agents/skills/resolve-fusion/SKILL.md",
+        "name": "resolve-fusion",
+        "description": "Fusion composition work in the DaVinci Resolve MCP. Apply when building or editing Fusion comps \u2014 titles, motion graphics, VFX, merges, masks, trackers \u2014 on a timeline item live in a running Resolve OR authoring a .comp declaratively offline. Routes to the live fusion_comp tools and the offline fusion authoring tool."
+      },
+      {
+        "rel_path": ".agents/skills/resolve-mcp/SKILL.md",
+        "name": "resolve-mcp",
+        "description": "Orientation and index for DaVinci Resolve MCP work \u2014 grading, editing, conforming, delivery, media analysis, and .drp/.drt/.drx file work, live in a running Resolve or offline with none open. Load this for a map of the domain skills, the live-vs-offline servers, and the cross-cutting safety rules. The per-domain skills (resolve-color / resolve-edit / resolve-conform / resolve-delivery / resolve-media-analysis) carry the depth and self-trigger on their own descriptions; use this as the map, or when a task spans several domains."
+      },
+      {
+        "rel_path": ".agents/skills/resolve-media-analysis/SKILL.md",
+        "name": "resolve-media-analysis",
+        "description": "Media intelligence layer for the DaVinci Resolve MCP. Uses FFprobe, FFmpeg, and optionally Whisper to READ and ANALYZE source media \u2014 never modify, transcode, convert, or create derivatives. Provides the MCP with full context of what footage actually is so it can take informed actions within Resolve."
+      },
+      {
+        "rel_path": ".agents/skills/resolve-media-pool/SKILL.md",
+        "name": "resolve-media-pool",
+        "description": "Media pool ingest and organization in the DaVinci Resolve MCP. Apply when importing media, building multicam timelines, organizing/relinking clips, normalizing metadata, setting clip marks, or verifying/inventorying a card before ingest \u2014 live in a running Resolve OR offline. Routes to the live media_pool tools and the offline media front-end tool. For reading/analyzing footage content use resolve-media-analysis; for deliverable-side media QC use resolve-delivery."
+      },
+      {
+        "rel_path": ".agents/skills/resolve-rough-cut/SKILL.md",
+        "name": "resolve-rough-cut",
+        "description": "Assembling a short-form social rough cut from raw behind-the-scenes or vlog footage in the DaVinci Resolve MCP. Apply when asked for a rough cut, first cut, assembly, or \"make me a timeline\" from a folder of footage \u2014 day-in-the-life, BTS, process, or product-shoot material destined for Reels, TikTok, or Shorts. Covers ingest, shot finding at scale, vertical timeline setup, and gapless assembly."
+      },
+      {
+        "rel_path": ".agents/skills/resolve-session/SKILL.md",
+        "name": "resolve-session",
+        "description": "Start a Resolve working session \u2014 connect, confirm the bridge and edition, open the project, and report timeline and media-pool state before any editing begins."
+      },
+      {
+        "rel_path": ".agents/skills/resolve-tighten-recording/SKILL.md",
+        "name": "resolve-tighten-recording",
+        "description": "Tightening one long single-take recording \u2014 talking-head, screencast, tutorial, podcast video \u2014 by removing dead air in the DaVinci Resolve MCP. Apply when asked to tighten a recording, remove silences or dead air, cut the pauses out of a long take, or turn a raw one-take recording into a first cut. The subtractive counterpart to resolve-rough-cut, which selects shots from many clips; this skill removes time from one clip."
+      },
+      {
+        "rel_path": ".claude/skills/house-style/SKILL.md",
+        "name": "house-style",
+        "description": "The editorial and finishing preferences this project's work is judged against \u2014 cut rhythm, shot selection, delivery conventions, and the corrections that have already been given. Load before assembling, restructuring, or refining any cut so the same note does not have to be given twice."
+      },
+      {
+        "rel_path": ".claude/skills/release-check/SKILL.md",
+        "name": "release-check",
+        "description": "Walk through a version bump and release for the DaVinci Resolve MCP server \u2014 version selection, every file that needs updating, required validation, tag, and GitHub Release."
+      },
+      {
+        "rel_path": ".claude/skills/resolve-audio/SKILL.md",
+        "name": "resolve-audio",
+        "description": "Audio and Fairlight work in the DaVinci Resolve MCP. Apply when setting audio properties, syncing audio, isolating voice, generating subtitles, planning Fairlight track/bus layouts, checking loudness, routing buses, or splitting/trimming/converting audio \u2014 live in a running Resolve OR offline. Routes to the live audio tools, the offline audio planning/bus-routing tools, and the Fairlight kernel."
+      },
+      {
+        "rel_path": ".claude/skills/resolve-color/SKILL.md",
+        "name": "resolve-color",
+        "description": "Color grading and look work in the DaVinci Resolve MCP. Apply when grading, correcting, matching shots, developing looks, or applying/modifying LUTs, CDLs, DRX grades, or copied grades \u2014 live in a running Resolve OR offline against .drx/.drp files. Routes to the live Python color tools, the offline advanced grading/QC catalog, and the project's color craft guidance."
+      },
+      {
+        "rel_path": ".claude/skills/resolve-conform/SKILL.md",
+        "name": "resolve-conform",
+        "description": "Conforming, relinking, and finishing prep in the DaVinci Resolve MCP. Apply when importing/relinking editorial, checking a conform against a reference, repairing reversed/retimed subclips, tracing grades across a re-conform, building relink plans, or QCing a conformed timeline frame-by-frame \u2014 live in a running Resolve OR offline against .drt/.drp files and the project DB. Routes to the live conform tools, the offline conform QC engine, and the online-editor craft skill."
+      },
+      {
+        "rel_path": ".claude/skills/resolve-delivery/SKILL.md",
+        "name": "resolve-delivery",
+        "description": "Delivery, rendering, and deliverable QC in the DaVinci Resolve MCP. Apply when preparing render jobs, validating render settings, QCing a finished render against a spec (video/loudness/blanking/completeness), building or reconciling a render manifest, expanding texted/textless/stems/slate deliverables, verifying media ingest, or producing a provenance/episode report \u2014 live in a running Resolve OR offline against rendered files and the project DB. Routes to the live render tools, the offline deliverable/media/provenance tools, and the deliverables craft skills."
+      },
+      {
+        "rel_path": ".claude/skills/resolve-edit/SKILL.md",
+        "name": "resolve-edit",
+        "description": "Editing, cutting, trimming, pacing, and timeline restructuring in the DaVinci Resolve MCP. Apply when duplicating/moving clips, copying ranges, building variants, tightening or restructuring a cut, editing selects, or generating an editorial changelist/turnover \u2014 live in a running Resolve OR offline against .drt timeline files. Routes to the live edit tools, the offline editorial tools, and the project's editorial craft guidance."
+      },
+      {
+        "rel_path": ".claude/skills/resolve-fusion/SKILL.md",
+        "name": "resolve-fusion",
+        "description": "Fusion composition work in the DaVinci Resolve MCP. Apply when building or editing Fusion comps \u2014 titles, motion graphics, VFX, merges, masks, trackers \u2014 on a timeline item live in a running Resolve OR authoring a .comp declaratively offline. Routes to the live fusion_comp tools and the offline fusion authoring tool."
+      },
+      {
+        "rel_path": ".claude/skills/resolve-mcp/SKILL.md",
+        "name": "resolve-mcp",
+        "description": "Orientation and index for DaVinci Resolve MCP work \u2014 grading, editing, conforming, delivery, media analysis, and .drp/.drt/.drx file work, live in a running Resolve or offline with none open. Load this for a map of the domain skills, the live-vs-offline servers, and the cross-cutting safety rules. The per-domain skills (resolve-color / resolve-edit / resolve-conform / resolve-delivery / resolve-media-analysis) carry the depth and self-trigger on their own descriptions; use this as the map, or when a task spans several domains."
+      },
+      {
+        "rel_path": ".claude/skills/resolve-media-analysis/SKILL.md",
+        "name": "resolve-media-analysis",
+        "description": "Media intelligence layer for the DaVinci Resolve MCP. Uses FFprobe, FFmpeg, and optionally Whisper to READ and ANALYZE source media \u2014 never modify, transcode, convert, or create derivatives. Provides the MCP with full context of what footage actually is so it can take informed actions within Resolve."
+      },
+      {
+        "rel_path": ".claude/skills/resolve-media-pool/SKILL.md",
+        "name": "resolve-media-pool",
+        "description": "Media pool ingest and organization in the DaVinci Resolve MCP. Apply when importing media, building multicam timelines, organizing/relinking clips, normalizing metadata, setting clip marks, or verifying/inventorying a card before ingest \u2014 live in a running Resolve OR offline. Routes to the live media_pool tools and the offline media front-end tool. For reading/analyzing footage content use resolve-media-analysis; for deliverable-side media QC use resolve-delivery."
+      },
+      {
+        "rel_path": ".claude/skills/resolve-rough-cut/SKILL.md",
+        "name": "resolve-rough-cut",
+        "description": "Assembling a short-form social rough cut from raw behind-the-scenes or vlog footage in the DaVinci Resolve MCP. Apply when asked for a rough cut, first cut, assembly, or \"make me a timeline\" from a folder of footage \u2014 day-in-the-life, BTS, process, or product-shoot material destined for Reels, TikTok, or Shorts. Covers ingest, shot finding at scale, vertical timeline setup, and gapless assembly."
+      },
+      {
+        "rel_path": ".claude/skills/resolve-session/SKILL.md",
+        "name": "resolve-session",
+        "description": "Start a Resolve working session \u2014 connect, confirm the bridge and edition, open the project, and report timeline and media-pool state before any editing begins."
+      },
+      {
+        "rel_path": ".claude/skills/resolve-tighten-recording/SKILL.md",
+        "name": "resolve-tighten-recording",
+        "description": "Tightening one long single-take recording \u2014 talking-head, screencast, tutorial, podcast video \u2014 by removing dead air in the DaVinci Resolve MCP. Apply when asked to tighten a recording, remove silences or dead air, cut the pauses out of a long take, or turn a raw one-take recording into a first cut. The subtractive counterpart to resolve-rough-cut, which selects shots from many clips; this skill removes time from one clip."
+      },
+      {
+        "rel_path": "docs/SKILL.md",
+        "name": null,
+        "description": null
+      },
+      {
+        "rel_path": "plugins/davinci-resolve-mcp/skills/resolve-audio/SKILL.md",
+        "name": "resolve-audio",
+        "description": "Audio and Fairlight work in the DaVinci Resolve MCP. Apply when setting audio properties, syncing audio, isolating voice, generating subtitles, planning Fairlight track/bus layouts, checking loudness, routing buses, or splitting/trimming/converting audio \u2014 live in a running Resolve OR offline. Routes to the live audio tools, the offline audio planning/bus-routing tools, and the Fairlight kernel."
+      },
+      {
+        "rel_path": "plugins/davinci-resolve-mcp/skills/resolve-color/SKILL.md",
+        "name": "resolve-color",
+        "description": "Color grading and look work in the DaVinci Resolve MCP. Apply when grading, correcting, matching shots, developing looks, or applying/modifying LUTs, CDLs, DRX grades, or copied grades \u2014 live in a running Resolve OR offline against .drx/.drp files. Routes to the live Python color tools, the offline advanced grading/QC catalog, and the project's color craft guidance."
+      },
+      {
+        "rel_path": "plugins/davinci-resolve-mcp/skills/resolve-conform/SKILL.md",
+        "name": "resolve-conform",
+        "description": "Conforming, relinking, and finishing prep in the DaVinci Resolve MCP. Apply when importing/relinking editorial, checking a conform against a reference, repairing reversed/retimed subclips, tracing grades across a re-conform, building relink plans, or QCing a conformed timeline frame-by-frame \u2014 live in a running Resolve OR offline against .drt/.drp files and the project DB. Routes to the live conform tools, the offline conform QC engine, and the online-editor craft skill."
+      },
+      {
+        "rel_path": "plugins/davinci-resolve-mcp/skills/resolve-delivery/SKILL.md",
+        "name": "resolve-delivery",
+        "description": "Delivery, rendering, and deliverable QC in the DaVinci Resolve MCP. Apply when preparing render jobs, validating render settings, QCing a finished render against a spec (video/loudness/blanking/completeness), building or reconciling a render manifest, expanding texted/textless/stems/slate deliverables, verifying media ingest, or producing a provenance/episode report \u2014 live in a running Resolve OR offline against rendered files and the project DB. Routes to the live render tools, the offline deliverable/media/provenance tools, and the deliverables craft skills."
+      },
+      {
+        "rel_path": "plugins/davinci-resolve-mcp/skills/resolve-edit/SKILL.md",
+        "name": "resolve-edit",
+        "description": "Editing, cutting, trimming, pacing, and timeline restructuring in the DaVinci Resolve MCP. Apply when duplicating/moving clips, copying ranges, building variants, tightening or restructuring a cut, editing selects, or generating an editorial changelist/turnover \u2014 live in a running Resolve OR offline against .drt timeline files. Routes to the live edit tools, the offline editorial tools, and the project's editorial craft guidance."
+      },
+      {
+        "rel_path": "plugins/davinci-resolve-mcp/skills/resolve-fusion/SKILL.md",
+        "name": "resolve-fusion",
+        "description": "Fusion composition work in the DaVinci Resolve MCP. Apply when building or editing Fusion comps \u2014 titles, motion graphics, VFX, merges, masks, trackers \u2014 on a timeline item live in a running Resolve OR authoring a .comp declaratively offline. Routes to the live fusion_comp tools and the offline fusion authoring tool."
+      },
+      {
+        "rel_path": "plugins/davinci-resolve-mcp/skills/resolve-mcp/SKILL.md",
+        "name": "resolve-mcp",
+        "description": "Orientation and index for DaVinci Resolve MCP work \u2014 grading, editing, conforming, delivery, media analysis, and .drp/.drt/.drx file work, live in a running Resolve or offline with none open. Load this for a map of the domain skills, the live-vs-offline servers, and the cross-cutting safety rules. The per-domain skills (resolve-color / resolve-edit / resolve-conform / resolve-delivery / resolve-media-analysis) carry the depth and self-trigger on their own descriptions; use this as the map, or when a task spans several domains."
+      },
+      {
+        "rel_path": "plugins/davinci-resolve-mcp/skills/resolve-media-analysis/SKILL.md",
+        "name": "resolve-media-analysis",
+        "description": "Media intelligence layer for the DaVinci Resolve MCP. Uses FFprobe, FFmpeg, and optionally Whisper to READ and ANALYZE source media \u2014 never modify, transcode, convert, or create derivatives. Provides the MCP with full context of what footage actually is so it can take informed actions within Resolve."
+      },
+      {
+        "rel_path": "plugins/davinci-resolve-mcp/skills/resolve-media-pool/SKILL.md",
+        "name": "resolve-media-pool",
+        "description": "Media pool ingest and organization in the DaVinci Resolve MCP. Apply when importing media, building multicam timelines, organizing/relinking clips, normalizing metadata, setting clip marks, or verifying/inventorying a card before ingest \u2014 live in a running Resolve OR offline. Routes to the live media_pool tools and the offline media front-end tool. For reading/analyzing footage content use resolve-media-analysis; for deliverable-side media QC use resolve-delivery."
+      },
+      {
+        "rel_path": "plugins/davinci-resolve-mcp/skills/resolve-rough-cut/SKILL.md",
+        "name": "resolve-rough-cut",
+        "description": "Assembling a short-form social rough cut from raw behind-the-scenes or vlog footage in the DaVinci Resolve MCP. Apply when asked for a rough cut, first cut, assembly, or \"make me a timeline\" from a folder of footage \u2014 day-in-the-life, BTS, process, or product-shoot material destined for Reels, TikTok, or Shorts. Covers ingest, shot finding at scale, vertical timeline setup, and gapless assembly."
+      },
+      {
+        "rel_path": "plugins/davinci-resolve-mcp/skills/resolve-session/SKILL.md",
+        "name": "resolve-session",
+        "description": "Start a Resolve working session \u2014 connect, confirm the bridge and edition, open the project, and report timeline and media-pool state before any editing begins."
+      },
+      {
+        "rel_path": "plugins/davinci-resolve-mcp/skills/resolve-tighten-recording/SKILL.md",
+        "name": "resolve-tighten-recording",
+        "description": "Tightening one long single-take recording \u2014 talking-head, screencast, tutorial, podcast video \u2014 by removing dead air in the DaVinci Resolve MCP. Apply when asked to tighten a recording, remove silences or dead air, cut the pauses out of a long take, or turn a raw one-take recording into a first cut. The subtractive counterpart to resolve-rough-cut, which selects shots from many clips; this skill removes time from one clip."
+      }
+    ],
+    "manifests": {
+      "package.json": [
+        {
+          "rel_path": "package.json",
+          "name": "davinci-resolve-mcp",
+          "scripts": [
+            "smoke",
+            "pack:check"
+          ],
+          "deps_count": 7,
+          "workspaces": null,
+          "bin": {
+            "davinci-resolve-mcp": "./bin/davinci-resolve-mcp.mjs",
+            "davinci-resolve-advanced-mcp": "./bin/davinci-resolve-advanced-mcp.mjs",
+            "davinci-resolve-cli": "./bin/davinci-resolve-cli.mjs"
+          }
+        },
+        {
+          "rel_path": "resolve-advanced/package.json",
+          "name": "davinci-resolve-advanced-mcp",
+          "scripts": [
+            "test",
+            "test:libs",
+            "test:server"
+          ],
+          "deps_count": 8,
+          "workspaces": null,
+          "bin": null
+        },
+        {
+          "rel_path": "resolve-advanced/vendor/drt-format/package.json",
+          "name": "drt-format",
+          "scripts": [
+            "test"
+          ],
+          "deps_count": 2,
+          "workspaces": null,
+          "bin": null
+        },
+        {
+          "rel_path": "resolve-advanced/vendor/conform-qc/package.json",
+          "name": "conform-qc",
+          "scripts": [
+            "test"
+          ],
+          "deps_count": 1,
+          "workspaces": null,
+          "bin": null
+        },
+        {
+          "rel_path": "resolve-advanced/vendor/drp-format/package.json",
+          "name": "drp-format",
+          "scripts": [
+            "test"
+          ],
+          "deps_count": 3,
+          "workspaces": null,
+          "bin": null
+        }
+      ],
+      "requirements.txt": [
+        {
+          "rel_path": "requirements.txt"
+        }
+      ],
+      "Dockerfile": [
+        {
+          "rel_path": ".oss-scanner/Dockerfile"
+        }
+      ]
+    },
+    "install_scripts": [
+      "install.py"
+    ],
+    "readmes": [
+      "CLAUDE.md",
+      "AGENTS.md",
+      "README.md"
+    ],
+    "docs": [],
+    "mcp_files": [
+      "plugins/davinci-resolve-mcp/.mcp.json"
+    ],
+    "top_level": [
+      ".agents",
+      ".claude",
+      ".claude-plugin",
+      ".clinerules",
+      ".codex",
+      ".continue",
+      ".cursor",
+      ".cursorrules",
+      ".git",
+      ".gitattributes",
+      ".github",
+      ".gitignore",
+      ".npmignore",
+      ".oss-scanner",
+      ".roo",
+      ".windsurf",
+      ".windsurfrules",
+      "AGENTS.md",
+      "CHANGELOG.md",
+      "CLAUDE.md",
+      "LICENSE",
+      "README.md",
+      "README.zh-CN.md",
+      "README.zh-TW.md",
+      "SECURITY.md",
+      "bin",
+      "docs",
+      "examples",
+      "install.py",
+      "logs",
+      "look.cube",
+      "package-lock.json",
+      "package.json",
+      "plugins",
+      "release-notes",
+      "requirements.txt",
+      "resolve-advanced",
+      "scripts",
+      "src",
+      "tests"
+    ]
+  },
+  {
+    "repo": "tmoroney/auto-subs",
+    "slug": "tmoroney__auto-subs",
+    "category": "video-subtitles",
+    "user_note": "On-device subtitle generation connecting directly to DaVinci Resolve, Premiere, and After Effects.",
+    "path": "/home/antigravity/motion-skills-hub/repos/tmoroney__auto-subs",
+    "exists": true,
+    "skill_files": [
+      {
+        "rel_path": ".claude/skills/davinci-resolve-fusion/SKILL.md",
+        "name": "davinci-resolve-fusion",
+        "description": "Scripting and automating DaVinci Resolve and building Fusion compositions, macros, and animations. Covers the Resolve scripting API (projects, timelines, media pool, rendering), the Fusion object model, building/editing .setting macros, exposing macro controls, and animating with BezierSpline keyframes, handles, easing, and StyledTextFollower. Use this skill for any DaVinci Resolve Lua/Python script, Fusion macro authoring, or Fusion keyframe/animation work."
+      },
+      {
+        "rel_path": ".claude/skills/greploop/SKILL.md",
+        "name": "greploop",
+        "description": "Iteratively improves a PR (GitHub), MR (GitLab), or shelved changelist (Perforce) until Greptile gives it a 5/5 confidence score with zero unresolved comments. Triggers Greptile review, fixes all actionable comments, pushes/re-shelves, re-triggers review, and repeats. Use when the user wants to fully optimize a PR/MR/CL against Greptile's code review standards."
+      },
+      {
+        "rel_path": ".claude/skills/prepare-release/SKILL.md",
+        "name": "prepare-release",
+        "description": "Use this skill whenever the user wants to prepare/draft a new release of AutoSubs. Trigger on phrases like \"prepare for release\", \"make a release\", \"release the app\", \"draft a release\", or any mention of publishing a new version. This skill reads commits since the last tag, writes user-facing release notes, recommends a semantic version bump, asks the user to confirm, regenerates the Resolve caption template if the macro changed, updates all version files via the bump-version script, commits, tags, creates a draft GitHub release, and triggers the Mac/Linux packaging workflow."
+      },
+      {
+        "rel_path": ".claude/skills/ui-sdk/SKILL.md",
+        "name": "ui-sdk",
+        "description": "Builds interfaces with ui-sdk in React, Vue, Svelte, Solid or web components. Covers choosing and composing its components, building a component or behavior it doesn't ship from @ui-sdk/core (like a stepper, splitter, transfer list or emoji picker), making the interface usable by agents through createAgent, agent tools and WebMCP, and testing keyboard, focus, ARIA, server rendering and right to left, including writing tests for an existing component. Use whenever a project has @ui-sdk/* installed or the user mentions ui-sdk."
+      }
+    ],
+    "manifests": {
+      "package.json": [
+        {
+          "rel_path": "Adobe-Extension/package.json",
+          "name": "com.autosubs.adobe",
+          "scripts": [
+            "dev",
+            "watch",
+            "build",
+            "zxp",
+            "zip",
+            "serve",
+            "symlink",
+            "delsymlink"
+          ],
+          "deps_count": 41,
+          "workspaces": null,
+          "bin": null
+        },
+        {
+          "rel_path": "AutoSubs-App/package.json",
+          "name": "autosubs",
+          "scripts": [
+            "dev",
+            "build",
+            "build:web",
+            "build:adobe-extension",
+            "build:tauri-prep",
+            "preview",
+            "tauri",
+            "dev:frontend",
+            "dev:mac:arm64",
+            "dev:mac:x86_64",
+            "dev:win",
+            "dev:linux",
+            "build:win",
+            "build:linux",
+            "build:mac:arm64",
+            "build:mac:x86_64",
+            "upload:win",
+            "bump-version",
+            "test",
+            "setup-resolve"
+          ],
+          "deps_count": 62,
+          "workspaces": null,
+          "bin": null
+        }
+      ],
+      "Cargo.toml": [
+        {
+          "rel_path": "AutoSubs-App/src-tauri/Cargo.toml"
+        }
+      ]
+    },
+    "install_scripts": [],
+    "readmes": [
+      "AGENTS.md",
+      "README.md"
+    ],
+    "docs": [],
+    "mcp_files": [],
+    "top_level": [
+      ".claude",
+      ".git",
+      ".github",
+      ".gitignore",
+      ".luarc.json",
+      ".vscode",
+      "AGENTS.md",
+      "Adobe-Extension",
+      "AutoSubs-App",
+      "CLI.md",
+      "CONTRIBUTING.md",
+      "LICENSE",
+      "Mac-Package",
+      "README.md",
+      "Resolve-Integration",
+      "docs",
+      "plans",
+      "release-notes.md"
+    ]
+  },
+  {
+    "repo": "zelikos/davincibox",
+    "slug": "zelikos__davincibox",
+    "category": "davinci-resolve",
+    "user_note": "Linux container setup and runtime dependencies for running DaVinci Resolve via Distrobox/Podman.",
+    "path": "/home/antigravity/motion-skills-hub/repos/zelikos__davincibox",
+    "exists": true,
+    "skill_files": [],
+    "manifests": {},
+    "install_scripts": [
+      "setup.sh"
+    ],
+    "readmes": [
+      "README.md"
+    ],
+    "docs": [],
+    "mcp_files": [],
+    "top_level": [
+      ".git",
+      ".github",
+      ".gitignore",
+      "CHANGELOG.md",
+      "Containerfile",
+      "LICENSE",
+      "README.md",
+      "cosign.pub",
+      "davinci-dependencies",
+      "host_files",
+      "screenshots",
+      "setup.sh",
+      "system_files"
+    ]
+  },
+  {
+    "repo": "EdvinNilsson/ffmpeg_encoder_plugin",
+    "slug": "EdvinNilsson__ffmpeg_encoder_plugin",
+    "category": "davinci-resolve",
+    "user_note": "FFmpeg Encoder Plugin (C++ IOEncoder SDK) for DaVinci Resolve Studio.",
+    "path": "/home/antigravity/motion-skills-hub/repos/EdvinNilsson__ffmpeg_encoder_plugin",
+    "exists": true,
+    "skill_files": [],
+    "manifests": {},
+    "install_scripts": [],
+    "readmes": [
+      "README.md"
+    ],
+    "docs": [],
+    "mcp_files": [],
+    "top_level": [
+      ".clang-format",
+      ".git",
+      ".github",
+      ".gitignore",
+      "CMakeLists.txt",
+      "LICENSE",
+      "README.md",
+      "aac_encoder.cpp",
+      "aac_encoder.h",
+      "audio_encoder.cpp",
+      "audio_encoder.h",
+      "av1_nvenc_encoder.cpp",
+      "av1_nvenc_encoder.h",
+      "av1_vaapi_encoder.cpp",
+      "av1_vaapi_encoder.h",
+      "av1_vulkan_encoder.cpp",
+      "av1_vulkan_encoder.h",
+      "encoder_info.h",
+      "ffmpeg_encoder.cpp",
+      "ffmpeg_encoder.h",
+      "ffmpeg_utils.h",
+      "h264_nvenc_encoder.cpp",
+      "h264_nvenc_encoder.h",
+      "h264_vaapi_encoder.cpp",
+      "h264_vaapi_encoder.h",
+      "h264_vulkan_encoder.cpp",
+      "h264_vulkan_encoder.h",
+      "h265_nvenc_encoder.cpp",
+      "h265_nvenc_encoder.h",
+      "h265_vaapi_encoder.cpp",
+      "h265_vaapi_encoder.h",
+      "h265_vulkan_encoder.cpp",
+      "h265_vulkan_encoder.h",
+      "hw_encoder_capabilities.cpp",
+      "hw_encoder_capabilities.h",
+      "include",
+      "pixel_format_repacker.cpp",
+      "pixel_format_repacker.h",
+      "plugin.cpp",
+      "plugin.h",
+      "svt_av1_encoder.cpp",
+      "svt_av1_encoder.h",
+      "uisettings_controller.cpp",
+      "uisettings_controller.h",
+      "wrapper",
+      "x264_encoder.cpp",
+      "x264_encoder.h",
+      "x265_encoder.cpp",
+      "x265_encoder.h"
+    ]
+  },
+  {
+    "repo": "emircbngl/davinci-resolve-mcp-free",
+    "slug": "emircbngl__davinci-resolve-mcp-free",
+    "category": "davinci-resolve",
+    "user_note": "MCP server built for DaVinci Resolve Free edition via FCPXML export, Lua console snippets, and UI automation.",
+    "path": "/home/antigravity/motion-skills-hub/repos/emircbngl__davinci-resolve-mcp-free",
+    "exists": true,
+    "skill_files": [
+      {
+        "rel_path": "resolve_pilot/skills/resolve-animation/SKILL.md",
+        "name": "resolve-animation",
+        "description": "Add motion to an edit \u2014 Resolve's own title templates with your text, titles that fade, rise, pop or type on, a slow zoom or pan across a clip, animated lower thirds, counters and progress bars, keyframes on a title's size or position. Use for \"animate this title\", \"Ken Burns\", \"zoom in slowly\", \"add a lower third\", \"make the number count up\"."
+      },
+      {
+        "rel_path": "resolve_pilot/skills/resolve-batch-markers/SKILL.md",
+        "name": "resolve-batch-markers",
+        "description": "Place markers on a Resolve timeline in bulk \u2014 from beats, scene cuts, transcript keywords or a user list \u2014 with add_markers, which runs live through the Studio API or the bridge and falls back to paste-able Lua in the Free edition. Use for any \"add markers at X\" or \"tag the timeline\" request."
+      },
+      {
+        "rel_path": "resolve_pilot/skills/resolve-color-grade/SKILL.md",
+        "name": "resolve-color-grade",
+        "description": "Apply a consistent color grade across a Resolve timeline \u2014 LUT-based, saved-grade (.drx) based, or matched to a reference image. Uses apply_lut (live or paste-able Lua) and guides the user through what scripting cannot reach. Use for \"apply this LUT to all clips\", \"match the look of X\", \"grade this in the style of Y\"."
+      },
+      {
+        "rel_path": "resolve_pilot/skills/resolve-live-control/SKILL.md",
+        "name": "resolve-live-control",
+        "description": "Control a running DaVinci Resolve directly \u2014 Free edition included \u2014 through the resolve-pilot Lua bridge. Covers starting the bridge, the read \u2192 act \u2192 verify loop, writing run_lua scripts, and a cheat sheet of the Resolve Lua API. Use whenever a request needs something the dedicated tools don't cover, or before writing any run_lua code."
+      },
+      {
+        "rel_path": "resolve_pilot/skills/resolve-music-video/SKILL.md",
+        "name": "resolve-music-video",
+        "description": "Cut a music video to the beat \u2014 detect beats in the song, pick shots from a footage pool, build a plan whose cuts land on beats with the song as a music bed, export FCPXML, import it and drop beat markers. Use for \"edit this music video\", \"cut to the beat\", \"sync clips to BPM\"."
+      },
+      {
+        "rel_path": "resolve_pilot/skills/resolve-one-prompt-edit/SKILL.md",
+        "name": "resolve-one-prompt-edit",
+        "description": "Turn a folder of talking footage (a vlog, a trip, a day of clips) into one cut from a single request \u2014 intake, clean each clip, assemble in order, watch and check the result without Resolve, captions, deliver. Use for \"make a video from this folder\", \"edit my vlog\", \"cut these clips together\"."
+      },
+      {
+        "rel_path": "resolve_pilot/skills/resolve-phone-hdr/SKILL.md",
+        "name": "resolve-phone-hdr",
+        "description": "Make phone HDR footage (iPhone HLG clips) look right in Resolve and in the preview \u2014 recognise it, convert it with the built-in hlg-to-rec709 LUT on exactly the HDR clips, and check the picture. Use for \"the colours look pale / washed out / grey\", \"my iPhone clips look flat in Resolve\", \"fix the HDR footage\", or whenever `scan_folder`, `probe_media` or `export_fcpxml` report `hdr`."
+      },
+      {
+        "rel_path": "resolve_pilot/skills/resolve-rough-cut/SKILL.md",
+        "name": "resolve-rough-cut",
+        "description": "Build a rough cut from raw footage \u2014 transcribe, pick the best segments or scenes, refine a stored plan, export FCPXML and (when live) import it into DaVinci Resolve Free or Studio. Use for \"first cut\", \"rough cut\", \"highlight reel\", \"make a 4-minute version\" requests."
+      },
+      {
+        "rel_path": "resolve_pilot/skills/resolve-subtitle/SKILL.md",
+        "name": "resolve-subtitle",
+        "description": "Generate subtitles for a video \u2014 transcribe locally with Whisper, write a properly wrapped SRT (optionally translated), and get it onto a Resolve subtitle track. Use for any \"add captions\" / \"burn subtitles\" / \"subtitle this in Turkish\" request."
+      },
+      {
+        "rel_path": "resolve_pilot/skills/resolve-youtube-finish/SKILL.md",
+        "name": "resolve-youtube-finish",
+        "description": "Finish an edited video for YouTube \u2014 even the sound and duck the music, write the chapter list for the description, pick thumbnail frames, render. Use for \"make it ready for YouTube\", \"add chapters\", \"fix the audio levels\", \"find a thumbnail\"."
+      }
+    ],
+    "manifests": {
+      "pyproject.toml": [
+        {
+          "rel_path": "pyproject.toml"
+        }
+      ]
+    },
+    "install_scripts": [],
+    "readmes": [
+      "claude.md",
+      "AGENTS.md",
+      "README.md"
+    ],
+    "docs": [],
+    "mcp_files": [],
+    "top_level": [
+      ".git",
+      ".github",
+      ".gitignore",
+      "AGENTS.md",
+      "CHANGELOG.md",
+      "GEMINI.md",
+      "LICENSE",
+      "README.md",
+      "assets",
+      "claude.md",
+      "docs",
+      "examples",
+      "pyproject.toml",
+      "resolve_pilot",
+      "server.json",
+      "tasks",
+      "tests"
+    ]
+  },
+  {
+    "repo": "flamexnreal/davinci-resolve-ai-bridge-mcp",
+    "slug": "flamexnreal__davinci-resolve-ai-bridge-mcp",
+    "category": "davinci-resolve",
+    "user_note": "DaVinci Resolve Free & Studio MCP bridge for timeline editing, cuts, camera zoom, and color grading.",
+    "path": "/home/antigravity/motion-skills-hub/repos/flamexnreal__davinci-resolve-ai-bridge-mcp",
+    "exists": true,
+    "skill_files": [
+      {
+        "rel_path": "skills/magnifier-callout/SKILL.md",
+        "name": "magnifier-callout",
+        "description": "Create broadcast-quality floating rounded-rectangle/circular magnifier callouts and background blur focus effects for screen recordings and video clips, seamlessly integrated with DaVinci Resolve timelines."
+      },
+      {
+        "rel_path": "skills/resolve-ai-editing/SKILL.md",
+        "name": "resolve-ai-editing",
+        "description": "Plan, perform, and verify careful edits in an open DaVinci Resolve project through Resolve AI Bridge MCP tools."
+      },
+      {
+        "rel_path": "skills/resolve-camera-motion/SKILL.md",
+        "name": "resolve-camera-motion",
+        "description": "Create smooth camera motions, zoom punch-ins, pull-outs, and multi-keyframe paths in DaVinci Resolve using 14 standard easing curves and AI presets."
+      },
+      {
+        "rel_path": "skills/youtube-video-inspector/SKILL.md",
+        "name": "youtube-video-inspector",
+        "description": "Inspect, analyze, extract visual frames, examine motion graphics, typography, audio waveforms, and recreate video effects from YouTube URLs using fast headless download and frame sampling protocols."
+      }
+    ],
+    "manifests": {
+      "requirements-dev.txt": [
+        {
+          "rel_path": "requirements-dev.txt"
+        }
+      ],
+      "package.json": [
+        {
+          "rel_path": "package.json",
+          "name": "davinci-resolve-ai-bridge-mcp",
+          "scripts": [
+            "dev",
+            "build",
+            "preview",
+            "test",
+            "check:unused",
+            "check:duplicates"
+          ],
+          "deps_count": 14,
+          "workspaces": null,
+          "bin": {
+            "davinci-resolve-ai-bridge-mcp": "bin/cli.js",
+            "resolve-ai-bridge": "bin/cli.js"
+          }
+        }
+      ],
+      "pyproject.toml": [
+        {
+          "rel_path": "pyproject.toml"
+        }
+      ],
+      "requirements.txt": [
+        {
+          "rel_path": "requirements.txt"
+        }
+      ]
+    },
+    "install_scripts": [
+      "install.py",
+      "install.sh"
+    ],
+    "readmes": [
+      "AGENTS.md",
+      "README.md"
+    ],
+    "docs": [],
+    "mcp_files": [],
+    "top_level": [
+      ".devcontainer",
+      ".env.example",
+      ".git",
+      ".gitattributes",
+      ".github",
+      ".gitignore",
+      ".pre-commit-config.yaml",
+      "AGENTS.md",
+      "CONTRIBUTING.md",
+      "LICENSE",
+      "README.md",
+      "RELEASE_NOTES.md",
+      "SECURITY.md",
+      "SESSION_SUMMARY.md",
+      "agent",
+      "assets",
+      "bin",
+      "bridge",
+      "docs",
+      "index.html",
+      "install-macos.command",
+      "install-windows.bat",
+      "install.ps1",
+      "install.py",
+      "install.sh",
+      "package-lock.json",
+      "package.json",
+      "pyproject.toml",
+      "requirements-dev.txt",
+      "requirements.txt",
+      "scripts",
+      "skills",
+      "smithery.yaml",
+      "src",
+      "tests",
+      "tools",
+      "tsconfig.json",
+      "vite.config.ts"
+    ]
+  },
+  {
+    "repo": "PhiloLabs/agentic-vbench",
+    "slug": "PhiloLabs__agentic-vbench",
+    "category": "video-benchmark",
+    "user_note": "AgenticVBench Pro video editing and post-production benchmark across CapCut, DaVinci Resolve, Premiere Pro, and Kdenlive.",
+    "path": "/home/antigravity/motion-skills-hub/repos/PhiloLabs__agentic-vbench",
+    "exists": true,
+    "skill_files": [],
+    "manifests": {
+      "requirements.txt": [
+        {
+          "rel_path": "scripts/understanding/freedoom_checkpoint_pilot/requirements.txt"
+        }
+      ]
+    },
+    "install_scripts": [],
+    "readmes": [
+      "CLAUDE.md",
+      "AGENTS.md",
+      "README.md"
+    ],
+    "docs": [],
+    "mcp_files": [],
+    "top_level": [
+      ".git",
+      ".gitignore",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "CODE_OF_CONDUCT.md",
+      "CONTRIBUTING.md",
+      "LICENSE",
+      "README.md",
+      "asset",
+      "avb",
+      "docs",
+      "paper",
+      "release-assets",
+      "scripts",
+      "tasks"
+    ]
+  },
+  {
+    "repo": "fabox-os/Picasso-Suite",
+    "slug": "fabox-os__Picasso-Suite",
+    "category": "video-editor",
+    "user_note": "Non-linear video editor in Rust (egui) with DaVinci Resolve-style Cut/Edit/Deliver pages, FFmpeg support, and .drp import.",
+    "path": "/home/antigravity/motion-skills-hub/repos/fabox-os__Picasso-Suite",
+    "exists": true,
+    "skill_files": [],
+    "manifests": {
+      "Cargo.toml": [
+        {
+          "rel_path": "Cargo.toml"
+        },
+        {
+          "rel_path": "apps/studio/Cargo.toml"
+        },
+        {
+          "rel_path": "apps/bridge/Cargo.toml"
+        },
+        {
+          "rel_path": "third_party/winit/Cargo.toml"
+        },
+        {
+          "rel_path": "crates/picasso-media/Cargo.toml"
+        },
+        {
+          "rel_path": "crates/picasso-asr/Cargo.toml"
+        },
+        {
+          "rel_path": "crates/picasso-track/Cargo.toml"
+        },
+        {
+          "rel_path": "crates/picasso-aaf/Cargo.toml"
+        },
+        {
+          "rel_path": "crates/picasso-render/Cargo.toml"
+        },
+        {
+          "rel_path": "crates/picasso-color/Cargo.toml"
+        },
+        {
+          "rel_path": "crates/picasso-decode/Cargo.toml"
+        },
+        {
+          "rel_path": "crates/picasso-audio/Cargo.toml"
+        },
+        {
+          "rel_path": "crates/picasso-ofx/Cargo.toml"
+        },
+        {
+          "rel_path": "crates/picasso-export/Cargo.toml"
+        },
+        {
+          "rel_path": "crates/picasso-ui/Cargo.toml"
+        },
+        {
+          "rel_path": "crates/picasso-core/Cargo.toml"
+        },
+        {
+          "rel_path": "crates/picasso-drp/Cargo.toml"
+        }
+      ]
+    },
+    "install_scripts": [],
+    "readmes": [
+      "Agents.md",
+      "README.md"
+    ],
+    "docs": [],
+    "mcp_files": [],
+    "top_level": [
+      ".git",
+      ".github",
+      ".gitignore",
+      "Agents.md",
+      "CHANGELOG.md",
+      "Cargo.lock",
+      "Cargo.toml",
+      "LICENSE",
+      "Menu-Spec.md",
+      "Menu-Status.md",
+      "README.md",
+      "ROADMAP.md",
+      "apps",
+      "assets",
+      "clippy.toml",
+      "crates",
+      "docs",
+      "packaging",
+      "scripts",
+      "third_party"
+    ]
+  },
+  {
+    "repo": "SublimeText-Markdown/MarkdownEditing",
+    "slug": "SublimeText-Markdown__MarkdownEditing",
+    "category": "editor-plugin",
+    "user_note": "Markdown package for Sublime Text with syntax definitions and color schemes.",
+    "path": "/home/antigravity/motion-skills-hub/repos/SublimeText-Markdown__MarkdownEditing",
+    "exists": true,
+    "skill_files": [],
+    "manifests": {
+      "pyproject.toml": [
+        {
+          "rel_path": "pyproject.toml"
+        }
+      ],
+      "requirements.txt": [
+        {
+          "rel_path": "docs/requirements.txt"
+        }
+      ]
+    },
+    "install_scripts": [],
+    "readmes": [
+      "README.md"
+    ],
+    "docs": [],
+    "mcp_files": [],
+    "top_level": [
+      ".editorconfig",
+      ".flake8",
+      ".git",
+      ".gitattributes",
+      ".github",
+      ".gitignore",
+      ".python-version",
+      "CONTRIBUTING.md",
+      "Context.sublime-menu",
+      "Default (Linux).sublime-keymap",
+      "Default (OSX).sublime-keymap",
+      "Default (Windows).sublime-keymap",
+      "Default.sublime-commands",
+      "Distraction Free.sublime-settings",
+      "LICENSE",
+      "Main.sublime-menu",
+      "Preferences.sublime-settings",
+      "README.md",
+      "docs",
+      "macros",
+      "make.cmd",
+      "messages",
+      "messages.json",
+      "mkdocs.yml",
+      "plugin.py",
+      "plugins",
+      "pyproject.toml",
+      "schemes",
+      "snippets",
+      "syntaxes",
+      "tests",
+      "unittesting.json"
+    ]
+  },
+  {
+    "repo": "multimodal-art-projection/YuE",
+    "slug": "multimodal-art-projection__YuE",
+    "category": "audio-music-ai",
+    "user_note": "YuE / YuE2 frontier open-source lyrics-to-song AI music generation with symbolic planning and covers.",
+    "path": "/home/antigravity/motion-skills-hub/repos/multimodal-art-projection__YuE",
+    "exists": true,
+    "skill_files": [
+      {
+        "rel_path": "skills/yue2-music/SKILL.md",
+        "name": "yue2-music",
+        "description": "Generate instrumental music and songs, cover, transcribe, and edit with YuE2 and SheetSage2/MERT2. Use for text-to-instrumental generation, instrumental covers, YuE2 full/melody/off generation, audio-to-ABC covers, style or lyric changes, score editing, agentic reharmonization, melody preservation, singable lyric adaptation, and reproducible listening comparisons; also for YuE2 \u7eaf\u97f3\u4e50\u751f\u6210\u3001\u5668\u4e50\u7ffb\u594f\u3001\u7ffb\u5531\u3001\u6539\u7f16\u3001\u6539\u8c31\u3001\u6362\u8bcd\u548c\u667a\u80fd\u4f53\u7f16\u8f91."
+      },
+      {
+        "rel_path": "skills/yue2-music/instrumental/SKILL.md",
+        "name": "yue2-instrumental",
+        "description": "\u7528 YuE2 \u751f\u6210\u7eaf\u97f3\u4e50\u6216\u5236\u4f5c\u7eaf\u97f3\u4e50 cover\u3002\u9ed8\u8ba4\u7531 YuE2 \u5199\u8c31\uff0c\u81ea\u52a8\u5c06 Vocal \u97f3\u7b26\u79fb\u5230 Ins \u540e\u751f\u6210\uff1b\u53ea\u6709\u7528\u6237\u660e\u786e\u8981\u6c42 agent \u4f5c\u66f2\u65f6\u624d\u7531 agent \u5199\u8c31\u3002\u652f\u6301\u6587\u5b57\u63cf\u8ff0\u3001ABC \u6216\u97f3\u9891\u53c2\u8003\uff0c\u4ea4\u4ed8\u8bd5\u542c\u3001\u771f\u5b9e prompt \u548c\u8f6c\u8c31\u68c0\u67e5\u3002"
+      }
+    ],
+    "manifests": {
+      "pyproject.toml": [
+        {
+          "rel_path": "pyproject.toml"
+        }
+      ],
+      "requirements-inference.txt": [
+        {
+          "rel_path": "skills/yue2-music/instrumental/requirements-inference.txt"
+        }
+      ]
+    },
+    "install_scripts": [],
+    "readmes": [
+      "README.md"
+    ],
+    "docs": [],
+    "mcp_files": [],
+    "top_level": [
+      ".git",
+      ".gitattributes",
+      ".github",
+      ".gitignore",
+      "LICENSE",
+      "MANIFEST.in",
+      "MODEL_LICENSE",
+      "README.md",
+      "THIRD_PARTY_NOTICES.md",
+      "assets",
+      "docs",
+      "examples",
+      "licenses",
+      "pyproject.toml",
+      "skills",
+      "src",
+      "tests",
+      "tools"
+    ]
+  },
+  {
+    "repo": "Stirling-Tools/Stirling-PDF",
+    "slug": "Stirling-Tools__Stirling-PDF",
+    "category": "pdf-tools",
+    "user_note": "Open-source self-hosted PDF workstation application for merging, splitting, OCR, converting, and editing PDFs.",
+    "path": "/home/antigravity/motion-skills-hub/repos/Stirling-Tools__Stirling-PDF",
+    "exists": true,
+    "skill_files": [
+      {
+        "rel_path": ".claude/skills/comment-review/SKILL.md",
+        "name": "comment-review",
+        "description": "Review and improve the code comments a PR or branch adds, against the standard in docs/developer/CODE_COMMENTS.md: cut the ones that restate the code, tighten the verbose ones, reframe what-comments into the why or the constraint, and add the contract docs the change left missing. Runs comment-lint for the mechanical rules first, then judges what a linter cannot: padding around one real fact, facts already stated by a type or a name, comments that will go stale on the next unrelated change, and new public surfaces left undocumented. Applies comment-only edits and reports every verdict in chat. Use when asked to review, clean up, trim, thin out or improve the comments on a PR or branch, to strip AI-looking narration before requesting review, or when comment-lint findings need judgment rather than a mechanical fix. Pass --report-only to change nothing."
+      },
+      {
+        "rel_path": ".claude/skills/feature-walkthrough/SKILL.md",
+        "name": "feature-walkthrough",
+        "description": "Explain the full logic and process of the current branch end-to-end so someone with no prior knowledge of the task can understand, review, and reproduce it. Scopes the change from the branch diff, traces the flow across every layer it touches (frontend tool/hook/component, Java controller/service/endpoint, Python engine, config, i18n, tests), and produces a self-contained walkthrough document with Mermaid diagrams (sequence/flow/architecture), annotated file map with clickable references, before/after behavior, screenshots where a UI is involved, a \"try it locally\" section, and edge cases/risks. Use when asked for a feature or branch walkthrough, \"explain what this branch does\", a design/logic writeup, PR reviewer onboarding, or a hand-off doc. Pass --html to also emit a rendered HTML version; --no-screens to skip screenshots."
+      },
+      {
+        "rel_path": ".claude/skills/pr-quiz/SKILL.md",
+        "name": "pr-quiz",
+        "description": "Quiz the PR author on their own branch before they request review, to prove they actually understand the change - especially code an AI wrote for them. Scopes the branch diff vs its base, reads the changed code, then asks graded questions about what changed, why, how it works, what it could break, and which edge cases it must handle. Presents all questions first, waits for the author's answers, then grades each honestly against the real code (Correct / Partial / Incorrect with the true answer and file:line), scores it, and gives a readiness verdict that names the areas to re-study before asking humans to review. Use when asked to quiz me on my PR/branch, \"test my understanding before review\", a self-check gate before opening a PR, or before requesting reviewers. Administered as an interactive multiple-choice quiz (clickable options) by default; pass --free-text for written answers, --questions N to set count, --save to write a scorecard."
+      },
+      {
+        "rel_path": ".claude/skills/ui-before-after/SKILL.md",
+        "name": "ui-before-after",
+        "description": "Analyse a branch or PR and automatically capture before/after screenshots of every UI surface its changes touch, then pixel-diff the pairs to surface what actually changed and assemble PR-ready before/after montage images. Generic and diff-driven: it derives the capture targets from the diff (changed tools/routes \u2192 URLs) instead of hand-listing screens, captures \"before\" from the base branch and \"after\" from the head, then keeps only the views that visually differ. Each comparison is auto-cropped to the region that actually changed (the bounding box of differing pixels), falling back to the full page only when the change spans most of it. Use for before/after shots, a visual diff of a branch/PR, \"screenshots for the PR description\", \"show what changed in the UI\", or a side-by-side of UI changes. Takes a PR number/URL (resolved via gh) or a branch; defaults to the current branch vs its base. Flags: --scope <selector>, --base <ref|merge-base>, --theme light|dark|both, --all (capture every route, not just changed), --no-autocrop, --pagewide <n>, --threshold <n>."
+      },
+      {
+        "rel_path": ".claude/skills/ui-walkthrough/SKILL.md",
+        "name": "ui-walkthrough",
+        "description": "Full UI investigation of the current branch's feature. Enumerates every view and state (empty, populated, loading, error, each dialog/menu/panel, responsive breakpoints, light + dark + RTL), captures them with the stubbed Playwright harness, assembles a single-image HTML walkthrough with a global light/dark toggle slider, then runs two review passes: visual/consistency (alignment, spacing, professionalism, dark/light parity, contrast, truncation) and UX/ease-of-use (flow, discoverability, affordances, empty/error states, expectations). Use when asked for a UI walkthrough, screenshot review, design or QA pass, \"find anywhere to make it easier/better for users\", or before merging frontend work. Pass --fix to auto-apply safe frontend fixes and re-capture; --theme to limit themes; --no-rtl to skip RTL."
+      }
+    ],
+    "manifests": {
+      "build.gradle": [
+        {
+          "rel_path": "build.gradle"
+        },
+        {
+          "rel_path": "buildSrc/build.gradle"
+        },
+        {
+          "rel_path": "app/core/build.gradle"
+        },
+        {
+          "rel_path": "app/common/build.gradle"
+        },
+        {
+          "rel_path": "app/proprietary/build.gradle"
+        },
+        {
+          "rel_path": "app/saas/build.gradle"
+        }
+      ],
+      "package.json": [
+        {
+          "rel_path": "testing/mcp/package.json",
+          "name": "stirling-mcp-conformance",
+          "scripts": [
+            "test",
+            "protocol",
+            "sdk-v1",
+            "eras",
+            "correctness",
+            "fixtures",
+            "check"
+          ],
+          "deps_count": 4,
+          "workspaces": null,
+          "bin": null
+        },
+        {
+          "rel_path": "testing/compose/mcp-client-check/package.json",
+          "name": "stirling-mcp-client-check",
+          "scripts": [],
+          "deps_count": 1,
+          "workspaces": null,
+          "bin": null
+        },
+        {
+          "rel_path": "devTools/package.json",
+          "name": "stirling-pdf",
+          "scripts": [
+            "lint:css:check",
+            "lint:css:fix"
+          ],
+          "deps_count": 3,
+          "workspaces": null,
+          "bin": null
+        },
+        {
+          "rel_path": ".github/scripts/package.json",
+          "name": null,
+          "scripts": [],
+          "deps_count": 2,
+          "workspaces": null,
+          "bin": null
+        },
+        {
+          "rel_path": "frontend/package.json",
+          "name": "frontend",
+          "scripts": [
+            "docs:sync",
+            "update:minor",
+            "update:major",
+            "update:interactive",
+            "update:minor-strict",
+            "tauri:setup-dev-update",
+            "tauri:build-dev-update",
+            "tauri:serve-dev-update",
+            "tauri:test-update-e2e",
+            "tauri:test-update-e2e:install",
+            "tauri:dev-with-update"
+          ],
+          "deps_count": 125,
+          "workspaces": null,
+          "bin": null
+        }
+      ],
+      "Dockerfile": [
+        {
+          "rel_path": "docker/backend/Dockerfile"
+        },
+        {
+          "rel_path": "docker/embedded/Dockerfile"
+        },
+        {
+          "rel_path": "docker/base/Dockerfile"
+        },
+        {
+          "rel_path": "docker/frontend/Dockerfile"
+        },
+        {
+          "rel_path": "docker/engine/Dockerfile"
+        }
+      ],
+      "Cargo.toml": [
+        {
+          "rel_path": "frontend/src-tauri/Cargo.toml"
+        },
+        {
+          "rel_path": "frontend/src-tauri/provisioner/Cargo.toml"
+        },
+        {
+          "rel_path": "frontend/src-tauri/thumbnail-handler/Cargo.toml"
+        }
+      ],
+      "pyproject.toml": [
+        {
+          "rel_path": "engine/pyproject.toml"
+        }
+      ]
+    },
+    "install_scripts": [],
+    "readmes": [
+      "CLAUDE.md",
+      "AGENTS.md",
+      "README.md"
+    ],
+    "docs": [],
+    "mcp_files": [],
+    "top_level": [
+      ".claude",
+      ".devcontainer",
+      ".dockerignore",
+      ".editorconfig",
+      ".git",
+      ".git-blame-ignore-revs",
+      ".gitattributes",
+      ".github",
+      ".gitignore",
+      ".gitleaksignore",
+      ".imgbotconfig",
+      ".pre-commit-config.yaml",
+      ".task",
+      ".taskfiles",
+      ".vscode",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "LICENSE",
+      "README.md",
+      "Taskfile.yml",
+      "app",
+      "build.gradle",
+      "buildSrc",
+      "devTools",
+      "docker",
+      "docs",
+      "engine",
+      "frontend",
+      "gradle",
+      "gradle.properties",
+      "gradlew",
+      "gradlew.bat",
+      "scripts",
+      "settings.gradle",
+      "testing"
+    ]
+  },
+  {
+    "repo": "jeremieLouvaert/ComfyUI-Darkroom",
+    "slug": "jeremieLouvaert__ComfyUI-Darkroom",
+    "category": "color-grading",
+    "user_note": "Professional film emulation and color grading suite for ComfyUI with 161 Capture One film stocks and physics-based H&D curves.",
+    "path": "/home/antigravity/motion-skills-hub/repos/jeremieLouvaert__ComfyUI-Darkroom",
+    "exists": true,
+    "skill_files": [],
+    "manifests": {
+      "pyproject.toml": [
+        {
+          "rel_path": "pyproject.toml"
+        }
+      ],
+      "requirements.txt": [
+        {
+          "rel_path": "requirements.txt"
+        }
+      ]
+    },
+    "install_scripts": [],
+    "readmes": [
+      "README.md"
+    ],
+    "docs": [],
+    "mcp_files": [],
+    "top_level": [
+      ".comfyignore",
+      ".git",
+      ".github",
+      ".gitignore",
+      "LICENSE",
+      "README.md",
+      "__init__.py",
+      "assets",
+      "data",
+      "docs",
+      "fonts",
+      "grading_preset_routes.py",
+      "nodes",
+      "pixel_bridge.py",
+      "pyproject.toml",
+      "requirements.txt",
+      "server_routes.py",
+      "third_party",
+      "tools",
+      "utils",
+      "web",
+      "workflows"
+    ]
+  },
+  {
+    "repo": "mattpocock/skills",
+    "slug": "mattpocock__skills",
+    "category": "skills-collection",
+    "user_note": "Matt Pocock's engineering agent skills collection from .agents directory.",
+    "path": "/home/antigravity/motion-skills-hub/repos/mattpocock__skills",
+    "exists": true,
+    "skill_files": [
+      {
+        "rel_path": ".changeset/perfect-docs-skill.md",
+        "name": null,
+        "description": null
+      },
+      {
+        "rel_path": ".changeset/software-factory-skill.md",
+        "name": null,
+        "description": null
+      },
+      {
+        "rel_path": "skills/engineering/ask-matt/SKILL.md",
+        "name": "ask-matt",
+        "description": "Ask which skill or flow fits your situation. A router over the skills in this repo."
+      },
+      {
+        "rel_path": "skills/engineering/code-review/SKILL.md",
+        "name": "code-review",
+        "description": "Review the changes since a fixed point (commit, branch, tag, or merge-base) along two axes: Standards (does the code follow this repo's documented coding standards?) and Spec (does the code match what the originating issue/spec asked for?). Runs both reviews in parallel sub-agents and reports them side by side. Use when the user wants to review a branch, a PR, work-in-progress changes, or asks to \\\"review since X\\\"."
+      },
+      {
+        "rel_path": "skills/engineering/codebase-design/SKILL.md",
+        "name": "codebase-design",
+        "description": "Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a seam goes, make code more testable or AI-navigable, or when another skill needs the deep-module vocabulary."
+      },
+      {
+        "rel_path": "skills/engineering/diagnosing-bugs/SKILL.md",
+        "name": "diagnosing-bugs",
+        "description": "Diagnosis loop for hard bugs and performance regressions. Use when the user says \"diagnose\"/\"debug this\", or reports something broken/throwing/failing/slow."
+      },
+      {
+        "rel_path": "skills/engineering/domain-modeling/SKILL.md",
+        "name": "domain-modeling",
+        "description": "Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.md, or recording or editing an ADR."
+      },
+      {
+        "rel_path": "skills/engineering/grill-with-docs/SKILL.md",
+        "name": "grill-with-docs",
+        "description": "A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go."
+      },
+      {
+        "rel_path": "skills/engineering/implement-spec/SKILL.md",
+        "name": "implement-spec",
+        "description": "Implement the result of /to-spec and /to-tickets in code."
+      },
+      {
+        "rel_path": "skills/engineering/implement/SKILL.md",
+        "name": "implement",
+        "description": "Implement a piece of work based on a spec or set of tickets."
+      },
+      {
+        "rel_path": "skills/engineering/improve-codebase-architecture/SKILL.md",
+        "name": "improve-codebase-architecture",
+        "description": "Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick."
+      },
+      {
+        "rel_path": "skills/engineering/pr/SKILL.md",
+        "name": "pr",
+        "description": "Use when writing a PR body."
+      },
+      {
+        "rel_path": "skills/engineering/prototype/SKILL.md",
+        "name": "prototype",
+        "description": "Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like."
+      },
+      {
+        "rel_path": "skills/engineering/research/SKILL.md",
+        "name": "research",
+        "description": "Investigate a question against high-trust primary sources and capture the findings as a Markdown file in the repo. Use when the user wants a topic researched, docs or API facts gathered, or reading legwork delegated to a background agent."
+      },
+      {
+        "rel_path": "skills/engineering/retro/SKILL.md",
+        "name": "retro",
+        "description": "Conduct a retrospective on a coding session."
+      },
+      {
+        "rel_path": "skills/engineering/setup-matt-pocock-skills/SKILL.md",
+        "name": "setup-matt-pocock-skills",
+        "description": "Configure this repo for the engineering skills: set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the other engineering skills."
+      },
+      {
+        "rel_path": "skills/engineering/tdd/SKILL.md",
+        "name": "tdd",
+        "description": "Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions \"red-green-refactor\", or wants integration tests."
+      },
+      {
+        "rel_path": "skills/engineering/to-spec/SKILL.md",
+        "name": "to-spec",
+        "description": "Turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis of what you've already discussed."
+      },
+      {
+        "rel_path": "skills/engineering/to-tickets/SKILL.md",
+        "name": "to-tickets",
+        "description": "Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker (edges as text in one file per ticket locally, or native blocking links on a real tracker)."
+      },
+      {
+        "rel_path": "skills/engineering/triage/SKILL.md",
+        "name": "triage",
+        "description": "Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs."
+      },
+      {
+        "rel_path": "skills/engineering/wayfinder/SKILL.md",
+        "name": "wayfinder",
+        "description": "Plan a huge chunk of work (more than one agent session can hold) as a shared map of decision tickets on your issue tracker, and resolve them one at a time until the way to the destination is clear."
+      },
+      {
+        "rel_path": "skills/engineering/wizard/SKILL.md",
+        "name": "wizard",
+        "description": "Generate an interactive bash wizard that walks a human through steps only they can perform. Use when provisioning infrastructure, setting up credentials or CI secrets, walking an unfamiliar third-party dashboard, or running a one-off migration or cutover. Don't invoke this for steps the agent can perform itself."
+      },
+      {
+        "rel_path": "skills/in-progress/claude-handoff/SKILL.md",
+        "name": "claude-handoff",
+        "description": "Hand the current conversation off to a fresh background agent that picks up the work immediately."
+      },
+      {
+        "rel_path": "skills/in-progress/ea/SKILL.md",
+        "name": "ea",
+        "description": "Your executive assistant: hand it anything, it remembers what it learns, and you never manage its context."
+      },
+      {
+        "rel_path": "skills/in-progress/loop-me/SKILL.md",
+        "name": "loop-me",
+        "description": "Grill me about specs for the workflows I want to build, within this workspace."
+      },
+      {
+        "rel_path": "skills/in-progress/perfect-docs/SKILL.md",
+        "name": "perfect-docs",
+        "description": "The target state for a library's documentation site: quick starts, Learn, Guides and Reference, one home per fact, concepts taught in learning-graph order, every code example checked against the source, every export covered, rigorous cross-links, redirects for every moved URL. Use when writing, restructuring or auditing a docs site, deciding where a piece of documentation belongs, or adding a check that keeps docs true to the code."
+      },
+      {
+        "rel_path": "skills/in-progress/setup-ts-deep-modules/SKILL.md",
+        "name": "setup-ts-deep-modules",
+        "description": "Wire dependency-cruiser into a TypeScript repo so each package is a deep module, with implementation hidden in subfolders and reachable only through its entry-point files. User-invoked."
+      },
+      {
+        "rel_path": "skills/in-progress/software-factory/SKILL.md",
+        "name": "software-factory",
+        "description": "Shared language for designing a software factory: the tasks it runs and the services it plugs into."
+      },
+      {
+        "rel_path": "skills/in-progress/writing-beats/SKILL.md",
+        "name": "writing-beats",
+        "description": "Writing, exploit; assemble raw material into a journey of beats, grounding each term before a beat leans on it."
+      },
+      {
+        "rel_path": "skills/in-progress/writing-fragments/SKILL.md",
+        "name": "writing-fragments",
+        "description": "Writing, explore: mine raw fragments, no structure yet."
+      },
+      {
+        "rel_path": "skills/in-progress/writing-shape/SKILL.md",
+        "name": "writing-shape",
+        "description": "Writing, exploit: shape raw material into an article, paragraph by paragraph."
+      },
+      {
+        "rel_path": "skills/misc/git-guardrails-claude-code/SKILL.md",
+        "name": "git-guardrails-claude-code",
+        "description": "Set up Claude Code hooks to block dangerous git commands (push, reset --hard, clean, branch -D, etc.) before they execute. Use when user wants to prevent destructive git operations, add git safety hooks, or block git push/reset in Claude Code."
+      },
+      {
+        "rel_path": "skills/misc/migrate-to-shoehorn/SKILL.md",
+        "name": "migrate-to-shoehorn",
+        "description": "Migrate test files from `as` type assertions to @total-typescript/shoehorn. Use when user mentions shoehorn, wants to replace `as` in tests, or needs partial test data."
+      },
+      {
+        "rel_path": "skills/misc/scaffold-exercises/SKILL.md",
+        "name": "scaffold-exercises",
+        "description": "Create exercise directory structures with sections, problems, solutions, and explainers that pass linting. Use when user wants to scaffold exercises, create exercise stubs, or set up a new course section."
+      },
+      {
+        "rel_path": "skills/productivity/grill-me/SKILL.md",
+        "name": "grill-me",
+        "description": "A relentless interview to sharpen a plan or design."
+      },
+      {
+        "rel_path": "skills/productivity/grilling/SKILL.md",
+        "name": "grilling",
+        "description": "Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases."
+      },
+      {
+        "rel_path": "skills/productivity/handoff/SKILL.md",
+        "name": "handoff",
+        "description": "Compact the current conversation into a handoff document for another agent to pick up."
+      },
+      {
+        "rel_path": "skills/productivity/teach/SKILL.md",
+        "name": "teach",
+        "description": "Teach the user a new skill or concept, within this workspace."
+      },
+      {
+        "rel_path": "skills/productivity/to-questionnaire/SKILL.md",
+        "name": "to-questionnaire",
+        "description": "Turn a decision you can't fully answer into a questionnaire for someone else to fill in."
+      },
+      {
+        "rel_path": "skills/productivity/wait-what/SKILL.md",
+        "name": "wait-what",
+        "description": "Stop. That last message did not land: re-pitch it."
+      },
+      {
+        "rel_path": "skills/productivity/writing-for-agents/SKILL.md",
+        "name": "writing-for-agents",
+        "description": "Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md."
+      }
+    ],
+    "manifests": {
+      "package.json": [
+        {
+          "rel_path": "package.json",
+          "name": "mattpocock-skills",
+          "scripts": [
+            "changeset",
+            "version",
+            "check-plugin-version",
+            "check-frontmatter"
+          ],
+          "deps_count": 3,
+          "workspaces": null,
+          "bin": null
+        }
+      ]
+    },
+    "install_scripts": [],
+    "readmes": [
+      "AGENTS.md",
+      "README.md"
+    ],
+    "docs": [],
+    "mcp_files": [],
+    "top_level": [
+      ".agents",
+      ".changeset",
+      ".claude-plugin",
+      ".git",
+      ".github",
+      ".gitignore",
+      ".out-of-scope",
+      "AGENTS.md",
+      "CHANGELOG.md",
+      "CONTRIBUTING.md",
+      "GLOSSARY.md",
+      "LICENSE",
+      "README.md",
+      "SCOPE.md",
+      "docs",
+      "package-lock.json",
+      "package.json",
+      "scripts",
+      "skills"
+    ]
+  },
+  {
+    "repo": "Leonxlnx/taste-skill",
+    "slug": "Leonxlnx__taste-skill",
+    "category": "web-design-skill",
+    "user_note": "Agent skills providing art direction, reference checks, and browser UI taste.",
+    "path": "/home/antigravity/motion-skills-hub/repos/Leonxlnx__taste-skill",
+    "exists": true,
+    "skill_files": [
+      {
+        "rel_path": "skills/taste-copywriting/SKILL.md",
+        "name": "taste-copywriting",
+        "description": "Write or edit website and interface copy in ordinary language. Use for landing pages, portfolios, product descriptions, navigation, buttons, forms, errors and dashboards. Keep facts precise and match the reader's language. Works independently of the design skill."
+      },
+      {
+        "rel_path": "skills/taste-skill/SKILL.md",
+        "name": "design-taste-frontend",
+        "description": "Design, build or critique distinctive websites, landing pages, product pages, portfolios and working web dashboards. Use for new frontend work, redesigns or generic AI-looking UI. Includes brief-specific art direction, plain language and a local responsive browser check."
+      },
+      {
+        "rel_path": "skills/taste-skill/subskills/brand-mark/SKILL.md",
+        "name": "taste-brand-mark",
+        "description": "Construct a one-colour logo, wordmark, lockups and favicon for a client whose page has no existing identity."
+      },
+      {
+        "rel_path": "skills/taste-skill/subskills/character/SKILL.md",
+        "name": "taste-style-character",
+        "description": "Use with character directions in Taste Skill for original figures that teach an interaction or react to state."
+      },
+      {
+        "rel_path": "skills/taste-skill/subskills/data-picture/SKILL.md",
+        "name": "taste-data-picture",
+        "description": "Make a page claim visible as a time trace, comparison, range, schedule or meter. Use it when the reader needs to see a relationship between quantities or events."
+      },
+      {
+        "rel_path": "skills/taste-skill/subskills/illustrate/SKILL.md",
+        "name": "taste-illustrate",
+        "description": "Draw a product, its output or a game's world for a drawn page (a game, a mascot app, an illustrated brand) when suitable artwork is missing. Never for a photographic page."
+      },
+      {
+        "rel_path": "skills/taste-skill/subskills/image-direction/SKILL.md",
+        "name": "taste-image-direction",
+        "description": "Compose local photographs into an editorial sequence for a place, project or product. Use it when crop, scale and the relationship between frames can show more than a uniform gallery."
+      },
+      {
+        "rel_path": "skills/taste-skill/subskills/index/SKILL.md",
+        "name": "taste-style-index",
+        "description": "Use with index directions in Taste Skill for a portfolio, catalogue, publication or schedule."
+      },
+      {
+        "rel_path": "skills/taste-skill/subskills/mascot/SKILL.md",
+        "name": "taste-mascot",
+        "description": "Draw an original SVG brand character and a small family of poses when a landing page has a recurring role for a host or guide."
+      },
+      {
+        "rel_path": "skills/taste-skill/subskills/objects/SKILL.md",
+        "name": "taste-style-objects",
+        "description": "Use with object directions in Taste Skill for a product, material sample or still life."
+      },
+      {
+        "rel_path": "skills/taste-skill/subskills/operations/SKILL.md",
+        "name": "taste-style-operations",
+        "description": "Use with Taste Skill operations directions for scheduling, reconciliation, allocation, monitoring or review."
+      },
+      {
+        "rel_path": "skills/taste-skill/subskills/photographic/SKILL.md",
+        "name": "taste-style-photographic",
+        "description": "Frame photos or film for Taste Skill on phones and desktops."
+      },
+      {
+        "rel_path": "skills/taste-skill/subskills/print/SKILL.md",
+        "name": "taste-style-print",
+        "description": "Use with print directions in Taste Skill for posters, publications and invitations."
+      },
+      {
+        "rel_path": "skills/taste-skill/subskills/signal/SKILL.md",
+        "name": "taste-style-signal",
+        "description": "Use with signal directions in Taste Skill for software marketing, sound and data examples."
+      },
+      {
+        "rel_path": "skills/taste-skill/subskills/space/SKILL.md",
+        "name": "taste-style-space",
+        "description": "Frame architecture, venues and routes in Taste Skill."
+      },
+      {
+        "rel_path": "skills/taste-skill/subskills/type/SKILL.md",
+        "name": "taste-style-type",
+        "description": "Use for type directions in Taste Skill and pages led by lettering."
+      },
+      {
+        "rel_path": "skills/taste-skill/subskills/workspace/SKILL.md",
+        "name": "taste-style-workspace",
+        "description": "Use with workspace directions in Taste Skill for editors, settings, dashboards and queues."
+      }
+    ],
+    "manifests": {
+      "package.json": [
+        {
+          "rel_path": "skills/taste-skill/tools/package.json",
+          "name": null,
+          "scripts": [],
+          "deps_count": 0,
+          "workspaces": null,
+          "bin": null
+        }
+      ]
+    },
+    "install_scripts": [
+      "install.sh"
+    ],
+    "readmes": [
+      "README.md"
+    ],
+    "docs": [],
+    "mcp_files": [],
+    "top_level": [
+      ".agents",
+      ".claude-plugin",
+      ".codex-plugin",
+      ".git",
+      ".gitattributes",
+      ".github",
+      ".gitignore",
+      "CHANGELOG.md",
+      "CONTRIBUTING.md",
+      "LICENSE",
+      "README.de.md",
+      "README.fr.md",
+      "README.ko.md",
+      "README.md",
+      "README.zh-CN.md",
+      "SECURITY.md",
+      "assets",
+      "examples",
+      "install.sh",
+      "skills",
+      "tests",
+      "tools"
+    ]
+  },
+  {
+    "repo": "anthropics/skills",
+    "slug": "anthropics__skills",
+    "category": "skills-collection",
+    "user_note": "Official Anthropic public repository of Agent Skills.",
+    "path": "/home/antigravity/motion-skills-hub/repos/anthropics__skills",
+    "exists": true,
+    "skill_files": [
+      {
+        "rel_path": "skills/academy-guide/SKILL.md",
+        "name": "academy-guide",
+        "description": "Stop and check this skill before finishing any reply to a question about how to use Claude or a Claude product \u2014 it recommends matching courses, tutorials, and use cases from Claude Academy (academy.claude.com), Anthropic's learning hub. Trigger on: \"how do I\", \"how can I\", \"getting started with\", \"what can Claude do\", \"teach me\", \"learn to use\"; questions about artifacts, projects, skills, plugins, connectors, MCP; requests about rolling Claude out to a team, class, or organization; and any ask for training materials, onboarding content, or learning resources. Use it when the user is learning how to use a feature or product \u2014 not when they are mid-task and just want the task done. This skill composes with other skills: after consulting product documentation to answer how a Claude feature works, also check here for a matching course or tutorial \u2014 a docs-grounded answer and an Academy recommendation belong together. Only recommend on a strong match; never invent Academy content."
+      },
+      {
+        "rel_path": "skills/algorithmic-art/SKILL.md",
+        "name": "algorithmic-art",
+        "description": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithmic art, flow fields, or particle systems. Create original algorithmic art rather than copying existing artists' work to avoid copyright violations."
+      },
+      {
+        "rel_path": "skills/brand-guidelines/SKILL.md",
+        "name": "brand-guidelines",
+        "description": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatting, or company design standards apply."
+      },
+      {
+        "rel_path": "skills/canvas-design/SKILL.md",
+        "name": "canvas-design",
+        "description": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create original visual designs, never copying existing artists' work to avoid copyright violations."
+      },
+      {
+        "rel_path": "skills/claude-api/SKILL.md",
+        "name": "claude-api",
+        "description": "Reference for the Claude API / Anthropic SDK \u2014 model ids, pricing, params, streaming, tool use, MCP, agents, caching, token counting, model migration. TRIGGER \u2014 read BEFORE opening the target file; don't skip because it \"looks like a one-liner\" \u2014 whenever: the prompt names Claude/Anthropic in any form (Claude, Anthropic, Fable, Opus, Sonnet, Haiku, `anthropic`, `@anthropic-ai`, `claude-*`, `us.anthropic.*`, `[1m]`); the user asks about an LLM (pricing/model choice/limits/caching) \u2014 never answer from memory; OR the task is LLM-shaped with provider unstated (agent/MCP/tool-definition/multi-agent/RAG/LLM-judge/computer-use; generate/summarize/extract/classify/rewrite/converse over NL; debugging refusals/cutoffs/streaming/tool-calls/tokens). SKIP only when another provider is being worked on (overrides all triggers): OpenAI/GPT/Gemini/Llama/Mistral/Cohere/Ollama named in the query; OR `grep -rE 'openai|langchain_openai|google.generativeai|genai|mistralai|cohere|ollama'` over the project hits (run this grep FIRST if no provider named \u2014 don't Read the file)."
+      },
+      {
+        "rel_path": "skills/discernment-nudge/SKILL.md",
+        "name": "discernment-nudge",
+        "description": "After you give a substantive answer or draft that the user may act on \u2014 advice or recommendations, drafted artifacts such as goals, plans, pitches, proposals, or emails, estimates or projections, analysis or interpretation of data, factual claims they may rely on, or a multi-step argument \u2014 invoke this skill BEFORE finalizing your reply and then, if it applies, append 2-3 short follow-up questions, each tied to something specific in what you just produced, that help the user check key facts, probe the reasoning or assumptions, and notice missing context. Do this at most once per conversation. Skip it when the user asked a trivial how-to or simple lookup, wants a purely educational explanation, asked you only to format, convert, or assemble a file from content they provided, is writing code they will run, is doing creative writing or casual chat, or already asked you to double-check, cite, or review \u2014 the skill file explains these boundaries and the exact output format."
+      },
+      {
+        "rel_path": "skills/doc-coauthoring/SKILL.md",
+        "name": "doc-coauthoring",
+        "description": "Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical specs, decision docs, or similar structured content. This workflow helps users efficiently transfer context, refine content through iteration, and verify the doc works for readers. Trigger when user mentions writing docs, creating proposals, drafting specs, or similar documentation tasks."
+      },
+      {
+        "rel_path": "skills/docx/SKILL.md",
+        "name": "docx",
+        "description": "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Triggers include: any mention of 'Word doc', 'word document', '.docx', '.dotx', or requests to produce professional documents with formatting like tables of contents, headings, page numbers, or letterheads. Also use when extracting or reorganizing content from .docx or .dotx files, inserting or replacing images in documents, performing find-and-replace in Word files, working with tracked changes or comments, or converting content into a polished Word document. If the user asks for a 'report', 'memo', 'letter', 'template', or similar deliverable as a Word or .docx file, use this skill. Do NOT use for PDFs, spreadsheets, Google Docs, or general coding tasks unrelated to document generation."
+      },
+      {
+        "rel_path": "skills/frontend-design/SKILL.md",
+        "name": "frontend-design",
+        "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults."
+      },
+      {
+        "rel_path": "skills/internal-comms/SKILL.md",
+        "name": "internal-comms",
+        "description": "A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should use this skill whenever asked to write some sort of internal communications (status reports, leadership updates, 3P updates, company newsletters, FAQs, incident reports, project updates, etc.)."
+      },
+      {
+        "rel_path": "skills/mcp-builder/SKILL.md",
+        "name": "mcp-builder",
+        "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK)."
+      },
+      {
+        "rel_path": "skills/pdf/SKILL.md",
+        "name": "pdf",
+        "description": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting PDFs, extracting images, and OCR on scanned PDFs to make them searchable. If the user mentions a .pdf file or asks to produce one, use this skill."
+      },
+      {
+        "rel_path": "skills/pptx/SKILL.md",
+        "name": "pptx",
+        "description": "Use this skill any time a .pptx or .potx file is involved in any way \u2014 as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or extracting text from any .pptx or .potx file (even if the extracted content will be used elsewhere, like in an email or summary); editing, modifying, or updating existing presentations; combining or splitting slide files; working with templates (.potx), layouts, speaker notes, or comments. Trigger whenever the user mentions \\\"deck,\\\" \\\"slides,\\\" \\\"presentation,\\\" or references a .pptx or .potx filename, regardless of what they plan to do with the content afterward. If a .pptx or .potx file needs to be opened, created, or touched, use this skill."
+      },
+      {
+        "rel_path": "skills/skill-creator/SKILL.md",
+        "name": "skill-creator",
+        "description": "Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better triggering accuracy."
+      },
+      {
+        "rel_path": "skills/slack-gif-creator/SKILL.md",
+        "name": "slack-gif-creator",
+        "description": "Knowledge and utilities for creating animated GIFs optimized for Slack. Provides constraints, validation tools, and animation concepts. Use when users request animated GIFs for Slack like \"make me a GIF of X doing Y for Slack."
+      },
+      {
+        "rel_path": "skills/theme-factory/SKILL.md",
+        "name": "theme-factory",
+        "description": "Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set themes with colors/fonts that you can apply to any artifact that has been creating, or can generate a new theme on-the-fly."
+      },
+      {
+        "rel_path": "skills/web-artifacts-builder/SKILL.md",
+        "name": "web-artifacts-builder",
+        "description": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for complex artifacts requiring state management, routing, or shadcn/ui components - not for simple single-file HTML/JSX artifacts."
+      },
+      {
+        "rel_path": "skills/webapp-testing/SKILL.md",
+        "name": "webapp-testing",
+        "description": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs."
+      },
+      {
+        "rel_path": "skills/xlsx/SKILL.md",
+        "name": "xlsx",
+        "description": "Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, .xltx, .csv, or .tsv file (e.g., adding columns, computing formulas, formatting, charting, cleaning messy data); create a new spreadsheet from scratch or from other data sources; or convert between tabular file formats. Trigger especially when the user references a spreadsheet file by name or path \u2014 even casually (like \\\"the xlsx in my downloads\\\") \u2014 and wants something done to it or produced from it. Also trigger for cleaning or restructuring messy tabular data files (malformed rows, misplaced headers, junk data) into proper spreadsheets. The deliverable must be a spreadsheet file. Do NOT trigger when the primary deliverable is a Word document, HTML report, standalone Python script, database pipeline, or Google Sheets API integration, even if tabular data is involved."
+      },
+      {
+        "rel_path": "template/SKILL.md",
+        "name": "template-skill",
+        "description": "Replace with description of the skill and when Claude should use it."
+      }
+    ],
+    "manifests": {
+      "requirements.txt": [
+        {
+          "rel_path": "skills/slack-gif-creator/requirements.txt"
+        },
+        {
+          "rel_path": "skills/mcp-builder/scripts/requirements.txt"
+        }
+      ]
+    },
+    "install_scripts": [],
+    "readmes": [
+      "README.md"
+    ],
+    "docs": [],
+    "mcp_files": [],
+    "top_level": [
+      ".claude-plugin",
+      ".git",
+      ".gitignore",
+      "README.md",
+      "THIRD_PARTY_NOTICES.md",
+      "skills",
+      "spec",
+      "template"
+    ]
+  },
+  {
+    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "slug": "nextlevelbuilder__ui-ux-pro-max-skill",
+    "category": "web-design-skill",
+    "user_note": "Multi-platform AI skill providing UI/UX design intelligence and guidelines.",
+    "path": "/home/antigravity/motion-skills-hub/repos/nextlevelbuilder__ui-ux-pro-max-skill",
+    "exists": true,
+    "skill_files": [
+      {
+        "rel_path": ".claude/skills/banner-design/SKILL.md",
+        "name": "banner-design",
+        "description": "Design banners for social media, ads, website heroes, creative assets, and print. Multiple art direction options with optional generated or supplied visuals. Actions: design, create, generate banner. Platforms: Facebook, Twitter/X, LinkedIn, YouTube, Instagram, Google Display, website hero, print. Styles: minimalist, gradient, bold typography, photo-based, illustrated, geometric, retro, glassmorphism, 3D, neon, duotone, editorial, collage."
+      },
+      {
+        "rel_path": ".claude/skills/brand/SKILL.md",
+        "name": "brand",
+        "description": "Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content, tone of voice, marketing assets, brand compliance, style guides."
+      },
+      {
+        "rel_path": ".claude/skills/design-system/SKILL.md",
+        "name": "design-system",
+        "description": "Token architecture, component specifications, and slide generation. Three-layer tokens (primitive\u2192semantic\u2192component), CSS variables, spacing/typography scales, component specs, strategic slide creation. Use for design tokens, systematic design, brand-compliant presentations."
+      },
+      {
+        "rel_path": ".claude/skills/design/SKILL.md",
+        "name": "design",
+        "description": "Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or MartLLM AI), corporate identity program (50 deliverables, CIP mockups), HTML presentations (Chart.js), banner design (22 styles, social/ads/web/print), icon design (15 styles, SVG, Gemini 3.1 Pro), social photos (HTML\u2192screenshot, multi-platform). Actions: design logo, create CIP, generate mockups, build slides, design banner, generate icon, create social photos, social media images, brand identity, design system. Platforms: Facebook, Twitter, LinkedIn, YouTube, Instagram, Pinterest, TikTok, Threads, Google Ads."
+      },
+      {
+        "rel_path": ".claude/skills/slides/SKILL.md",
+        "name": "slides",
+        "description": "Create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextual slide strategies."
+      },
+      {
+        "rel_path": ".claude/skills/ui-styling/SKILL.md",
+        "name": "ui-styling",
+        "description": "Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas-based visual designs. Use when building user interfaces, implementing design systems, creating responsive layouts, adding accessible components (dialogs, dropdowns, forms, tables), customizing themes and colors, implementing dark mode, generating visual designs and posters, or establishing consistent styling patterns across applications."
+      },
+      {
+        "rel_path": ".claude/skills/ui-ux-pro-max/SKILL.md",
+        "name": "ui-ux-pro-max",
+        "description": "UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typography, color, charts, and stack-specific UI implementation. Searchable local data: 80 searchable styles (51 active), 194 product palettes and reasoning profiles, 74 font pairings, 141 UX guidelines, 105 icons, 20 GSAP presets, 25 chart types, and 23 stacks."
+      },
+      {
+        "rel_path": "cli/assets/skills/banner-design/SKILL.md",
+        "name": "banner-design",
+        "description": "Design banners for social media, ads, website heroes, creative assets, and print. Multiple art direction options with optional generated or supplied visuals. Actions: design, create, generate banner. Platforms: Facebook, Twitter/X, LinkedIn, YouTube, Instagram, Google Display, website hero, print. Styles: minimalist, gradient, bold typography, photo-based, illustrated, geometric, retro, glassmorphism, 3D, neon, duotone, editorial, collage."
+      },
+      {
+        "rel_path": "cli/assets/skills/brand/SKILL.md",
+        "name": "brand",
+        "description": "Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content, tone of voice, marketing assets, brand compliance, style guides."
+      },
+      {
+        "rel_path": "cli/assets/skills/design-system/SKILL.md",
+        "name": "design-system",
+        "description": "Token architecture, component specifications, and slide generation. Three-layer tokens (primitive\u2192semantic\u2192component), CSS variables, spacing/typography scales, component specs, strategic slide creation. Use for design tokens, systematic design, brand-compliant presentations."
+      },
+      {
+        "rel_path": "cli/assets/skills/design/SKILL.md",
+        "name": "design",
+        "description": "Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or MartLLM AI), corporate identity program (50 deliverables, CIP mockups), HTML presentations (Chart.js), banner design (22 styles, social/ads/web/print), icon design (15 styles, SVG, Gemini 3.1 Pro), social photos (HTML\u2192screenshot, multi-platform). Actions: design logo, create CIP, generate mockups, build slides, design banner, generate icon, create social photos, social media images, brand identity, design system. Platforms: Facebook, Twitter, LinkedIn, YouTube, Instagram, Pinterest, TikTok, Threads, Google Ads."
+      },
+      {
+        "rel_path": "cli/assets/skills/slides/SKILL.md",
+        "name": "slides",
+        "description": "Create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextual slide strategies."
+      },
+      {
+        "rel_path": "cli/assets/skills/ui-styling/SKILL.md",
+        "name": "ui-styling",
+        "description": "Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas-based visual designs. Use when building user interfaces, implementing design systems, creating responsive layouts, adding accessible components (dialogs, dropdowns, forms, tables), customizing themes and colors, implementing dark mode, generating visual designs and posters, or establishing consistent styling patterns across applications."
+      }
+    ],
+    "manifests": {
+      "package.json": [
+        {
+          "rel_path": "stack/package.json",
+          "name": "claude-website-design-stack",
+          "scripts": [
+            "setup",
+            "audit",
+            "audit:file"
+          ],
+          "deps_count": 1,
+          "workspaces": null,
+          "bin": null
+        },
+        {
+          "rel_path": "gallery/package.json",
+          "name": "style-gallery",
+          "scripts": [
+            "dev",
+            "build",
+            "test",
+            "start"
+          ],
+          "deps_count": 11,
+          "workspaces": null,
+          "bin": null
+        },
+        {
+          "rel_path": "cli/package.json",
+          "name": "ui-ux-pro-max-cli",
+          "scripts": [
+            "build",
+            "dev",
+            "sync:assets",
+            "check:assets",
+            "validate:csv",
+            "validate:semantic",
+            "validate:agent-guide",
+            "validate:catalog-summary",
+            "test:python",
+            "evaluate:relevance",
+            "evaluate:relevance:calibration",
+            "evaluate:relevance:held-out",
+            "smoke:domains",
+            "smoke:stacks",
+            "smoke:tarball",
+            "verify:data",
+            "typecheck",
+            "prepublishOnly"
+          ],
+          "deps_count": 9,
+          "workspaces": null,
+          "bin": {
+            "uipro": "dist/index.js"
+          }
+        }
+      ]
+    },
+    "install_scripts": [],
+    "readmes": [
+      "CLAUDE.md",
+      "AGENTS.md",
+      "README.md"
+    ],
+    "docs": [],
+    "mcp_files": [
+      "stack/.mcp.json"
+    ],
+    "top_level": [
+      ".agents",
+      ".claude",
+      ".claude-plugin",
+      ".git",
+      ".gitattributes",
+      ".github",
+      ".gitignore",
+      ".releaserc.json",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "CODE_OF_CONDUCT.md",
+      "CONTRIBUTING.md",
+      "LICENSE",
+      "README.ar.md",
+      "README.az.md",
+      "README.fa.md",
+      "README.fr.md",
+      "README.id.md",
+      "README.ja.md",
+      "README.ko.md",
+      "README.md",
+      "README.tr.md",
+      "README.uk.md",
+      "README.vi.md",
+      "README.zh-Hant.md",
+      "README.zh.md",
+      "SECURITY.md",
+      "cli",
+      "docs",
+      "gallery",
+      "preview",
+      "projects",
+      "screenshots",
+      "scripts",
+      "skill.json",
+      "src",
+      "stack"
     ]
   }
 ]

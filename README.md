@@ -1,24 +1,21 @@
 # Motion & Animation Skills Hub (`/home/antigravity/motion-skills-hub`)
 
-All 63 GitHub repositories, their installed runtimes/dependencies, and their detailed Antigravity skills live inside this single unified folder.
+All 79 verified GitHub repositories, their installed runtimes/dependencies, and 80 Antigravity skills (`79` repo skills + `motion-skills-hub`) live inside this single unified folder.
 
 ## Folder Structure
 
 ```text
 /home/antigravity/motion-skills-hub/
-├── repos.json            # Master list of all tracked GitHub repositories
-├── manifest.json         # Complete indexed catalog (repos + install status + 2,188+ sub-skills)
+├── repos.json            # Master list of all 79 tracked GitHub repositories
+├── manifest.json         # Complete indexed catalog (79 repos + install status + 2,364 indexed SKILL.md files)
 ├── CATALOG.md            # Human & agent searchable catalog of every repo and sub-skill
 ├── .agents/
 │   └── skills.json       # Registers ./skills/ for automatic Antigravity discovery
-├── repos/                # Git clones (<owner>__<repo>) for all repositories
-├── skills/               # Detailed SKILL.md directories (1 per repo + motion-skills-hub manager + preserved sub-skills)
+├── repos/                # Git clones (<owner>__<repo>) for all 79 repositories
+├── skills/               # Detailed SKILL.md directories (79 repo skills + motion-skills-hub manager + preserved sub-skills)
 ├── venvs/                # Isolated Python virtual environments (core + per-repo venvs)
 ├── tools/                # Installed standalone binaries (e.g. Blender 5.3)
-├── scripts/
-│   ├── hub.py            # CLI to list, search, sync, and add new GitHub repos into this folder
-│   ├── clone_all.py      # Parallel cloner/updater for repos.json
-│   └── audit_repos.py    # Repository and SKILL.md inventory scanner
+├── scripts/              # Hub management scripts (hub.py, clone_all.py, audit_repos.py, install_all.py, build_skills.py)
 └── logs/                 # Clone, audit, and install verification logs
 ```
 

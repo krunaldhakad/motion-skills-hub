@@ -1,7 +1,7 @@
 # Motion Skills Hub — Complete Catalog
 
-- **Total Repositories:** 63
-- **Original `SKILL.md` Files Indexed:** 2193
+- **Total Repositories:** 79
+- **Original `SKILL.md` Files Indexed:** 2364
 - **Hub Manager Skill:** `skills/motion-skills-hub/SKILL.md`
 
 | # | Repository | Skill Name | Category | Install Status | Original Skills |
@@ -55,7 +55,7 @@
 | 47 | `haidrrrry/claude-remotion-skill` | [`claude-remotion-skill`](file:///home/antigravity/motion-skills-hub/skills/claude-remotion-skill/SKILL.md) | `remotion-video` | `skills-ready` | 1 |
 | 48 | `erwtj/IkSound` | [`iksound-downloader`](file:///home/antigravity/motion-skills-hub/skills/iksound-downloader/SKILL.md) | `audio-assets` | `installed` | 0 |
 | 49 | `ComposioHQ/awesome-claude-skills` | [`composio-awesome-claude-skills`](file:///home/antigravity/motion-skills-hub/skills/composio-awesome-claude-skills/SKILL.md) | `skills-collection` | `installed` | 864 |
-| 50 | `alirezarezvani/claude-skills` | [`alirezarezvani-claude-skills`](file:///home/antigravity/motion-skills-hub/skills/alirezarezvani-claude-skills/SKILL.md) | `skills-collection` | `installed` | 505 |
+| 50 | `alirezarezvani/claude-skills` | [`alirezarezvani-claude-skills`](file:///home/antigravity/motion-skills-hub/skills/alirezarezvani-claude-skills/SKILL.md) | `skills-collection` | `installed` | 519 |
 | 51 | `VoltAgent/claude-code-skills` | [`voltagent-claude-code-skills`](file:///home/antigravity/motion-skills-hub/skills/voltagent-claude-code-skills/SKILL.md) | `skills-collection` | `source-ready` | 0 |
 | 52 | `AgriciDaniel/claude-seo` | [`claude-seo`](file:///home/antigravity/motion-skills-hub/skills/claude-seo/SKILL.md) | `seo-skills` | `installed` | 38 |
 | 53 | `ConardLi/garden-skills` | [`garden-skills`](file:///home/antigravity/motion-skills-hub/skills/garden-skills/SKILL.md) | `skills-collection` | `installed` | 8 |
@@ -69,3 +69,19 @@
 | 61 | `Barty-Bart/motion-graphics` | [`barty-motion-graphics`](file:///home/antigravity/motion-skills-hub/skills/barty-motion-graphics/SKILL.md) | `motion-graphics` | `skills-ready` | 6 |
 | 62 | `mojs/mojs` | [`mojs-animation`](file:///home/antigravity/motion-skills-hub/skills/mojs-animation/SKILL.md) | `web-animation` | `installed` | 0 |
 | 63 | `astrofox-io/astrofox` | [`astrofox-visualizer`](file:///home/antigravity/motion-skills-hub/skills/astrofox-visualizer/SKILL.md) | `audio-visualizer` | `installed` | 0 |
+| 64 | `samuelgursky/davinci-resolve-mcp` | [`davinci-resolve-mcp`](file:///home/antigravity/motion-skills-hub/skills/davinci-resolve-mcp/SKILL.md) | `davinci-resolve` | `installed` | 41 |
+| 65 | `tmoroney/auto-subs` | [`auto-subs`](file:///home/antigravity/motion-skills-hub/skills/auto-subs/SKILL.md) | `video-subtitles` | `installed` | 4 |
+| 66 | `zelikos/davincibox` | [`davincibox`](file:///home/antigravity/motion-skills-hub/skills/davincibox/SKILL.md) | `davinci-resolve` | `source-ready` | 0 |
+| 67 | `EdvinNilsson/ffmpeg_encoder_plugin` | [`ffmpeg-encoder-plugin`](file:///home/antigravity/motion-skills-hub/skills/ffmpeg-encoder-plugin/SKILL.md) | `davinci-resolve` | `source-ready` | 0 |
+| 68 | `emircbngl/davinci-resolve-mcp-free` | [`davinci-resolve-mcp-free`](file:///home/antigravity/motion-skills-hub/skills/davinci-resolve-mcp-free/SKILL.md) | `davinci-resolve` | `installed` | 10 |
+| 69 | `flamexnreal/davinci-resolve-ai-bridge-mcp` | [`davinci-resolve-ai-bridge-mcp`](file:///home/antigravity/motion-skills-hub/skills/davinci-resolve-ai-bridge-mcp/SKILL.md) | `davinci-resolve` | `installed` | 4 |
+| 70 | `PhiloLabs/agentic-vbench` | [`agentic-vbench`](file:///home/antigravity/motion-skills-hub/skills/agentic-vbench/SKILL.md) | `video-benchmark` | `installed` | 0 |
+| 71 | `fabox-os/Picasso-Suite` | [`picasso-suite`](file:///home/antigravity/motion-skills-hub/skills/picasso-suite/SKILL.md) | `video-editor` | `installed` | 0 |
+| 72 | `SublimeText-Markdown/MarkdownEditing` | [`sublime-markdown-editing`](file:///home/antigravity/motion-skills-hub/skills/sublime-markdown-editing/SKILL.md) | `editor-plugin` | `installed` | 0 |
+| 73 | `multimodal-art-projection/YuE` | [`yue-music-generation`](file:///home/antigravity/motion-skills-hub/skills/yue-music-generation/SKILL.md) | `audio-music-ai` | `installed` | 2 |
+| 74 | `Stirling-Tools/Stirling-PDF` | [`stirling-pdf`](file:///home/antigravity/motion-skills-hub/skills/stirling-pdf/SKILL.md) | `pdf-tools` | `installed` | 5 |
+| 75 | `jeremieLouvaert/ComfyUI-Darkroom` | [`comfyui-darkroom`](file:///home/antigravity/motion-skills-hub/skills/comfyui-darkroom/SKILL.md) | `color-grading` | `installed` | 0 |
+| 76 | `mattpocock/skills` | [`mattpocock-skills`](file:///home/antigravity/motion-skills-hub/skills/mattpocock-skills/SKILL.md) | `skills-collection` | `installed` | 41 |
+| 77 | `Leonxlnx/taste-skill` | [`taste-skill`](file:///home/antigravity/motion-skills-hub/skills/taste-skill/SKILL.md) | `web-design-skill` | `installed` | 17 |
+| 78 | `anthropics/skills` | [`anthropics-skills`](file:///home/antigravity/motion-skills-hub/skills/anthropics-skills/SKILL.md) | `skills-collection` | `installed` | 20 |
+| 79 | `nextlevelbuilder/ui-ux-pro-max-skill` | [`ui-ux-pro-max-skill`](file:///home/antigravity/motion-skills-hub/skills/ui-ux-pro-max-skill/SKILL.md) | `web-design-skill` | `installed` | 13 |

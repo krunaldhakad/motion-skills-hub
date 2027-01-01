@@ -23,7 +23,7 @@ npx ai-video-library add cap-amber-skewed-glow ./my-video
 
 ### Or paste a setup prompt into your AI coding agent
 
-> Set up AI Video Library so you can use its 533 captions, animations, themes, backgrounds, synthesized SFX, and AI music in my videos (zero-clone mode):
+> Set up AI Video Library so you can use its 550 captions, animations, themes, backgrounds, synthesized SFX, and AI music in my videos (zero-clone mode):
 > 1. Fastest: run `npx skills add Aaryan6/skills --skill ai-video-library` (auto-installs the skill in ~2 seconds without cloning the media repo).
 > 2. Or copy `skill/` from https://github.com/Aaryan6/ai-video-library into your agent's skills folder:
 >    - Claude Code: `~/.claude/skills/ai-video-library/`
@@ -48,13 +48,13 @@ npx ai-video-library add cap-amber-skewed-glow ./my-video
 | Section | Count | Folder |
 |---|---:|---|
 | **Captions** | 31 | `captions/<slug>/` |
-| **Animations** | 267 | `animations/components/<pack>/` (235 upright 9:16, 32 wide 16:9) |
-| **Themes** | 34 | `themes/styles/<slug>/` (31 ready to use, 3 coming soon: film and stills only, code not included) |
+| **Animations** | 279 | `animations/components/<pack>/` (239 upright 9:16, 40 wide 16:9) |
+| **Themes** | 37 | `themes/styles/<slug>/` (33 ready to use, 4 coming soon: film and stills only, code not included) |
 | **Backgrounds** | 10 | `backgrounds/<slug>/` |
 | **Assets** | 100 | `assets/<pack>/` (collage cutouts, cartoon people, 84 round photos for match cuts) |
 | **Sound effects** | 43 | `sfx/synth/` (+ `make_sfx.py` generator) |
-| **Music** | 45 | `music/` (AI-generated instrumentals + prompts) |
-| **Starters** | 3 | `starters/<slug>/` (whole 16:9 films with music and sound: a 30-second SaaS launch video, a 38-second collage explainer and a 28-second 3D launch film with no voice) |
+| **Music** | 46 | `music/` (AI-generated instrumentals + prompts) |
+| **Starters** | 4 | `starters/<slug>/` (whole 16:9 films with music and sound: a 30-second SaaS launch video, a 38-second collage explainer, a 28-second 3D launch film with no voice and a 29-second cut-paper film) |
 | **AI Skill** | 1 | `skill/` (`SKILL.md`, `DESIGN-TIPS.md` + `scripts/lib.py` CLI) |
 | **Skills that make videos** | 26 | 8 by Aaryan in [Aaryan6/skills](https://github.com/Aaryan6/skills) + 18 community skills linked in `skills/skills.json` |
 
@@ -173,4 +173,4 @@ This regenerates `catalog.json` and `data.js` in under a second.
 
 ## License
 
-Released under the [MIT License](LICENSE). The MIT License covers the original code, HTML/CSS/GSAP templates, themes, captions, CLI, synthesized SFX, and AI-generated assets in this repository. The coming-soon themes (Living Atlas, Bright Science, Screenlife) are shown as films and stills only and are not covered by the MIT License. Bundled third-party files (such as GSAP in `assets/vendor/`, fonts in `assets/fonts/` and theme `template/` folders, and brand icons in `assets/icons/`) remain under their respective licenses. The photos in `assets/round-photos/` are CC0, public domain, or NASA images; the source, license, and credit line for each one are in that folder's `manifest.json`.
+Released under the [MIT License](LICENSE). The MIT License covers the original code, HTML/CSS/GSAP templates, themes, captions, CLI, synthesized SFX, and AI-generated assets in this repository. The coming-soon themes (Living Atlas, Bright Science, Screenlife, Evidence Board) are shown as films and stills only and are not covered by the MIT License. Bundled third-party files (such as GSAP in `assets/vendor/`, fonts in `assets/fonts/` and theme `template/` folders, and brand icons in `assets/icons/`) remain under their respective licenses. The photos in `assets/round-photos/` are CC0, public domain, or NASA images; the source, license, and credit line for each one are in that folder's `manifest.json`.

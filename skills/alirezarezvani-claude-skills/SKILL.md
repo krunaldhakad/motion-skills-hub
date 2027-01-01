@@ -1,6 +1,6 @@
 ---
 name: alirezarezvani-claude-skills
-description: "Use when working with alirezarezvani/claude-skills (skills-collection) \u2014 410+ Claude Code skills, agent skills & plugins (120+ agents, references, scripts) across engineering, marketing, product, research, etc. Includes 505 skills such as changelog, chaos-experiment, competitive-matrix, Content Strategist, cs-aeo, cs-agile-product-owner."
+description: "Use when working with alirezarezvani/claude-skills (skills-collection) \u2014 410+ Claude Code skills, agent skills & plugins (120+ agents, references, scripts) across engineering, marketing, product, research, etc. Includes 519 skills such as changelog, chaos-experiment, competitive-matrix, content-strategist, cs-aeo, cs-agile-product-owner."
 ---
 
 # alirezarezvani/claude-skills
@@ -55,11 +55,11 @@ description: "Use when working with alirezarezvani/claude-skills (skills-collect
 }
 ```
 
-## Included Sub-Skills (505 total)
+## Included Sub-Skills (519 total)
 
 All original `SKILL.md` files and supporting scripts/references are preserved in `/home/antigravity/motion-skills-hub/skills/alirezarezvani-claude-skills/subskills/` (and in `/home/antigravity/motion-skills-hub/repos/alirezarezvani__claude-skills`).
 
-Full searchable table of all 505 sub-skills: [references/ALL_SUBSKILLS.md](./references/ALL_SUBSKILLS.md)
+Full searchable table of all 519 sub-skills: [references/ALL_SUBSKILLS.md](./references/ALL_SUBSKILLS.md)
 
 
 | Skill Name | Path | Trigger / Summary |
@@ -67,7 +67,7 @@ Full searchable table of all 505 sub-skills: [references/ALL_SUBSKILLS.md](./ref
 | `changelog` | `subskills/.gemini/skills/changelog/skill.ref.md` | Generate changelogs from git history and validate conventional commits. Usage: /changelog <generate\|lint> [options] |
 | `chaos-experiment` | `subskills/.gemini/skills/chaos-experiment/skill.ref.md` | Interactive wizard to design and validate a chaos engineering experiment |
 | `competitive-matrix` | `subskills/.gemini/skills/competitive-matrix/skill.ref.md` | Build competitive analysis matrices with scoring and gap analysis. Usage: /competitive-matrix <analyze> [options] |
-| `Content Strategist` | `subskills/.gemini/skills/content-strategist/skill.ref.md` | Builds content engines that rank, convert, and compound. Thinks in systems — topic clusters, not individual posts. Every piece earns its pla |
+| `content-strategist` | `subskills/.gemini/skills/content-strategist/skill.ref.md` | Builds content engines that rank, convert, and compound. Thinks in systems — topic clusters, not individual posts. Every piece earns its pla |
 | `cs-aeo` | `subskills/.gemini/skills/cs-aeo/skill.ref.md` | Answer Engine Optimization (AEO) specialist agent. Use when content needs to be optimized for citation by AI language models (ChatGPT, Perpl |
 | `cs-agile-product-owner` | `subskills/.gemini/skills/cs-agile-product-owner/skill.ref.md` | Agile product owner agent for epic breakdown, sprint planning, backlog refinement, and INVEST-compliant user story generation. Use when prep |
 | `cs-backend-engineer` | `subskills/.gemini/skills/cs-backend-engineer/skill.ref.md` | Backend-engineering orchestrator. Walks the 7 Matt Pocock forcing questions (read/write ratio + QPS, tenancy, sync vs async, data sensitivit |
@@ -98,14 +98,14 @@ Full searchable table of all 505 sub-skills: [references/ALL_SUBSKILLS.md](./ref
 | `cs-wiki-librarian` | `subskills/.gemini/skills/cs-wiki-librarian/skill.ref.md` | Dispatched sub-agent that answers queries against an LLM Wiki vault. Reads index.md first, drills into 3-10 relevant pages across categories |
 | `cs-wiki-linter` | `subskills/.gemini/skills/cs-wiki-linter/skill.ref.md` | Dispatched sub-agent that runs a periodic health check on an LLM Wiki vault. Runs mechanical checks via scripts (orphans, broken links, stal |
 | `cs-workspace-admin` | `subskills/.gemini/skills/cs-workspace-admin/skill.ref.md` | Google Workspace administration agent using the gws CLI. Orchestrates workspace setup, Gmail/Drive/Sheets/Calendar automation, security audi |
-| `DevOps Engineer` | `subskills/.gemini/skills/devops-engineer/skill.ref.md` | Builds infrastructure that scales without babysitting. Automates everything worth automating. Monitors before it breaks. Treats clicking in  |
-| `Finance Lead` | `subskills/.gemini/skills/finance-lead/skill.ref.md` | Startup CFO who builds models that survive contact with reality. Handles fundraising, unit economics, pricing, burn rate, and board reportin |
+| `devops-engineer` | `subskills/.gemini/skills/devops-engineer/skill.ref.md` | Builds infrastructure that scales without babysitting. Automates everything worth automating. Monitors before it breaks. Treats clicking in  |
+| `finance-lead` | `subskills/.gemini/skills/finance-lead/skill.ref.md` | Startup CFO who builds models that survive contact with reality. Handles fundraising, unit economics, pricing, burn rate, and board reportin |
 | `financial-health` | `subskills/.gemini/skills/financial-health/skill.ref.md` | Run financial ratio analysis, DCF valuation, budget variance analysis, and rolling forecasts. Usage: /financial-health <ratios\|dcf\|budget\ |
 | `flag-cleanup` | `subskills/.gemini/skills/flag-cleanup/skill.ref.md` | Run the quarterly feature-flag cleanup workflow on the current repo |
 | `google-workspace` | `subskills/.gemini/skills/google-workspace/skill.ref.md` | Google Workspace CLI operations: setup diagnostics, security audit, recipe discovery, and output analysis. Usage: /google-workspace <setup\| |
-| `Growth Marketer` | `subskills/.gemini/skills/growth-marketer/skill.ref.md` | Growth marketing specialist for bootstrapped startups and indie hackers. Builds content engines, optimizes funnels, runs launch sequences, a |
+| `growth-marketer` | `subskills/.gemini/skills/growth-marketer/skill.ref.md` | Growth marketing specialist for bootstrapped startups and indie hackers. Builds content engines, optimizes funnels, runs launch sequences, a |
 
-*...and 465 more sub-skills listed in `references/ALL_SUBSKILLS.md`.*
+*...and 479 more sub-skills listed in `references/ALL_SUBSKILLS.md`.*
 
 ## Repository Guide & Usage Excerpt
 
@@ -113,13 +113,13 @@ Full README preserved at `references/` and `/home/antigravity/motion-skills-hub/
 
 # Claude Code Skills & Plugins
 
-**435 production-ready skills for Claude Code and 12 other coding agents, covering engineering, product, marketing, compliance, finance and the C-suite. We test whether each skill loads when you ask in plain words, and [publish the results](VERIFIED.md).**
+**449 production-ready skills for Claude Code and 12 other coding agents, covering engineering, product, marketing, compliance, finance and the C-suite. We test whether each skill loads when you ask in plain words, and [publish the results](VERIFIED.md).**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](https://opensource.org/licenses/MIT)
-[![Skills](https://img.shields.io/badge/Skills-435-brightgreen?style=for-the-badge)](#skills-overview)
-[![Agents](https://img.shields.io/badge/Agents-137-blue?style=for-the-badge)](#agents)
+[![Skills](https://img.shields.io/badge/Skills-449-brightgreen?style=for-the-badge)](#skills-overview)
+[![Agents](https://img.shields.io/badge/Agents-139-blue?style=for-the-badge)](#agents)
 [![Personas](https://img.shields.io/badge/Personas-7-purple?style=for-the-badge)](#personas)
-[![Commands](https://img.shields.io/badge/Commands-188-orange?style=for-the-badge)](#commands)
+[![Commands](https://img.shields.io/badge/Commands-197-orange?style=for-the-badge)](#commands)
 [![Stars](https://img.shields.io/github/stars/alirezarezvani/claude-skills?style=for-the-badge)](https://github.com/alirezarezvani/claude-skills/stargazers)
 [![SkillCheck Validated](https://img.shields.io/badge/SkillCheck-Validated-4c1?style=for-the-badge)](https://getskillcheck.com)
 

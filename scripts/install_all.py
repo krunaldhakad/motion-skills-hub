@@ -92,13 +92,15 @@ def install_repo(entry):
         target_pjs = [
             p for p in pjs
             if p["rel_path"] == "package.json" or (
+                "/vendor/" not in p["rel_path"] and
                 not p["rel_path"].startswith(("website/", "docs/", "site/", "showcase/", "packages/", ".github/"))
             )
         ]
     else:
         target_pjs = [
             p for p in pjs
-            if not p["rel_path"].startswith(("website/", "docs/", "site/", "showcase/", "videos/", ".github/"))
+            if "/vendor/" not in p["rel_path"] and
+               not p["rel_path"].startswith(("website/", "docs/", "site/", "showcase/", "videos/", ".github/"))
         ]
 
     for pj_meta in target_pjs:
@@ -118,7 +120,10 @@ def install_repo(entry):
                 if rc3 == 0:
                     rc, out, err, cmd = rc3, out3, err3, cmd3
         elif rc != 0 and cmd[0] == "npm":
-            cmd2 = ["npm", "install", "--no-audit", "--no-fund", "--legacy-peer-deps"]
+            if "EALLOWREMOTE" in err:
+                cmd2 = ["npm", "install", "--no-audit", "--no-fund", "--no-package-lock", "--legacy-peer-deps"]
+            else:
+                cmd2 = ["npm", "install", "--no-audit", "--no-fund", "--legacy-peer-deps"]
             rc, out, err = run(cmd2, cwd=mdir, timeout=420)
             if rc == 0:
                 cmd = cmd2
@@ -150,7 +155,9 @@ def install_repo(entry):
     for k, v in manifests.items():
         if k.startswith("requirements"):
             for m in v:
-                if "gpu" in k.lower():
+                if "gpu" in k.lower() or "requirements-dev" in m["rel_path"]:
+                    continue
+                if repo == "multimodal-art-projection/YuE" and "requirements-inference" in m["rel_path"]:
                     continue
                 py_reqs.append(m["rel_path"])
     py_pkgs = []
@@ -165,6 +172,11 @@ def install_repo(entry):
                 seen_pkg_dirs.add(pdir)
                 py_pkgs.append(pr)
 
+    extra_uv_flags = []
+    if repo == "multimodal-art-projection/YuE":
+        # Install CPU PyTorch cleanly on headless CPU box (~200 MB instead of 4+ GB CUDA wheels)
+        extra_uv_flags = ["--extra-index-url", "https://download.pytorch.org/whl/cpu", "--index-strategy", "unsafe-best-match"]
+
     if py_reqs or py_pkgs:
         vdir = os.path.join(VENVS_DIR, slug)
         os.makedirs(VENVS_DIR, exist_ok=True)
@@ -176,23 +188,36 @@ def install_repo(entry):
         if rc == 0 and os.path.isfile(py_bin):
             result["venv"] = vdir
             for req_rel in py_reqs:
-                rc2, o2, e2 = run(["uv", "pip", "install", "--python", py_bin, "-r", req_rel], cwd=rdir, timeout=420)
+                rc2, o2, e2 = run(["uv", "pip", "install", "--python", py_bin] + extra_uv_flags + ["-r", req_rel], cwd=rdir, timeout=420)
                 result["actions"].append({"type": "python-req", "rel": req_rel, "rc": rc2, "err": e2 if rc2 != 0 else ""})
             for pkg_rel in py_pkgs:
                 pkg_dir = rdir if "/" not in pkg_rel else os.path.dirname(os.path.join(rdir, pkg_rel))
-                rc3, o3, e3 = run(["uv", "pip", "install", "--python", py_bin, "-e", "."], cwd=pkg_dir, timeout=420)
+                # Stirling-PDF engine defines runtime dependencies under [dependency-groups].engine with Python >=3.13
+                if repo == "Stirling-Tools/Stirling-PDF" and pkg_rel == "engine/pyproject.toml":
+                    vdir13 = vdir + "-py313"
+                    py13 = os.path.join(vdir13, "bin", "python")
+                    rc_v13 = 0 if os.path.isfile(py13) else run(["uv", "venv", "--allow-existing", "--python", "3.13", vdir13], cwd=pkg_dir, timeout=180)[0]
+                    if rc_v13 == 0 and os.path.isfile(py13):
+                        result["venv"] = vdir13
+                        rc3, o3, e3 = run(["uv", "pip", "install", "--python", py13, "--group", "engine", "."], cwd=pkg_dir, timeout=420)
+                        if rc3 != 0:
+                            rc3, o3, e3 = run(["uv", "pip", "install", "--python", py13, "--no-deps", "-e", "."], cwd=pkg_dir, timeout=120)
+                        result["actions"].append({"type": "python-pkg", "rel": pkg_rel, "rc": rc3, "err": e3 if rc3 != 0 else ""})
+                        continue
+                rc3, o3, e3 = run(["uv", "pip", "install", "--python", py_bin] + extra_uv_flags + ["-e", "."], cwd=pkg_dir, timeout=420)
                 if rc3 != 0:
-                    rc3, o3, e3 = run(["uv", "pip", "install", "--python", py_bin, "."], cwd=pkg_dir, timeout=420)
+                    rc3, o3, e3 = run(["uv", "pip", "install", "--python", py_bin] + extra_uv_flags + ["."], cwd=pkg_dir, timeout=420)
                 if rc3 != 0 and pkg_rel.endswith("pyproject.toml"):
-                    rc3, o3, e3 = run(["uv", "pip", "install", "--python", py_bin, "-r", pkg_rel], cwd=rdir, timeout=420)
+                    rc3, o3, e3 = run(["uv", "pip", "install", "--python", py_bin] + extra_uv_flags + ["-r", pkg_rel], cwd=rdir, timeout=420)
                 if rc3 != 0 and ("Requires-Python" in e3 or ">=3.13" in e3):
                     vdir13 = vdir + "-py313"
                     py13 = os.path.join(vdir13, "bin", "python")
                     rc_v13 = 0 if os.path.isfile(py13) else run(["uv", "venv", "--allow-existing", "--python", "3.13", vdir13], cwd=pkg_dir, timeout=180)[0]
                     if rc_v13 == 0 and os.path.isfile(py13):
-                        rc3, o3, e3 = run(["uv", "pip", "install", "--python", py13, "-e", "."], cwd=pkg_dir, timeout=420)
+                        result["venv"] = vdir13
+                        rc3, o3, e3 = run(["uv", "pip", "install", "--python", py13] + extra_uv_flags + ["-e", "."], cwd=pkg_dir, timeout=420)
                         if rc3 != 0:
-                            rc3, o3, e3 = run(["uv", "pip", "install", "--python", py13, "-r", pkg_rel], cwd=rdir, timeout=420)
+                            rc3, o3, e3 = run(["uv", "pip", "install", "--python", py13] + extra_uv_flags + ["-r", pkg_rel], cwd=rdir, timeout=420)
                 result["actions"].append({"type": "python-pkg", "rel": pkg_rel, "rc": rc3, "err": e3 if rc3 != 0 else ""})
         else:
             result["actions"].append({"type": "python-venv", "rc": rc, "err": err})
@@ -208,9 +233,15 @@ def install_repo(entry):
     for cm in manifests.get("Cargo.toml", []):
         if cm["rel_path"] == "Cargo.toml":
             cdir = rdir
-            rc, out, err = run(["cargo", "build", "--release"], cwd=cdir, timeout=600)
-            result["actions"].append({"type": "rust-build", "rel": cm["rel_path"], "rc": rc, "err": err if rc != 0 else ""})
-        elif cm["rel_path"].startswith("packages/"):
+            # GUI/FFmpeg workspaces fetch crates cleanly cleanly on headless servers unless build deps exist
+            if repo == "fabox-os/Picasso-Suite":
+                rc, out, err = run(["cargo", "fetch"], cwd=cdir, timeout=300)
+                result["actions"].append({"type": "rust-fetch", "rel": cm["rel_path"], "rc": rc, "err": err if rc != 0 else ""})
+                result["notes"].append("Rust egui/FFmpeg NLE workspace crates fetched via cargo fetch; compiling full GUI binary requires libavcodec-dev/libavformat-dev & desktop display.")
+            else:
+                rc, out, err = run(["cargo", "build", "--release"], cwd=cdir, timeout=600)
+                result["actions"].append({"type": "rust-build", "rel": cm["rel_path"], "rc": rc, "err": err if rc != 0 else ""})
+        elif cm["rel_path"] in ("AutoSubs-App/src-tauri/Cargo.toml", "frontend/src-tauri/Cargo.toml") or cm["rel_path"].startswith("packages/"):
             cdir = os.path.dirname(os.path.join(rdir, cm["rel_path"]))
             rc, out, err = run(["cargo", "fetch"], cwd=cdir, timeout=240)
             result["actions"].append({"type": "rust-fetch", "rel": cm["rel_path"], "rc": rc, "err": err if rc != 0 else ""})
@@ -226,6 +257,18 @@ def install_repo(entry):
         result["notes"].append("Electron desktop visualizer app: Node dependencies installed with ELECTRON_SKIP_BINARY_DOWNLOAD=1.")
     if "soundbox" in repo:
         result["notes"].append("Node/Tauri workspace installed; open-weight AI audio models can be downloaded separately when needed.")
+    if repo == "zelikos/davincibox":
+        result["notes"].append("Linux Distrobox/Podman container scripts for DaVinci Resolve installation; requires podman/distrobox host runtime.")
+    if repo == "EdvinNilsson/ffmpeg_encoder_plugin":
+        result["notes"].append("C++ IOEncoder plugin source for DaVinci Resolve Studio; deploy prebuilt .dvcp.bundle to /opt/resolve/IOPlugins/ on workstation.")
+    if "davinci-resolve" in repo.lower() or repo == "tmoroney/auto-subs":
+        result["notes"].append("DaVinci Resolve / Premiere MCP or subtitle bridge installed; live timeline commands connect to a running DaVinci Resolve instance.")
+    if repo == "SublimeText-Markdown/MarkdownEditing":
+        result["notes"].append("Sublime Text package source installed; copy/symlink into Sublime Packages/MarkdownEditing to activate inside Sublime Text.")
+    if repo == "Stirling-Tools/Stirling-PDF":
+        result["notes"].append("Frontend TypeScript deps + Python AI engine deps installed; full Java Spring server can be built via ./gradlew.")
+    if repo == "multimodal-art-projection/YuE":
+        result["notes"].append("YuE2 music generation CLI & Python package installed (CPU PyTorch backend); HuggingFace weights download on first inference.")
 
     if not result["actions"]:
         result["status"] = "skills-ready" if entry.get("skill_files") else "source-ready"
@@ -245,21 +288,30 @@ def install_repo(entry):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--only-failed", action="store_true")
+    parser.add_argument("--only-new", action="store_true")
+    parser.add_argument("--repos", default="")
     args = parser.parse_args()
 
     with open(AUDIT_JSON) as f:
         audit = json.load(f)
 
     existing = {}
-    if args.only_failed and os.path.isfile(INSTALL_LOG):
+    if os.path.isfile(INSTALL_LOG):
         with open(INSTALL_LOG) as f:
             for item in json.load(f):
                 existing[item["repo"]] = item
+
+    if args.repos:
+        wanted = {x.strip().lower() for x in args.repos.split(",") if x.strip()}
+        to_run = [a for a in audit if a["repo"].lower() in wanted]
+    elif args.only_new:
+        to_run = [a for a in audit if a["repo"] not in existing]
+    elif args.only_failed:
         to_run = [a for a in audit if existing.get(a["repo"], {}).get("status") in ("deps-failed", "partial", "missing", None)]
     else:
         to_run = audit
 
-    results_map = dict(existing)
+    results_map = dict(existing) if (args.only_failed or args.only_new or args.repos) else {}
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex:
         fut_map = {ex.submit(install_repo, a): a["repo"] for a in to_run}
         for fut in concurrent.futures.as_completed(fut_map):

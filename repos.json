@@ -61,5 +61,21 @@
   {"repo": "kajisho5/ffmpeg-skill", "category": "video-editing", "user_note": "FFmpeg video editing skill for AI agents: captions, vertical crop, silence/pause removal, loudness normalization."},
   {"repo": "Barty-Bart/motion-graphics", "category": "motion-graphics", "user_note": "Motion-graphics skills for Claude Code and Codex."},
   {"repo": "mojs/mojs", "category": "web-animation", "user_note": "The motion graphics toolbelt for the web."},
-  {"repo": "astrofox-io/astrofox", "category": "audio-visualizer", "user_note": "Motion graphics program that turns audio into visuals."}
+  {"repo": "astrofox-io/astrofox", "category": "audio-visualizer", "user_note": "Motion graphics program that turns audio into visuals."},
+  {"repo": "samuelgursky/davinci-resolve-mcp", "category": "davinci-resolve", "user_note": "MCP server integration for DaVinci Resolve Studio scripting API."},
+  {"repo": "tmoroney/auto-subs", "category": "video-subtitles", "user_note": "On-device subtitle generation connecting directly to DaVinci Resolve, Premiere, and After Effects."},
+  {"repo": "zelikos/davincibox", "category": "davinci-resolve", "user_note": "Linux container setup and runtime dependencies for running DaVinci Resolve via Distrobox/Podman."},
+  {"repo": "EdvinNilsson/ffmpeg_encoder_plugin", "category": "davinci-resolve", "user_note": "FFmpeg Encoder Plugin (C++ IOEncoder SDK) for DaVinci Resolve Studio."},
+  {"repo": "emircbngl/davinci-resolve-mcp-free", "category": "davinci-resolve", "user_note": "MCP server built for DaVinci Resolve Free edition via FCPXML export, Lua console snippets, and UI automation."},
+  {"repo": "flamexnreal/davinci-resolve-ai-bridge-mcp", "category": "davinci-resolve", "user_note": "DaVinci Resolve Free & Studio MCP bridge for timeline editing, cuts, camera zoom, and color grading."},
+  {"repo": "PhiloLabs/agentic-vbench", "category": "video-benchmark", "user_note": "AgenticVBench Pro video editing and post-production benchmark across CapCut, DaVinci Resolve, Premiere Pro, and Kdenlive."},
+  {"repo": "fabox-os/Picasso-Suite", "category": "video-editor", "user_note": "Non-linear video editor in Rust (egui) with DaVinci Resolve-style Cut/Edit/Deliver pages, FFmpeg support, and .drp import."},
+  {"repo": "SublimeText-Markdown/MarkdownEditing", "category": "editor-plugin", "user_note": "Markdown package for Sublime Text with syntax definitions and color schemes."},
+  {"repo": "multimodal-art-projection/YuE", "category": "audio-music-ai", "user_note": "YuE / YuE2 frontier open-source lyrics-to-song AI music generation with symbolic planning and covers."},
+  {"repo": "Stirling-Tools/Stirling-PDF", "category": "pdf-tools", "user_note": "Open-source self-hosted PDF workstation application for merging, splitting, OCR, converting, and editing PDFs."},
+  {"repo": "jeremieLouvaert/ComfyUI-Darkroom", "category": "color-grading", "user_note": "Professional film emulation and color grading suite for ComfyUI with 161 Capture One film stocks and physics-based H&D curves."},
+  {"repo": "mattpocock/skills", "category": "skills-collection", "user_note": "Matt Pocock's engineering agent skills collection from .agents directory."},
+  {"repo": "Leonxlnx/taste-skill", "category": "web-design-skill", "user_note": "Agent skills providing art direction, reference checks, and browser UI taste."},
+  {"repo": "anthropics/skills", "category": "skills-collection", "user_note": "Official Anthropic public repository of Agent Skills."},
+  {"repo": "nextlevelbuilder/ui-ux-pro-max-skill", "category": "web-design-skill", "user_note": "Multi-platform AI skill providing UI/UX design intelligence and guidelines."}
 ]

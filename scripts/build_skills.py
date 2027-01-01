@@ -82,6 +82,22 @@ SKILL_NAME_MAP = {
     "Barty-Bart/motion-graphics": "barty-motion-graphics",
     "mojs/mojs": "mojs-animation",
     "astrofox-io/astrofox": "astrofox-visualizer",
+    "samuelgursky/davinci-resolve-mcp": "davinci-resolve-mcp",
+    "tmoroney/auto-subs": "auto-subs",
+    "zelikos/davincibox": "davincibox",
+    "EdvinNilsson/ffmpeg_encoder_plugin": "ffmpeg-encoder-plugin",
+    "emircbngl/davinci-resolve-mcp-free": "davinci-resolve-mcp-free",
+    "flamexnreal/davinci-resolve-ai-bridge-mcp": "davinci-resolve-ai-bridge-mcp",
+    "PhiloLabs/agentic-vbench": "agentic-vbench",
+    "fabox-os/Picasso-Suite": "picasso-suite",
+    "SublimeText-Markdown/MarkdownEditing": "sublime-markdown-editing",
+    "multimodal-art-projection/YuE": "yue-music-generation",
+    "Stirling-Tools/Stirling-PDF": "stirling-pdf",
+    "jeremieLouvaert/ComfyUI-Darkroom": "comfyui-darkroom",
+    "mattpocock/skills": "mattpocock-skills",
+    "Leonxlnx/taste-skill": "taste-skill",
+    "anthropics/skills": "anthropics-skills",
+    "nextlevelbuilder/ui-ux-pro-max-skill": "ui-ux-pro-max-skill",
 }
 
 TEXT_EXTS = {

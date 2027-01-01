@@ -123,6 +123,30 @@
     "seconds": 0.0
   },
   {
+    "repo": "anthropics/skills",
+    "slug": "anthropics__skills",
+    "path": "/home/antigravity/motion-skills-hub/repos/anthropics__skills",
+    "actions": [
+      {
+        "type": "python-req",
+        "rel": "skills/slack-gif-creator/requirements.txt",
+        "rc": 0,
+        "err": ""
+      },
+      {
+        "type": "python-req",
+        "rel": "skills/mcp-builder/scripts/requirements.txt",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": "/home/antigravity/motion-skills-hub/venvs/anthropics__skills",
+    "node_installed": false,
+    "status": "installed",
+    "notes": [],
+    "seconds": 1.5
+  },
+  {
     "repo": "artemnovitckii/claude-animation-skills",
     "slug": "artemnovitckii__claude-animation-skills",
     "path": "/home/antigravity/motion-skills-hub/repos/artemnovitckii__claude-animation-skills",
@@ -374,6 +398,19 @@
     "seconds": 208.7
   },
   {
+    "repo": "EdvinNilsson/ffmpeg_encoder_plugin",
+    "slug": "EdvinNilsson__ffmpeg_encoder_plugin",
+    "path": "/home/antigravity/motion-skills-hub/repos/EdvinNilsson__ffmpeg_encoder_plugin",
+    "actions": [],
+    "venv": null,
+    "node_installed": false,
+    "status": "source-ready",
+    "notes": [
+      "C++ IOEncoder plugin source for DaVinci Resolve Studio; deploy prebuilt .dvcp.bundle to /opt/resolve/IOPlugins/ on workstation."
+    ],
+    "seconds": 0.0
+  },
+  {
     "repo": "EL4CTEO/blender-skills",
     "slug": "EL4CTEO__blender-skills",
     "path": "/home/antigravity/motion-skills-hub/repos/EL4CTEO__blender-skills",
@@ -404,6 +441,26 @@
     "seconds": 0.0
   },
   {
+    "repo": "emircbngl/davinci-resolve-mcp-free",
+    "slug": "emircbngl__davinci-resolve-mcp-free",
+    "path": "/home/antigravity/motion-skills-hub/repos/emircbngl__davinci-resolve-mcp-free",
+    "actions": [
+      {
+        "type": "python-pkg",
+        "rel": "pyproject.toml",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": "/home/antigravity/motion-skills-hub/venvs/emircbngl__davinci-resolve-mcp-free",
+    "node_installed": false,
+    "status": "installed",
+    "notes": [
+      "DaVinci Resolve / Premiere MCP or subtitle bridge installed; live timeline commands connect to a running DaVinci Resolve instance."
+    ],
+    "seconds": 1.7
+  },
+  {
     "repo": "erwtj/IkSound",
     "slug": "erwtj__IkSound",
     "path": "/home/antigravity/motion-skills-hub/repos/erwtj__IkSound",
@@ -421,6 +478,26 @@
     "status": "installed",
     "notes": [],
     "seconds": 5.5
+  },
+  {
+    "repo": "fabox-os/Picasso-Suite",
+    "slug": "fabox-os__Picasso-Suite",
+    "path": "/home/antigravity/motion-skills-hub/repos/fabox-os__Picasso-Suite",
+    "actions": [
+      {
+        "type": "rust-fetch",
+        "rel": "Cargo.toml",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": null,
+    "node_installed": false,
+    "status": "installed",
+    "notes": [
+      "Rust egui/FFmpeg NLE workspace crates fetched via cargo fetch; compiling full GUI binary requires libavcodec-dev/libavformat-dev & desktop display."
+    ],
+    "seconds": 8.1
   },
   {
     "repo": "facebookarchive/Keyframes",
@@ -449,6 +526,39 @@
       "iOS/SwiftUI/Xcode target: source & skills installed; native Xcode compilation requires macOS."
     ],
     "seconds": 17.7
+  },
+  {
+    "repo": "flamexnreal/davinci-resolve-ai-bridge-mcp",
+    "slug": "flamexnreal__davinci-resolve-ai-bridge-mcp",
+    "path": "/home/antigravity/motion-skills-hub/repos/flamexnreal__davinci-resolve-ai-bridge-mcp",
+    "actions": [
+      {
+        "type": "node",
+        "rel": "package.json",
+        "cmd": "npm install --no-audit --no-fund",
+        "rc": 0,
+        "err": ""
+      },
+      {
+        "type": "python-req",
+        "rel": "requirements.txt",
+        "rc": 0,
+        "err": ""
+      },
+      {
+        "type": "python-pkg",
+        "rel": "pyproject.toml",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": "/home/antigravity/motion-skills-hub/venvs/flamexnreal__davinci-resolve-ai-bridge-mcp",
+    "node_installed": true,
+    "status": "installed",
+    "notes": [
+      "DaVinci Resolve / Premiere MCP or subtitle bridge installed; live timeline commands connect to a running DaVinci Resolve instance."
+    ],
+    "seconds": 10.3
   },
   {
     "repo": "frankxai/awesome-motion-design-agent-skills",
@@ -565,6 +675,30 @@
     "status": "skills-ready",
     "notes": [],
     "seconds": 0.0
+  },
+  {
+    "repo": "jeremieLouvaert/ComfyUI-Darkroom",
+    "slug": "jeremieLouvaert__ComfyUI-Darkroom",
+    "path": "/home/antigravity/motion-skills-hub/repos/jeremieLouvaert__ComfyUI-Darkroom",
+    "actions": [
+      {
+        "type": "python-req",
+        "rel": "requirements.txt",
+        "rc": 0,
+        "err": ""
+      },
+      {
+        "type": "python-pkg",
+        "rel": "pyproject.toml",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": "/home/antigravity/motion-skills-hub/venvs/jeremieLouvaert__ComfyUI-Darkroom",
+    "node_installed": false,
+    "status": "installed",
+    "notes": [],
+    "seconds": 6.4
   },
   {
     "repo": "jeremyckahn/rekapi",
@@ -710,6 +844,25 @@
     "seconds": 52.0
   },
   {
+    "repo": "Leonxlnx/taste-skill",
+    "slug": "Leonxlnx__taste-skill",
+    "path": "/home/antigravity/motion-skills-hub/repos/Leonxlnx__taste-skill",
+    "actions": [
+      {
+        "type": "node",
+        "rel": "skills/taste-skill/tools/package.json",
+        "cmd": "npm install --no-audit --no-fund",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": null,
+    "node_installed": true,
+    "status": "installed",
+    "notes": [],
+    "seconds": 0.4
+  },
+  {
     "repo": "LottieFiles/motion-design-skill",
     "slug": "LottieFiles__motion-design-skill",
     "path": "/home/antigravity/motion-skills-hub/repos/LottieFiles__motion-design-skill",
@@ -737,6 +890,25 @@
     "status": "installed",
     "notes": [],
     "seconds": 0.7
+  },
+  {
+    "repo": "mattpocock/skills",
+    "slug": "mattpocock__skills",
+    "path": "/home/antigravity/motion-skills-hub/repos/mattpocock__skills",
+    "actions": [
+      {
+        "type": "node",
+        "rel": "package.json",
+        "cmd": "npm install --no-audit --no-fund",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": null,
+    "node_installed": true,
+    "status": "installed",
+    "notes": [],
+    "seconds": 2.2
   },
   {
     "repo": "mattypark/Motion-graphics-skill",
@@ -838,6 +1010,26 @@
     "seconds": 0.0
   },
   {
+    "repo": "multimodal-art-projection/YuE",
+    "slug": "multimodal-art-projection__YuE",
+    "path": "/home/antigravity/motion-skills-hub/repos/multimodal-art-projection__YuE",
+    "actions": [
+      {
+        "type": "python-pkg",
+        "rel": "pyproject.toml",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": "/home/antigravity/motion-skills-hub/venvs/multimodal-art-projection__YuE",
+    "node_installed": false,
+    "status": "installed",
+    "notes": [
+      "YuE2 music generation CLI & Python package installed (CPU PyTorch backend); HuggingFace weights download on first inference."
+    ],
+    "seconds": 22.5
+  },
+  {
     "repo": "Naresh-Khatri/3d-portfolio",
     "slug": "Naresh-Khatri__3d-portfolio",
     "path": "/home/antigravity/motion-skills-hub/repos/Naresh-Khatri__3d-portfolio",
@@ -855,6 +1047,39 @@
     "status": "installed",
     "notes": [],
     "seconds": 84.1
+  },
+  {
+    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "slug": "nextlevelbuilder__ui-ux-pro-max-skill",
+    "path": "/home/antigravity/motion-skills-hub/repos/nextlevelbuilder__ui-ux-pro-max-skill",
+    "actions": [
+      {
+        "type": "node",
+        "rel": "stack/package.json",
+        "cmd": "npm install --no-audit --no-fund",
+        "rc": 0,
+        "err": ""
+      },
+      {
+        "type": "node",
+        "rel": "gallery/package.json",
+        "cmd": "npm install --no-audit --no-fund --no-package-lock --legacy-peer-deps",
+        "rc": 0,
+        "err": ""
+      },
+      {
+        "type": "node",
+        "rel": "cli/package.json",
+        "cmd": "bun install",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": null,
+    "node_installed": true,
+    "status": "installed",
+    "notes": [],
+    "seconds": 12.0
   },
   {
     "repo": "nexu-io/openmotion",
@@ -1004,6 +1229,24 @@
     "seconds": 0.9
   },
   {
+    "repo": "PhiloLabs/agentic-vbench",
+    "slug": "PhiloLabs__agentic-vbench",
+    "path": "/home/antigravity/motion-skills-hub/repos/PhiloLabs__agentic-vbench",
+    "actions": [
+      {
+        "type": "python-req",
+        "rel": "scripts/understanding/freedoom_checkpoint_pilot/requirements.txt",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": "/home/antigravity/motion-skills-hub/venvs/PhiloLabs__agentic-vbench",
+    "node_installed": false,
+    "status": "installed",
+    "notes": [],
+    "seconds": 1.7
+  },
+  {
     "repo": "pireel/pireel",
     "slug": "pireel__pireel",
     "path": "/home/antigravity/motion-skills-hub/repos/pireel__pireel",
@@ -1075,6 +1318,40 @@
     "seconds": 9.5
   },
   {
+    "repo": "samuelgursky/davinci-resolve-mcp",
+    "slug": "samuelgursky__davinci-resolve-mcp",
+    "path": "/home/antigravity/motion-skills-hub/repos/samuelgursky__davinci-resolve-mcp",
+    "actions": [
+      {
+        "type": "node",
+        "rel": "package.json",
+        "cmd": "npm install --no-audit --no-fund",
+        "rc": 0,
+        "err": ""
+      },
+      {
+        "type": "node",
+        "rel": "resolve-advanced/package.json",
+        "cmd": "npm install --no-audit --no-fund",
+        "rc": 0,
+        "err": ""
+      },
+      {
+        "type": "python-req",
+        "rel": "requirements.txt",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": "/home/antigravity/motion-skills-hub/venvs/samuelgursky__davinci-resolve-mcp",
+    "node_installed": true,
+    "status": "installed",
+    "notes": [
+      "DaVinci Resolve / Premiere MCP or subtitle bridge installed; live timeline commands connect to a running DaVinci Resolve instance."
+    ],
+    "seconds": 0.9
+  },
+  {
     "repo": "signerlabs/ShipSwift",
     "slug": "signerlabs__ShipSwift",
     "path": "/home/antigravity/motion-skills-hub/repos/signerlabs__ShipSwift",
@@ -1108,6 +1385,86 @@
     "status": "source-ready",
     "notes": [],
     "seconds": 0.0
+  },
+  {
+    "repo": "Stirling-Tools/Stirling-PDF",
+    "slug": "Stirling-Tools__Stirling-PDF",
+    "path": "/home/antigravity/motion-skills-hub/repos/Stirling-Tools__Stirling-PDF",
+    "actions": [
+      {
+        "type": "node",
+        "rel": "testing/mcp/package.json",
+        "cmd": "npm install --no-audit --no-fund",
+        "rc": 0,
+        "err": ""
+      },
+      {
+        "type": "node",
+        "rel": "testing/compose/mcp-client-check/package.json",
+        "cmd": "npm install --no-audit --no-fund",
+        "rc": 0,
+        "err": ""
+      },
+      {
+        "type": "node",
+        "rel": "devTools/package.json",
+        "cmd": "npm install --no-audit --no-fund",
+        "rc": 0,
+        "err": ""
+      },
+      {
+        "type": "node",
+        "rel": "frontend/package.json",
+        "cmd": "npm install --no-audit --no-fund",
+        "rc": 0,
+        "err": ""
+      },
+      {
+        "type": "python-pkg",
+        "rel": "engine/pyproject.toml",
+        "rc": 0,
+        "err": ""
+      },
+      {
+        "type": "rust-fetch",
+        "rel": "frontend/src-tauri/Cargo.toml",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": "/home/antigravity/motion-skills-hub/venvs/Stirling-Tools__Stirling-PDF-py313",
+    "node_installed": true,
+    "status": "installed",
+    "notes": [
+      "Frontend TypeScript deps + Python AI engine deps installed; full Java Spring server can be built via ./gradlew."
+    ],
+    "seconds": 62.2
+  },
+  {
+    "repo": "SublimeText-Markdown/MarkdownEditing",
+    "slug": "SublimeText-Markdown__MarkdownEditing",
+    "path": "/home/antigravity/motion-skills-hub/repos/SublimeText-Markdown__MarkdownEditing",
+    "actions": [
+      {
+        "type": "python-req",
+        "rel": "docs/requirements.txt",
+        "rc": 0,
+        "err": ""
+      },
+      {
+        "type": "python-pkg",
+        "rel": "pyproject.toml",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": "/home/antigravity/motion-skills-hub/venvs/SublimeText-Markdown__MarkdownEditing",
+    "node_installed": false,
+    "status": "installed",
+    "notes": [
+      "Sublime Text package source installed; copy/symlink into Sublime Packages/MarkdownEditing to activate inside Sublime Text."
+    ],
+    "seconds": 22.5
   },
   {
     "repo": "sxhzju/sfx",
@@ -1149,6 +1506,40 @@
     "status": "installed",
     "notes": [],
     "seconds": 7.4
+  },
+  {
+    "repo": "tmoroney/auto-subs",
+    "slug": "tmoroney__auto-subs",
+    "path": "/home/antigravity/motion-skills-hub/repos/tmoroney__auto-subs",
+    "actions": [
+      {
+        "type": "node",
+        "rel": "Adobe-Extension/package.json",
+        "cmd": "yarn install",
+        "rc": 0,
+        "err": ""
+      },
+      {
+        "type": "node",
+        "rel": "AutoSubs-App/package.json",
+        "cmd": "npm install --no-audit --no-fund",
+        "rc": 0,
+        "err": ""
+      },
+      {
+        "type": "rust-fetch",
+        "rel": "AutoSubs-App/src-tauri/Cargo.toml",
+        "rc": 0,
+        "err": ""
+      }
+    ],
+    "venv": null,
+    "node_installed": true,
+    "status": "installed",
+    "notes": [
+      "DaVinci Resolve / Premiere MCP or subtitle bridge installed; live timeline commands connect to a running DaVinci Resolve instance."
+    ],
+    "seconds": 73.2
   },
   {
     "repo": "Vincentwei1021/video-shotcraft",
@@ -1211,6 +1602,19 @@
     "status": "source-ready",
     "notes": [
       "Adobe After Effects scripts: source & skills installed; AE execution requires Adobe After Effects CC 2024+."
+    ],
+    "seconds": 0.0
+  },
+  {
+    "repo": "zelikos/davincibox",
+    "slug": "zelikos__davincibox",
+    "path": "/home/antigravity/motion-skills-hub/repos/zelikos__davincibox",
+    "actions": [],
+    "venv": null,
+    "node_installed": false,
+    "status": "source-ready",
+    "notes": [
+      "Linux Distrobox/Podman container scripts for DaVinci Resolve installation; requires podman/distrobox host runtime."
     ],
     "seconds": 0.0
   }
