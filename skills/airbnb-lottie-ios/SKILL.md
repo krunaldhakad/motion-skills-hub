@@ -10,8 +10,8 @@ description: "Use when working with airbnb/lottie-ios — integrating or debuggi
 Airbnb's native Swift vector animation engine for iOS, macOS, tvOS, and visionOS, rendering After Effects Bodymovin `.json` and `.lottie` animations with dynamic runtime property overrides, markers, looping, and interactive scrubbing.
 
 - **GitHub:** `https://github.com/airbnb/lottie-ios`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/airbnb__lottie-ios`
-- **Skill Folder:** `/home/antigravity/motion-skills-hub/skills/airbnb-lottie-ios`
+- **Local Repository:** `repos/airbnb__lottie-ios`
+- **Skill Folder:** `skills/airbnb-lottie-ios`
 - **Platform Note:** Swift source & sample JSON animations live locally; building/running Xcode targets requires macOS/Xcode.
 
 ## Swift Package Manager & Installation

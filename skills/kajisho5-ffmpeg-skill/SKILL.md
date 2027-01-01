@@ -10,8 +10,8 @@ description: "Use when working with kajisho5/ffmpeg-skill (video-editing) \u2014
 FFmpeg video editing skill for AI agents: captions, vertical crop, silence/pause removal, loudness normalization.
 
 - **GitHub:** `https://github.com/kajisho5/ffmpeg-skill`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/kajisho5__ffmpeg-skill`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/kajisho5-ffmpeg-skill`
+- **Local Repository:** `repos/kajisho5__ffmpeg-skill` (relative to hub root)
+- **Skill Package:** `skills/kajisho5-ffmpeg-skill`
 - **Category:** `video-editing`
 - **Install Status:** `installed`
 

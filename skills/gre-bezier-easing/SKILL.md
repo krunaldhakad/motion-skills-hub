@@ -10,9 +10,9 @@ description: "Use when working with gre/bezier-easing — implementing CSS cubic
 Lightweight MIT-licensed JavaScript library implementing CSS `cubic-bezier(P1.x, P1.y, P2.x, P2.y)` easing functions using sample table precomputation, Newton-Raphson iteration, and binary subdivision fallback. Used inside React Native, Motion, Popmotion, lottie-web, Velocity.js, and Cytoscape.js.
 
 - **GitHub:** `https://github.com/gre/bezier-easing`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/gre__bezier-easing`
-- **Skill Folder:** `/home/antigravity/motion-skills-hub/skills/gre-bezier-easing`
-- **Core Source:** `/home/antigravity/motion-skills-hub/repos/gre__bezier-easing/src/index.js`
+- **Local Repository:** `repos/gre__bezier-easing`
+- **Skill Folder:** `skills/gre-bezier-easing`
+- **Core Source:** `repos/gre__bezier-easing/src/index.js`
 
 ## Usage Pattern
 
@@ -35,7 +35,7 @@ console.log(easeInOut(1.0)); // 1.0
 
 ## Local Verification & Benchmarks
 
-Run from `/home/antigravity/motion-skills-hub/repos/gre__bezier-easing`:
+Run from `repos/gre__bezier-easing`:
 
 ```bash
 npm test

@@ -10,8 +10,8 @@ description: "Use when working with EL4CTEO/blender-skills (3d-blender) \u2014 P
 Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.
 
 - **GitHub:** `https://github.com/EL4CTEO/blender-skills`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/EL4CTEO__blender-skills`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/el4cteo-blender-skills`
+- **Local Repository:** `repos/EL4CTEO__blender-skills` (relative to hub root)
+- **Skill Package:** `skills/el4cteo-blender-skills`
 - **Category:** `3d-blender`
 - **Install Status:** `installed`
 
@@ -21,7 +21,7 @@ Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemin
 
 ## Included Sub-Skills (28 total)
 
-All original `SKILL.md` files and supporting scripts/references are preserved in `/home/antigravity/motion-skills-hub/skills/el4cteo-blender-skills/subskills/` (and in `/home/antigravity/motion-skills-hub/repos/EL4CTEO__blender-skills`).
+All original `SKILL.md` files and supporting scripts/references are preserved in `skills/el4cteo-blender-skills/subskills/` (and in `repos/EL4CTEO__blender-skills`).
 
 Full searchable table of all 28 sub-skills: [references/ALL_SUBSKILLS.md](./references/ALL_SUBSKILLS.md)
 
@@ -59,7 +59,7 @@ Full searchable table of all 28 sub-skills: [references/ALL_SUBSKILLS.md](./refe
 
 ## Repository Guide & Usage Excerpt
 
-Full README preserved at `references/` and `/home/antigravity/motion-skills-hub/repos/EL4CTEO__blender-skills/README.md`.
+Full README preserved at `references/` and `repos/EL4CTEO__blender-skills/README.md`.
 
 <p align="center">
   <img src="assets/blender-agent-skills.png" width="620" alt="Blender Agent Skills">

@@ -10,8 +10,8 @@ description: "Use when working with Aaryan1524/Visualize (visual-explanation) \u
 An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.
 
 - **GitHub:** `https://github.com/Aaryan1524/Visualize`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/Aaryan1524__Visualize`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/visualize-explainer`
+- **Local Repository:** `repos/Aaryan1524__Visualize` (relative to hub root)
+- **Skill Package:** `skills/visualize-explainer`
 - **Category:** `visual-explanation`
 - **Install Status:** `installed`
 

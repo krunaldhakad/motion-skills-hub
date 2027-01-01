@@ -10,8 +10,8 @@ description: "Use when working with motiondivision/motion (web-animation) \u2014
 A modern animation library for React and JavaScript (Motion / Framer Motion).
 
 - **GitHub:** `https://github.com/motiondivision/motion`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/motiondivision__motion`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/motion-js`
+- **Local Repository:** `repos/motiondivision__motion` (relative to hub root)
+- **Skill Package:** `skills/motion-js`
 - **Category:** `web-animation`
 - **Install Status:** `installed`
 

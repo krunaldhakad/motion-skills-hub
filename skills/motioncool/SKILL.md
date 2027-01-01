@@ -10,8 +10,8 @@ description: "Use when working with Jackywxsz/motioncool (motion-graphics) \u201
 Art-driven, IP-ready motion graphics Agent Skill — 13 art styles (6 free open-source), local watermark-free MP4s.
 
 - **GitHub:** `https://github.com/Jackywxsz/motioncool`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/Jackywxsz__motioncool`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/motioncool`
+- **Local Repository:** `repos/Jackywxsz__motioncool` (relative to hub root)
+- **Skill Package:** `skills/motioncool`
 - **Category:** `motion-graphics`
 - **Install Status:** `skills-ready`
 

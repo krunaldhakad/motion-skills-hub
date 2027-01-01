@@ -10,20 +10,20 @@ description: "Use when working with AgriciDaniel/claude-seo (seo-skills) \u2014 
 Universal SEO skill with 30 sub-skills + 20 sub-agents (technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness, reporting).
 
 - **GitHub:** `https://github.com/AgriciDaniel/claude-seo`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/AgriciDaniel__claude-seo`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/claude-seo`
+- **Local Repository:** `repos/AgriciDaniel__claude-seo` (relative to hub root)
+- **Skill Package:** `skills/claude-seo`
 - **Category:** `seo-skills`
 - **Install Status:** `installed`
-- **Python Virtualenv:** `/home/antigravity/motion-skills-hub/venvs/AgriciDaniel__claude-seo` (activate or run `/home/antigravity/motion-skills-hub/venvs/AgriciDaniel__claude-seo/bin/python`)
+- **Python Virtualenv:** `venvs/AgriciDaniel__claude-seo` (activate or run `venvs/AgriciDaniel__claude-seo/bin/python`)
 
 ### Installed Manifests & Tooling
 
-- Python (`pyproject.toml`): installed into venv `/home/antigravity/motion-skills-hub/venvs/AgriciDaniel__claude-seo`
-- Python (`requirements.txt`): installed into venv `/home/antigravity/motion-skills-hub/venvs/AgriciDaniel__claude-seo`
+- Python (`pyproject.toml`): installed into venv `venvs/AgriciDaniel__claude-seo`
+- Python (`requirements.txt`): installed into venv `venvs/AgriciDaniel__claude-seo`
 
 ## Included Sub-Skills (38 total)
 
-All original `SKILL.md` files and supporting scripts/references are preserved in `/home/antigravity/motion-skills-hub/skills/claude-seo/subskills/` (and in `/home/antigravity/motion-skills-hub/repos/AgriciDaniel__claude-seo`).
+All original `SKILL.md` files and supporting scripts/references are preserved in `skills/claude-seo/subskills/` (and in `repos/AgriciDaniel__claude-seo`).
 
 Full searchable table of all 38 sub-skills: [references/ALL_SUBSKILLS.md](./references/ALL_SUBSKILLS.md)
 
@@ -71,7 +71,7 @@ Full searchable table of all 38 sub-skills: [references/ALL_SUBSKILLS.md](./refe
 
 ## Repository Guide & Usage Excerpt
 
-Full README preserved at `references/` and `/home/antigravity/motion-skills-hub/repos/AgriciDaniel__claude-seo/README.md`.
+Full README preserved at `references/` and `repos/AgriciDaniel__claude-seo/README.md`.
 
 <!--
   Claude SEO (claude-seo): free, open-source SEO audit plugin for Claude Code by Agrici Daniel.

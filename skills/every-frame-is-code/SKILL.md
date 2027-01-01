@@ -10,8 +10,8 @@ description: "Use when working with kiselas/every-frame-is-code (programmatic-vi
 Every frame is code: Agent Skill that makes motion graphics, 3D scenes and games in HTML/JS and renders them to MP4 frame by frame (Canvas 2D, WebGL, Three.js, GLSL, Web Audio).
 
 - **GitHub:** `https://github.com/kiselas/every-frame-is-code`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/kiselas__every-frame-is-code`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/every-frame-is-code`
+- **Local Repository:** `repos/kiselas__every-frame-is-code` (relative to hub root)
+- **Skill Package:** `skills/every-frame-is-code`
 - **Category:** `programmatic-video`
 - **Install Status:** `installed`
 

@@ -10,15 +10,15 @@ description: "Use when working with multimodal-art-projection/YuE (audio-music-a
 YuE / YuE2 frontier open-source lyrics-to-song AI music generation with symbolic planning and covers.
 
 - **GitHub:** `https://github.com/multimodal-art-projection/YuE`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/multimodal-art-projection__YuE`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/yue-music-generation`
+- **Local Repository:** `repos/multimodal-art-projection__YuE` (relative to hub root)
+- **Skill Package:** `skills/yue-music-generation`
 - **Category:** `audio-music-ai`
 - **Install Status:** `installed`
-- **Python Virtualenv:** `/home/antigravity/motion-skills-hub/venvs/multimodal-art-projection__YuE` (activate or run `/home/antigravity/motion-skills-hub/venvs/multimodal-art-projection__YuE/bin/python`)
+- **Python Virtualenv:** `venvs/multimodal-art-projection__YuE` (activate or run `venvs/multimodal-art-projection__YuE/bin/python`)
 
 ### Installed Manifests & Tooling
 
-- Python (`pyproject.toml`): installed into venv `/home/antigravity/motion-skills-hub/venvs/multimodal-art-projection__YuE`
+- Python (`pyproject.toml`): installed into venv `venvs/multimodal-art-projection__YuE`
 
 ### Platform & Environment Notes
 

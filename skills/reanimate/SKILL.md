@@ -10,8 +10,8 @@ description: "Use when working with NiazMorshed2007/reanimate (animation-reverse
 A Claude Code skill that reverse-engineers any animation frame by frame, then proves the copy moves the same.
 
 - **GitHub:** `https://github.com/NiazMorshed2007/reanimate`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/NiazMorshed2007__reanimate`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/reanimate`
+- **Local Repository:** `repos/NiazMorshed2007__reanimate` (relative to hub root)
+- **Skill Package:** `skills/reanimate`
 - **Category:** `animation-reverse-engineering`
 - **Install Status:** `installed`
 

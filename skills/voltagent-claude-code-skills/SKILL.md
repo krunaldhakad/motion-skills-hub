@@ -10,8 +10,8 @@ description: "Use when working with VoltAgent/claude-code-skills — browsing or
 Master curated directory (`README.md`, 2,200+ lines) indexing 1,000+ official Agent Skills maintained by engineering teams and the open-source community. Note: this repository is an index/catalog with external links to each skill's source repository rather than hosting all skill bodies directly inside the repo.
 
 - **GitHub:** `https://github.com/VoltAgent/claude-code-skills`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/VoltAgent__claude-code-skills`
-- **Skill Folder:** `/home/antigravity/motion-skills-hub/skills/voltagent-claude-code-skills`
+- **Local Repository:** `repos/VoltAgent__claude-code-skills`
+- **Skill Folder:** `skills/voltagent-claude-code-skills`
 
 ## Key Sections Inside `README.md`
 
@@ -24,7 +24,7 @@ Master curated directory (`README.md`, 2,200+ lines) indexing 1,000+ official Ag
 1. Search the local catalog directly:
    ```bash
    rg -i "remotion|gsap|three|webgl|canvas|animation" \
-     /home/antigravity/motion-skills-hub/repos/VoltAgent__claude-code-skills/README.md
+     repos/VoltAgent__claude-code-skills/README.md
    ```
 2. To install any discovered GitHub skill repository directly into this same unified hub folder:
    ```bash

@@ -10,8 +10,8 @@ description: "Use when working with mattypark/Motion-graphics-skill (motion-grap
 Motion graphics and video editing skill: plan, animate, edit, caption and sound-design complete videos rendered locally without After Effects.
 
 - **GitHub:** `https://github.com/mattypark/Motion-graphics-skill`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/mattypark__Motion-graphics-skill`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/mattypark-motion-graphics-skill`
+- **Local Repository:** `repos/mattypark__Motion-graphics-skill` (relative to hub root)
+- **Skill Package:** `skills/mattypark-motion-graphics-skill`
 - **Category:** `motion-graphics`
 - **Install Status:** `skills-ready`
 

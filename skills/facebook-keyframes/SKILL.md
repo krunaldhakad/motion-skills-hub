@@ -10,8 +10,8 @@ description: "Use when working with facebookarchive/Keyframes — converting Aft
 Facebook's archived mobile vector animation toolkit combining an Adobe After Effects ExtendScript exporter (`scripts/`) with lightweight native renderers for iOS (`ios/`, Objective-C `KFVectorLayer` / `KFVectorView`) and Android (`android/`, Java `KFImage` / `KeyframesDrawable`).
 
 - **GitHub:** `https://github.com/facebookarchive/Keyframes`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/facebookarchive__Keyframes`
-- **Skill Folder:** `/home/antigravity/motion-skills-hub/skills/facebook-keyframes`
+- **Local Repository:** `repos/facebookarchive__Keyframes`
+- **Skill Folder:** `skills/facebook-keyframes`
 - **Status Note:** Archived legacy repository; for modern cross-platform AE-to-mobile rendering consider `airbnb/lottie-ios` (`lottie-web`/`lottie-android`), while using this repo when maintaining legacy Keyframes pipelines.
 
 ## Key Components & Paths

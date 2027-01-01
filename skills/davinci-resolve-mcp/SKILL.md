@@ -10,11 +10,11 @@ description: "Use when working with samuelgursky/davinci-resolve-mcp (davinci-re
 MCP server integration for DaVinci Resolve Studio scripting API.
 
 - **GitHub:** `https://github.com/samuelgursky/davinci-resolve-mcp`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/samuelgursky__davinci-resolve-mcp`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/davinci-resolve-mcp`
+- **Local Repository:** `repos/samuelgursky__davinci-resolve-mcp` (relative to hub root)
+- **Skill Package:** `skills/davinci-resolve-mcp`
 - **Category:** `davinci-resolve`
 - **Install Status:** `installed`
-- **Python Virtualenv:** `/home/antigravity/motion-skills-hub/venvs/samuelgursky__davinci-resolve-mcp` (activate or run `/home/antigravity/motion-skills-hub/venvs/samuelgursky__davinci-resolve-mcp/bin/python`)
+- **Python Virtualenv:** `venvs/samuelgursky__davinci-resolve-mcp` (activate or run `venvs/samuelgursky__davinci-resolve-mcp/bin/python`)
 
 ### Installed Manifests & Tooling
 
@@ -23,7 +23,7 @@ MCP server integration for DaVinci Resolve Studio scripting API.
 - Node (`resolve-advanced/vendor/drt-format/package.json`): package `drt-format`, scripts: `test`
 - Node (`resolve-advanced/vendor/conform-qc/package.json`): package `conform-qc`, scripts: `test`
 - Node (`resolve-advanced/vendor/drp-format/package.json`): package `drp-format`, scripts: `test`
-- Python (`requirements.txt`): installed into venv `/home/antigravity/motion-skills-hub/venvs/samuelgursky__davinci-resolve-mcp`
+- Python (`requirements.txt`): installed into venv `venvs/samuelgursky__davinci-resolve-mcp`
 
 ### MCP Server Configuration
 
@@ -54,7 +54,7 @@ MCP server integration for DaVinci Resolve Studio scripting API.
 
 ## Included Sub-Skills (41 total)
 
-All original `SKILL.md` files and supporting scripts/references are preserved in `/home/antigravity/motion-skills-hub/skills/davinci-resolve-mcp/subskills/` (and in `/home/antigravity/motion-skills-hub/repos/samuelgursky__davinci-resolve-mcp`).
+All original `SKILL.md` files and supporting scripts/references are preserved in `skills/davinci-resolve-mcp/subskills/` (and in `repos/samuelgursky__davinci-resolve-mcp`).
 
 Full searchable table of all 41 sub-skills: [references/ALL_SUBSKILLS.md](./references/ALL_SUBSKILLS.md)
 
@@ -106,7 +106,7 @@ Full searchable table of all 41 sub-skills: [references/ALL_SUBSKILLS.md](./refe
 
 ## Repository Guide & Usage Excerpt
 
-Full README preserved at `references/` and `/home/antigravity/motion-skills-hub/repos/samuelgursky__davinci-resolve-mcp/README.md`.
+Full README preserved at `references/` and `repos/samuelgursky__davinci-resolve-mcp/README.md`.
 
 # DaVinci Resolve MCP Server
 

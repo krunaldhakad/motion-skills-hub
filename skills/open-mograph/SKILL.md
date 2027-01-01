@@ -10,8 +10,8 @@ description: "Use when working with Chrixtia/open-mograph (motion-graphics) \u20
 An open-source motion graphics skill for crafting fluid, production-ready animations.
 
 - **GitHub:** `https://github.com/Chrixtia/open-mograph`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/Chrixtia__open-mograph`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/open-mograph`
+- **Local Repository:** `repos/Chrixtia__open-mograph` (relative to hub root)
+- **Skill Package:** `skills/open-mograph`
 - **Category:** `motion-graphics`
 - **Install Status:** `installed`
 
@@ -35,7 +35,7 @@ An open-source motion graphics skill for crafting fluid, production-ready animat
 
 ## Included Sub-Skills (20 total)
 
-All original `SKILL.md` files and supporting scripts/references are preserved in `/home/antigravity/motion-skills-hub/skills/open-mograph/subskills/` (and in `/home/antigravity/motion-skills-hub/repos/Chrixtia__open-mograph`).
+All original `SKILL.md` files and supporting scripts/references are preserved in `skills/open-mograph/subskills/` (and in `repos/Chrixtia__open-mograph`).
 
 Full searchable table of all 20 sub-skills: [references/ALL_SUBSKILLS.md](./references/ALL_SUBSKILLS.md)
 
@@ -65,7 +65,7 @@ Full searchable table of all 20 sub-skills: [references/ALL_SUBSKILLS.md](./refe
 
 ## Repository Guide & Usage Excerpt
 
-Full README preserved at `references/` and `/home/antigravity/motion-skills-hub/repos/Chrixtia__open-mograph/README.md`.
+Full README preserved at `references/` and `repos/Chrixtia__open-mograph/README.md`.
 
 <h1 align="center">
   <img src="./assets/open-mograph-banner.svg" alt="Open Mograph" width="100%" />

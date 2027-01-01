@@ -10,8 +10,8 @@ description: "Use when working with 199-biotechnologies/motion-dev-animations-sk
 Claude Code skill for Motion.dev -- 120fps web animations, spring physics, scroll effects, gesture interactions.
 
 - **GitHub:** `https://github.com/199-biotechnologies/motion-dev-animations-skill`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/199-biotechnologies__motion-dev-animations-skill`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/motion-dev-animations`
+- **Local Repository:** `repos/199-biotechnologies__motion-dev-animations-skill` (relative to hub root)
+- **Skill Package:** `skills/motion-dev-animations`
 - **Category:** `web-animation`
 - **Install Status:** `skills-ready`
 

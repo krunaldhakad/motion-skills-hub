@@ -10,8 +10,8 @@ description: "Use when working with artemnovitckii/claude-animation-skills (anim
 Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more.
 
 - **GitHub:** `https://github.com/artemnovitckii/claude-animation-skills`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/artemnovitckii__claude-animation-skills`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/claude-animation-skills`
+- **Local Repository:** `repos/artemnovitckii__claude-animation-skills` (relative to hub root)
+- **Skill Package:** `skills/claude-animation-skills`
 - **Category:** `animation-skills`
 - **Install Status:** `installed`
 
@@ -21,7 +21,7 @@ Sixteen Claude Code skills that make animations for reels, no footage needed: PS
 
 ## Included Sub-Skills (16 total)
 
-All original `SKILL.md` files and supporting scripts/references are preserved in `/home/antigravity/motion-skills-hub/skills/claude-animation-skills/subskills/` (and in `/home/antigravity/motion-skills-hub/repos/artemnovitckii__claude-animation-skills`).
+All original `SKILL.md` files and supporting scripts/references are preserved in `skills/claude-animation-skills/subskills/` (and in `repos/artemnovitckii__claude-animation-skills`).
 
 Full searchable table of all 16 sub-skills: [references/ALL_SUBSKILLS.md](./references/ALL_SUBSKILLS.md)
 
@@ -47,7 +47,7 @@ Full searchable table of all 16 sub-skills: [references/ALL_SUBSKILLS.md](./refe
 
 ## Repository Guide & Usage Excerpt
 
-Full README preserved at `references/` and `/home/antigravity/motion-skills-hub/repos/artemnovitckii__claude-animation-skills/README.md`.
+Full README preserved at `references/` and `repos/artemnovitckii__claude-animation-skills/README.md`.
 
 # Claude animation skills
 

@@ -10,8 +10,8 @@ description: "Use when working with nocodehack/film-director (3d-film) \u2014 Fr
 Free Claude Code skill: direct a cinematic 3D animated film drawn only by code in seven checked steps with voice and sound.
 
 - **GitHub:** `https://github.com/nocodehack/film-director`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/nocodehack__film-director`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/film-director`
+- **Local Repository:** `repos/nocodehack__film-director` (relative to hub root)
+- **Skill Package:** `skills/film-director`
 - **Category:** `3d-film`
 - **Install Status:** `skills-ready`
 

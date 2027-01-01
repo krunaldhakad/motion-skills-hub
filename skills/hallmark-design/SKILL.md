@@ -10,8 +10,8 @@ description: "Use when working with Nutlope/hallmark (web-design-skill) \u2014 A
 Anti-AI-slop design skill for Claude Code, Cursor, and Codex.
 
 - **GitHub:** `https://github.com/Nutlope/hallmark`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/Nutlope__hallmark`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/hallmark-design`
+- **Local Repository:** `repos/Nutlope__hallmark` (relative to hub root)
+- **Skill Package:** `skills/hallmark-design`
 - **Category:** `web-design-skill`
 - **Install Status:** `installed`
 

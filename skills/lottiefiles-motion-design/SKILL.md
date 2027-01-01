@@ -10,8 +10,8 @@ description: "Use when working with LottieFiles/motion-design-skill (motion-desi
 Universal motion design principles for AI agents — timing, easing, choreography, and Disney animation principles adapted for UI.
 
 - **GitHub:** `https://github.com/LottieFiles/motion-design-skill`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/LottieFiles__motion-design-skill`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/lottiefiles-motion-design`
+- **Local Repository:** `repos/LottieFiles__motion-design-skill` (relative to hub root)
+- **Skill Package:** `skills/lottiefiles-motion-design`
 - **Category:** `motion-design`
 - **Install Status:** `skills-ready`
 

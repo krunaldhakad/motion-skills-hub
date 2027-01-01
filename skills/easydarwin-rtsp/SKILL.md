@@ -10,8 +10,8 @@ description: "Use when working with EasyDarwin/EasyDarwin — building, configur
 High-performance open-source Go streaming media server (`lalmax` + `lal` + `gin` + `gorm` + `sqlite` + `pion` WebRTC) supporting RTSP/RTMP stream ingest and multi-protocol distribution (RTSP, RTMP, HLS, HTTP-FLV, WebSocket-FLV, WebRTC), on-demand pull playback, KeyFrame caching, and a Vue web admin dashboard (`web-src/`).
 
 - **GitHub:** `https://github.com/EasyDarwin/EasyDarwin`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/EasyDarwin__EasyDarwin`
-- **Skill Folder:** `/home/antigravity/motion-skills-hub/skills/easydarwin-rtsp`
+- **Local Repository:** `repos/EasyDarwin__EasyDarwin`
+- **Skill Folder:** `skills/easydarwin-rtsp`
 - **Go Dependencies:** Downloaded via `go mod download` (`go.mod` in root).
 
 ## Directory Structure
@@ -24,7 +24,7 @@ High-performance open-source Go streaming media server (`lalmax` + `lal` + `gin`
 
 ## Building & Running on Linux
 
-From `/home/antigravity/motion-skills-hub/repos/EasyDarwin__EasyDarwin`:
+From `repos/EasyDarwin__EasyDarwin`:
 
 ```bash
 # Build Linux binary via Makefile (requires Go 1.23+)

@@ -10,8 +10,8 @@ description: "Use when working with thednp/bezier-easing (@thednp/bezier-easing)
 TypeScript cubic-bezier easing function factory (`@thednp/bezier-easing`) built around Apple's UnitBezier algorithm. Returns a typed `(t: number) => number` function with a `name` property and built-in presets.
 
 - **GitHub:** `https://github.com/thednp/bezier-easing`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/thednp__bezier-easing`
-- **Skill Folder:** `/home/antigravity/motion-skills-hub/skills/thednp-bezier-easing`
+- **Local Repository:** `repos/thednp__bezier-easing`
+- **Skill Folder:** `skills/thednp-bezier-easing`
 
 ## API & Entry Points (ESM-Only)
 
@@ -50,7 +50,7 @@ TypeScript cubic-bezier easing function factory (`@thednp/bezier-easing`) built 
 
 ## Local Development
 
-Run from `/home/antigravity/motion-skills-hub/repos/thednp__bezier-easing` (uses Vite+ `vp` or npm scripts if configured):
+Run from `repos/thednp__bezier-easing` (uses Vite+ `vp` or npm scripts if configured):
 
 ```bash
 npm test || vp test

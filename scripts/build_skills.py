@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
 """
-Build detailed skill packages in /home/antigravity/motion-skills-hub/skills/
+Build detailed skill packages in <hub_root>/skills/
 for every cloned repository, preserving all original SKILL.md sub-skills and references,
-plus building manifest.json and CATALOG.md.
+plus building manifest.json and CATALOG.md with portable relative paths.
 """
 import json
 import os
 import re
 import shutil
 
-HUB_ROOT = "/home/antigravity/motion-skills-hub"
+HUB_ROOT = os.environ.get("MOTION_HUB_ROOT") or os.path.dirname(os.path.dirname(os.path.realpath(__file__)))
 REPOS_JSON = os.path.join(HUB_ROOT, "repos.json")
 AUDIT_JSON = os.path.join(HUB_ROOT, "logs", "audit.json")
 INSTALL_JSON = os.path.join(HUB_ROOT, "logs", "install_results.json")
@@ -17,7 +17,16 @@ SKILLS_DIR = os.path.join(HUB_ROOT, "skills")
 MANIFEST_JSON = os.path.join(HUB_ROOT, "manifest.json")
 CATALOG_MD = os.path.join(HUB_ROOT, "CATALOG.md")
 
-# Explicit, collision-free, clean kebab-case skill names for all 63 repos
+
+def resolve_hub_path(path: str) -> str:
+    if not path:
+        return HUB_ROOT
+    if os.path.isabs(path):
+        return path
+    return os.path.join(HUB_ROOT, path)
+
+
+# Explicit, collision-free, clean kebab-case skill names for all 79 repos
 SKILL_NAME_MAP = {
     "artemnovitckii/claude-animation-skills": "claude-animation-skills",
     "LottieFiles/motion-design-skill": "lottiefiles-motion-design",
@@ -201,14 +210,17 @@ def build_repo_skill(audit_entry: dict, install_entry: dict, skip_existing_custo
     sdir = os.path.join(SKILLS_DIR, skill_name)
     os.makedirs(sdir, exist_ok=True)
 
-    rdir = audit_entry["path"]
+    rdir = resolve_hub_path(audit_entry["path"])
+    rdir_rel = os.path.relpath(rdir, HUB_ROOT)
+    sdir_rel = os.path.relpath(sdir, HUB_ROOT)
     skill_files = audit_entry.get("skill_files", [])
     readmes = audit_entry.get("readmes", [])
     manifests = audit_entry.get("manifests", {})
     category = audit_entry["category"]
     user_note = audit_entry["user_note"]
     inst_status = install_entry.get("status", "unknown")
-    venv_path = install_entry.get("venv")
+    venv_raw = install_entry.get("venv")
+    venv_rel = os.path.relpath(resolve_hub_path(venv_raw), HUB_ROOT) if venv_raw else None
     notes = install_entry.get("notes", [])
 
     copy_lightweight_docs(rdir, sdir, skill_files, readmes)
@@ -250,7 +262,7 @@ def build_repo_skill(audit_entry: dict, install_entry: dict, skip_existing_custo
         pkg_lines.append(f"- Node (`{pj['rel_path']}`): package `{pj.get('name')}`, scripts: `{', '.join(scripts[:15]) or 'none'}`")
     for k in ("pyproject.toml", "setup.py", "requirements.txt"):
         if k in manifests:
-            pkg_lines.append(f"- Python (`{k}`): installed into venv `{venv_path}`" if venv_path else f"- Python (`{k}`)")
+            pkg_lines.append(f"- Python (`{k}`): installed into venv `{venv_rel}`" if venv_rel else f"- Python (`{k}`)")
     if "go.mod" in manifests:
         pkg_lines.append("- Go (`go.mod`): dependencies downloaded via `go mod download`")
     if "Cargo.toml" in manifests:
@@ -261,6 +273,7 @@ def build_repo_skill(audit_entry: dict, install_entry: dict, skip_existing_custo
     # If repo has SKILL.md files, build full detailed SKILL.md automatically from real contents
     # If repo has 0 SKILL.md files, mark needs_custom_authoring unless skip_existing_custom=False
     skill_md_path = os.path.join(sdir, "SKILL.md")
+    skill_md_rel = os.path.relpath(skill_md_path, HUB_ROOT)
     desc = make_trigger_description(repo, category, user_note, skill_files)
 
     if skill_files or not skip_existing_custom:
@@ -277,13 +290,13 @@ def build_repo_skill(audit_entry: dict, install_entry: dict, skip_existing_custo
             f"{user_note}",
             "",
             f"- **GitHub:** `https://github.com/{repo}`",
-            f"- **Local Repository:** `{rdir}`",
-            f"- **Skill Package:** `{sdir}`",
+            f"- **Local Repository:** `{rdir_rel}` (relative to hub root)",
+            f"- **Skill Package:** `{sdir_rel}`",
             f"- **Category:** `{category}`",
             f"- **Install Status:** `{inst_status}`",
         ]
-        if venv_path:
-            lines.append(f"- **Python Virtualenv:** `{venv_path}` (activate or run `{venv_path}/bin/python`)")
+        if venv_rel:
+            lines.append(f"- **Python Virtualenv:** `{venv_rel}` (activate or run `{venv_rel}/bin/python`)")
         if pkg_lines:
             lines.append("\n### Installed Manifests & Tooling\n")
             lines.extend(pkg_lines)
@@ -311,7 +324,7 @@ def build_repo_skill(audit_entry: dict, install_entry: dict, skip_existing_custo
         elif skill_files:
             lines.append(f"\n## Included Sub-Skills ({len(skill_files)} total)\n")
             lines.append(
-                f"All original `SKILL.md` files and supporting scripts/references are preserved in `{sdir}/subskills/` (and in `{rdir}`)."
+                f"All original `SKILL.md` files and supporting scripts/references are preserved in `{sdir_rel}/subskills/` (and in `{rdir_rel}`)."
             )
             if all_subskills_rel:
                 lines.append(f"\nFull searchable table of all {len(skill_files)} sub-skills: [{all_subskills_rel}](./{all_subskills_rel})\n")
@@ -327,7 +340,7 @@ def build_repo_skill(audit_entry: dict, install_entry: dict, skip_existing_custo
 
         if readme_body and not primary_bodies:
             lines.append("\n## Repository Guide & Usage Excerpt\n")
-            lines.append(f"Full README preserved at `references/` and `{rdir}/README.md`.\n")
+            lines.append(f"Full README preserved at `references/` and `{rdir_rel}/README.md`.\n")
             lines.append(readme_body[:3500].strip())
 
         with open(skill_md_path, "w", encoding="utf-8") as f:
@@ -337,13 +350,13 @@ def build_repo_skill(audit_entry: dict, install_entry: dict, skip_existing_custo
         "repo": repo,
         "slug": slug,
         "skill_name": skill_name,
-        "skill_path": skill_md_path,
-        "skill_dir": sdir,
-        "repo_path": rdir,
+        "skill_path": skill_md_rel,
+        "skill_dir": sdir_rel,
+        "repo_path": rdir_rel,
         "category": category,
         "user_note": user_note,
         "install_status": inst_status,
-        "venv": venv_path,
+        "venv": venv_rel,
         "original_skill_count": len(skill_files),
         "needs_custom_authoring": len(skill_files) == 0,
         "subskills": [
@@ -380,7 +393,7 @@ def main():
             needs_custom.append(entry["repo"])
 
     manifest = {
-        "hub_root": HUB_ROOT,
+        "hub_root": ".",
         "repos_count": len(manifest_repos),
         "subskills_count": total_sub,
         "repos": manifest_repos,
@@ -393,12 +406,12 @@ def main():
         f.write("# Motion Skills Hub — Complete Catalog\n\n")
         f.write(f"- **Total Repositories:** {len(manifest_repos)}\n")
         f.write(f"- **Original `SKILL.md` Files Indexed:** {total_sub}\n")
-        f.write(f"- **Hub Manager Skill:** `skills/motion-skills-hub/SKILL.md`\n\n")
+        f.write(f"- **Hub Manager Skill:** [`motion-skills-hub`](./skills/motion-skills-hub/SKILL.md)\n\n")
         f.write("| # | Repository | Skill Name | Category | Install Status | Original Skills |\n")
         f.write("|---|---|---|---|---|---|\n")
         for idx, r in enumerate(manifest_repos, 1):
             f.write(
-                f"| {idx} | `{r['repo']}` | [`{r['skill_name']}`](file://{r['skill_path']}) | `{r['category']}` | `{r['install_status']}` | {r['original_skill_count']} |\n"
+                f"| {idx} | [`{r['repo']}`](https://github.com/{r['repo']}) | [`{r['skill_name']}`](./{r['skill_path']}) | `{r['category']}` | `{r['install_status']}` | {r['original_skill_count']} |\n"
             )
 
     print(f"Built manifest for {len(manifest_repos)} repos ({total_sub} original SKILL.md indexed).")

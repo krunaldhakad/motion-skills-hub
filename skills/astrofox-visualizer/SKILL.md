@@ -10,12 +10,12 @@ description: "Use when working with astrofox-io/astrofox — building audio-reac
 Open-source Next.js + Electron motion-graphics studio that converts audio into reactive visual compositions (spectrums, waveforms, text, images, shaders/effects) saved as `.afx` project files, with browser `MediaRecorder` export on web and offline frame rendering via FFmpeg to MP4 on desktop, plus a built-in Streamable HTTP MCP server (`docs/mcp.md`).
 
 - **GitHub:** `https://github.com/astrofox-io/astrofox`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/astrofox-io__astrofox`
-- **Skill Folder:** `/home/antigravity/motion-skills-hub/skills/astrofox-visualizer`
+- **Local Repository:** `repos/astrofox-io__astrofox`
+- **Skill Folder:** `skills/astrofox-visualizer`
 
 ## Commands
 
-Run from `/home/antigravity/motion-skills-hub/repos/astrofox-io__astrofox`:
+Run from `repos/astrofox-io__astrofox`:
 
 ```bash
 pnpm dev           # Next.js web editor (no MCP server in web build)

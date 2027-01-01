@@ -10,15 +10,15 @@ description: "Use when working with kelano86/reverse-video (video-analysis) \u20
 Take any video apart and see exactly how it's made: script, pacing, cuts, captions, animation, colour, music and sound effects.
 
 - **GitHub:** `https://github.com/kelano86/reverse-video`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/kelano86__reverse-video`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/reverse-video`
+- **Local Repository:** `repos/kelano86__reverse-video` (relative to hub root)
+- **Skill Package:** `skills/reverse-video`
 - **Category:** `video-analysis`
 - **Install Status:** `installed`
-- **Python Virtualenv:** `/home/antigravity/motion-skills-hub/venvs/kelano86__reverse-video` (activate or run `/home/antigravity/motion-skills-hub/venvs/kelano86__reverse-video/bin/python`)
+- **Python Virtualenv:** `venvs/kelano86__reverse-video` (activate or run `venvs/kelano86__reverse-video/bin/python`)
 
 ### Installed Manifests & Tooling
 
-- Python (`requirements.txt`): installed into venv `/home/antigravity/motion-skills-hub/venvs/kelano86__reverse-video`
+- Python (`requirements.txt`): installed into venv `venvs/kelano86__reverse-video`
 
 ## Detailed Skill Instructions (From Repository)
 

@@ -10,19 +10,19 @@ description: "Use when working with ComposioHQ/awesome-claude-skills (skills-col
 Curated list and repository of 860+ Claude Skills, resources, and tools.
 
 - **GitHub:** `https://github.com/ComposioHQ/awesome-claude-skills`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/ComposioHQ__awesome-claude-skills`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/composio-awesome-claude-skills`
+- **Local Repository:** `repos/ComposioHQ__awesome-claude-skills` (relative to hub root)
+- **Skill Package:** `skills/composio-awesome-claude-skills`
 - **Category:** `skills-collection`
 - **Install Status:** `installed`
-- **Python Virtualenv:** `/home/antigravity/motion-skills-hub/venvs/ComposioHQ__awesome-claude-skills` (activate or run `/home/antigravity/motion-skills-hub/venvs/ComposioHQ__awesome-claude-skills/bin/python`)
+- **Python Virtualenv:** `venvs/ComposioHQ__awesome-claude-skills` (activate or run `venvs/ComposioHQ__awesome-claude-skills/bin/python`)
 
 ### Installed Manifests & Tooling
 
-- Python (`requirements.txt`): installed into venv `/home/antigravity/motion-skills-hub/venvs/ComposioHQ__awesome-claude-skills`
+- Python (`requirements.txt`): installed into venv `venvs/ComposioHQ__awesome-claude-skills`
 
 ## Included Sub-Skills (864 total)
 
-All original `SKILL.md` files and supporting scripts/references are preserved in `/home/antigravity/motion-skills-hub/skills/composio-awesome-claude-skills/subskills/` (and in `/home/antigravity/motion-skills-hub/repos/ComposioHQ__awesome-claude-skills`).
+All original `SKILL.md` files and supporting scripts/references are preserved in `skills/composio-awesome-claude-skills/subskills/` (and in `repos/ComposioHQ__awesome-claude-skills`).
 
 Full searchable table of all 864 sub-skills: [references/ALL_SUBSKILLS.md](./references/ALL_SUBSKILLS.md)
 
@@ -74,7 +74,7 @@ Full searchable table of all 864 sub-skills: [references/ALL_SUBSKILLS.md](./ref
 
 ## Repository Guide & Usage Excerpt
 
-Full README preserved at `references/` and `/home/antigravity/motion-skills-hub/repos/ComposioHQ__awesome-claude-skills/README.md`.
+Full README preserved at `references/` and `repos/ComposioHQ__awesome-claude-skills/README.md`.
 
 <h1 align="center">Awesome Claude Skills</h1>
 

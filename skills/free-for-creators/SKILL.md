@@ -10,8 +10,8 @@ description: "Use when working with skyzhao1223/free-for-creators — searching 
 Curated, weekly link-checked directory of creator assets where every single resource records **License**, **Attribution requirement**, **Monetization safety**, and **Sign-up requirement** across 11 categories, stored both as Markdown (`README.md`) and structured JSON files in `data/`.
 
 - **GitHub:** `https://github.com/skyzhao1223/free-for-creators`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/skyzhao1223__free-for-creators`
-- **Skill Folder:** `/home/antigravity/motion-skills-hub/skills/free-for-creators`
+- **Local Repository:** `repos/skyzhao1223__free-for-creators`
+- **Skill Folder:** `skills/free-for-creators`
 
 ## Structured JSON Data (`data/`)
 
@@ -32,10 +32,10 @@ Query local JSON directly with `jq` or Python instead of scraping websites:
 
 ```bash
 jq '.[] | select(.monetization == "allowed" or (.monetization // "" | test("allowed|💚"; "i")))' \
-  /home/antigravity/motion-skills-hub/repos/skyzhao1223__free-for-creators/data/sound-effects.json | head -n 60
+  repos/skyzhao1223__free-for-creators/data/sound-effects.json | head -n 60
 ```
 
 ## Notes
 
 - Always verify the current license terms on the destination site before publishing monetized or client work.
-- Also pair locally with `/home/antigravity/motion-skills-hub/repos/Robj1925__free-sfx-library` (7,863 offline CC0/public-domain `.wav`/`.mp3` files already cloned on disk!).
+- Also pair locally with `repos/Robj1925__free-sfx-library` (7,863 offline CC0/public-domain `.wav`/`.mp3` files already cloned on disk!).

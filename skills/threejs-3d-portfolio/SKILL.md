@@ -10,13 +10,13 @@ description: "Use when working with Naresh-Khatri/3d-portfolio — building or c
 Interactive 3D developer portfolio featuring a programmatically generated 3D keyboard where each keycap represents a skill, paired with GSAP + Framer Motion scroll/reveal animations, particle background, light/dark themes, and optional realtime multiplayer cursor/chat integration.
 
 - **GitHub:** `https://github.com/Naresh-Khatri/3d-portfolio`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/Naresh-Khatri__3d-portfolio`
-- **Skill Folder:** `/home/antigravity/motion-skills-hub/skills/threejs-3d-portfolio`
+- **Local Repository:** `repos/Naresh-Khatri__3d-portfolio`
+- **Skill Folder:** `skills/threejs-3d-portfolio`
 - **Stack:** Next.js 16.2, React 19.2, TypeScript, Tailwind CSS, Shadcn UI, GSAP, Framer Motion, `@chibi3d/runtime`, Three.js, React Three Fiber, Lenis, Zod, Resend.
 
 ## Setup & Commands
 
-Run from `/home/antigravity/motion-skills-hub/repos/Naresh-Khatri__3d-portfolio`:
+Run from `repos/Naresh-Khatri__3d-portfolio`:
 
 ```bash
 cp .env.example .env.local

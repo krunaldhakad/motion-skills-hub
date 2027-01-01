@@ -10,14 +10,14 @@ description: "Use when working with Barty-Bart/motion-graphics (motion-graphics)
 Motion-graphics skills for Claude Code and Codex.
 
 - **GitHub:** `https://github.com/Barty-Bart/motion-graphics`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/Barty-Bart__motion-graphics`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/barty-motion-graphics`
+- **Local Repository:** `repos/Barty-Bart__motion-graphics` (relative to hub root)
+- **Skill Package:** `skills/barty-motion-graphics`
 - **Category:** `motion-graphics`
 - **Install Status:** `skills-ready`
 
 ## Included Sub-Skills (6 total)
 
-All original `SKILL.md` files and supporting scripts/references are preserved in `/home/antigravity/motion-skills-hub/skills/barty-motion-graphics/subskills/` (and in `/home/antigravity/motion-skills-hub/repos/Barty-Bart__motion-graphics`).
+All original `SKILL.md` files and supporting scripts/references are preserved in `skills/barty-motion-graphics/subskills/` (and in `repos/Barty-Bart__motion-graphics`).
 
 | Skill Name | Path | Trigger / Summary |
 |---|---|---|
@@ -30,7 +30,7 @@ All original `SKILL.md` files and supporting scripts/references are preserved in
 
 ## Repository Guide & Usage Excerpt
 
-Full README preserved at `references/` and `/home/antigravity/motion-skills-hub/repos/Barty-Bart__motion-graphics/README.md`.
+Full README preserved at `references/` and `repos/Barty-Bart__motion-graphics/README.md`.
 
 # motion-graphics
 

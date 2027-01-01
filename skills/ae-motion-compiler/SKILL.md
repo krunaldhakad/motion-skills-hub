@@ -10,8 +10,8 @@ description: "Use when working with Volumetenrectify/ae-motion-compiler — proc
 Documentation and reference specification for `ae-motion-compiler` (v2.4.2), a procedural motion-graphics automation framework targeting Adobe After Effects CC 2024+ on macOS and Windows. Automates keyframe generation, expression templates (`wiggle`, etc.), multi-layer stagger/batching (`slide`, `scale`, `rotate`, `color`, `morph`, `stagger`, `bounce`, `wave`), and render queue automation.
 
 - **GitHub:** `https://github.com/Volumetenrectify/ae-motion-compiler`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/Volumetenrectify__ae-motion-compiler`
-- **Skill Folder:** `/home/antigravity/motion-skills-hub/skills/ae-motion-compiler`
+- **Local Repository:** `repos/Volumetenrectify__ae-motion-compiler`
+- **Skill Folder:** `skills/ae-motion-compiler`
 - **Platform & Repo Note:** The cloned repository contains documentation and landing page (`README.md`, `index.html`). Executing After Effects `.jsx` ExtendScript panels requires Adobe After Effects CC 2024+ on Windows or macOS (not runnable natively on headless Linux).
 
 ## Core Workflow & Config Patterns (From `README.md`)

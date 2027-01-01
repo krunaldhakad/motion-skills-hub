@@ -10,15 +10,15 @@ description: "Use when working with Leonxlnx/earshot (audio-sfx) \u2014 Sound ef
 Sound effects for coding agents: ask in plain words and earshot renders the sound in code. CPU-only, no audio model.
 
 - **GitHub:** `https://github.com/Leonxlnx/earshot`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/Leonxlnx__earshot`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/earshot-sfx`
+- **Local Repository:** `repos/Leonxlnx__earshot` (relative to hub root)
+- **Skill Package:** `skills/earshot-sfx`
 - **Category:** `audio-sfx`
 - **Install Status:** `installed`
-- **Python Virtualenv:** `/home/antigravity/motion-skills-hub/venvs/Leonxlnx__earshot` (activate or run `/home/antigravity/motion-skills-hub/venvs/Leonxlnx__earshot/bin/python`)
+- **Python Virtualenv:** `venvs/Leonxlnx__earshot` (activate or run `venvs/Leonxlnx__earshot/bin/python`)
 
 ### Installed Manifests & Tooling
 
-- Python (`pyproject.toml`): installed into venv `/home/antigravity/motion-skills-hub/venvs/Leonxlnx__earshot`
+- Python (`pyproject.toml`): installed into venv `venvs/Leonxlnx__earshot`
 
 ## Detailed Skill Instructions (From Repository)
 

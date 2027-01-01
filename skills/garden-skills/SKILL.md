@@ -10,11 +10,11 @@ description: "Use when working with ConardLi/garden-skills (skills-collection) \
 Open-source Skills collection featuring web design, knowledge retrieval, image generation, and more.
 
 - **GitHub:** `https://github.com/ConardLi/garden-skills`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/ConardLi__garden-skills`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/garden-skills`
+- **Local Repository:** `repos/ConardLi__garden-skills` (relative to hub root)
+- **Skill Package:** `skills/garden-skills`
 - **Category:** `skills-collection`
 - **Install Status:** `installed`
-- **Python Virtualenv:** `/home/antigravity/motion-skills-hub/venvs/ConardLi__garden-skills` (activate or run `/home/antigravity/motion-skills-hub/venvs/ConardLi__garden-skills/bin/python`)
+- **Python Virtualenv:** `venvs/ConardLi__garden-skills` (activate or run `venvs/ConardLi__garden-skills/bin/python`)
 
 ### Installed Manifests & Tooling
 
@@ -23,11 +23,11 @@ Open-source Skills collection featuring web design, knowledge retrieval, image g
 - Node (`website/gpt-image2-website/package.json`): package `gpt-image-2-gallery`, scripts: `build:data, clean:case-images, predev, prebuild, dev, build, lint, preview`
 - Node (`skills/gpt-image-2/scripts/package.json`): package `gpt-image-2`, scripts: `none`
 - Node (`skills/motion-showreel/scripts/package.json`): package `motion-showreel-tools`, scripts: `test`
-- Python (`requirements.txt`): installed into venv `/home/antigravity/motion-skills-hub/venvs/ConardLi__garden-skills`
+- Python (`requirements.txt`): installed into venv `venvs/ConardLi__garden-skills`
 
 ## Included Sub-Skills (8 total)
 
-All original `SKILL.md` files and supporting scripts/references are preserved in `/home/antigravity/motion-skills-hub/skills/garden-skills/subskills/` (and in `/home/antigravity/motion-skills-hub/repos/ConardLi__garden-skills`).
+All original `SKILL.md` files and supporting scripts/references are preserved in `skills/garden-skills/subskills/` (and in `repos/ConardLi__garden-skills`).
 
 | Skill Name | Path | Trigger / Summary |
 |---|---|---|
@@ -42,7 +42,7 @@ All original `SKILL.md` files and supporting scripts/references are preserved in
 
 ## Repository Guide & Usage Excerpt
 
-Full README preserved at `references/` and `/home/antigravity/motion-skills-hub/repos/ConardLi__garden-skills/README.md`.
+Full README preserved at `references/` and `repos/ConardLi__garden-skills/README.md`.
 
 <div align="center">
 

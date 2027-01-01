@@ -10,8 +10,8 @@ description: "Use when working with jeremyckahn/rekapi — JavaScript keyframe a
 Renderer-agnostic JavaScript keyframe animation library exposing `Rekapi` timelines and `Actor` entities with bundled renderers (`DOMRenderer`, `CanvasRenderer`) and `shifty` easing support (named curves or `[x1, y1, x2, y2]` cubic-bezier arrays).
 
 - **GitHub:** `https://github.com/jeremyckahn/rekapi`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/jeremyckahn__rekapi`
-- **Skill Folder:** `/home/antigravity/motion-skills-hub/skills/rekapi-js`
+- **Local Repository:** `repos/jeremyckahn__rekapi`
+- **Skill Folder:** `skills/rekapi-js`
 - **Source Modules:** `src/main.js`, `src/rekapi.js`, `src/actor.js`, `src/keyframe-property.js`, `src/renderers/`
 
 ## Core API & Workflow
@@ -41,7 +41,7 @@ rekapi.play(); // or rekapi.play(1) for 1 loop, rekapi.pause(), rekapi.stop(), r
 
 ## Local Build & Tests
 
-Run from `/home/antigravity/motion-skills-hub/repos/jeremyckahn__rekapi`:
+Run from `repos/jeremyckahn__rekapi`:
 
 ```bash
 npm run build   # Builds dist/rekapi.js

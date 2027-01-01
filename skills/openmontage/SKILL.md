@@ -10,21 +10,21 @@ description: "Use when working with OpenMontageInc/OpenMontage (video-production
 Open-source video production system turning plain-language prompts into complete videos (scripting, animation, voiceovers, editing, rendering).
 
 - **GitHub:** `https://github.com/OpenMontageInc/OpenMontage`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/OpenMontageInc__OpenMontage`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/openmontage`
+- **Local Repository:** `repos/OpenMontageInc__OpenMontage` (relative to hub root)
+- **Skill Package:** `skills/openmontage`
 - **Category:** `video-production`
 - **Install Status:** `installed`
-- **Python Virtualenv:** `/home/antigravity/motion-skills-hub/venvs/OpenMontageInc__OpenMontage` (activate or run `/home/antigravity/motion-skills-hub/venvs/OpenMontageInc__OpenMontage/bin/python`)
+- **Python Virtualenv:** `venvs/OpenMontageInc__OpenMontage` (activate or run `venvs/OpenMontageInc__OpenMontage/bin/python`)
 
 ### Installed Manifests & Tooling
 
 - Node (`remotion-composer/package.json`): package `openmontage-remotion-composer`, scripts: `start, build, upgrade`
-- Python (`setup.py`): installed into venv `/home/antigravity/motion-skills-hub/venvs/OpenMontageInc__OpenMontage`
-- Python (`requirements.txt`): installed into venv `/home/antigravity/motion-skills-hub/venvs/OpenMontageInc__OpenMontage`
+- Python (`setup.py`): installed into venv `venvs/OpenMontageInc__OpenMontage`
+- Python (`requirements.txt`): installed into venv `venvs/OpenMontageInc__OpenMontage`
 
 ## Included Sub-Skills (141 total)
 
-All original `SKILL.md` files and supporting scripts/references are preserved in `/home/antigravity/motion-skills-hub/skills/openmontage/subskills/` (and in `/home/antigravity/motion-skills-hub/repos/OpenMontageInc__OpenMontage`).
+All original `SKILL.md` files and supporting scripts/references are preserved in `skills/openmontage/subskills/` (and in `repos/OpenMontageInc__OpenMontage`).
 
 Full searchable table of all 141 sub-skills: [references/ALL_SUBSKILLS.md](./references/ALL_SUBSKILLS.md)
 
@@ -76,7 +76,7 @@ Full searchable table of all 141 sub-skills: [references/ALL_SUBSKILLS.md](./ref
 
 ## Repository Guide & Usage Excerpt
 
-Full README preserved at `references/` and `/home/antigravity/motion-skills-hub/repos/OpenMontageInc__OpenMontage/README.md`.
+Full README preserved at `references/` and `repos/OpenMontageInc__OpenMontage/README.md`.
 
 **English** | [Português (Brasil)](README_pt-BR.md) | [Español](README_es.md) | [简体中文](README_zh-CN.md)
 

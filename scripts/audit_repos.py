@@ -3,7 +3,7 @@ import json
 import os
 import re
 
-HUB_ROOT = "/home/antigravity/motion-skills-hub"
+HUB_ROOT = os.environ.get("MOTION_HUB_ROOT") or os.path.dirname(os.path.dirname(os.path.realpath(__file__)))
 REPOS_DIR = os.path.join(HUB_ROOT, "repos")
 REPOS_JSON = os.path.join(HUB_ROOT, "repos.json")
 AUDIT_JSON = os.path.join(HUB_ROOT, "logs", "audit.json")
@@ -61,7 +61,7 @@ for entry in entries:
         "slug": slug,
         "category": entry["category"],
         "user_note": entry["user_note"],
-        "path": rdir,
+        "path": os.path.relpath(rdir, HUB_ROOT),
         "exists": os.path.isdir(rdir),
         "skill_files": [],
         "manifests": {},

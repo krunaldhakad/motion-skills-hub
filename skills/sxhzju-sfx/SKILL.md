@@ -10,8 +10,8 @@ description: "Use when working with sxhzju/sfx (audio-sfx) \u2014 Claude Code sk
 Claude Code skill: find & download free sound effects from Mixkit, Kenney, Freesound.
 
 - **GitHub:** `https://github.com/sxhzju/sfx`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/sxhzju__sfx`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/sxhzju-sfx`
+- **Local Repository:** `repos/sxhzju__sfx` (relative to hub root)
+- **Skill Package:** `skills/sxhzju-sfx`
 - **Category:** `audio-sfx`
 - **Install Status:** `skills-ready`
 

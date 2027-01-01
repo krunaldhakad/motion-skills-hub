@@ -10,15 +10,15 @@ description: "Use when working with alirezarezvani/claude-skills (skills-collect
 410+ Claude Code skills, agent skills & plugins (120+ agents, references, scripts) across engineering, marketing, product, research, etc.
 
 - **GitHub:** `https://github.com/alirezarezvani/claude-skills`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/alirezarezvani__claude-skills`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/alirezarezvani-claude-skills`
+- **Local Repository:** `repos/alirezarezvani__claude-skills` (relative to hub root)
+- **Skill Package:** `skills/alirezarezvani-claude-skills`
 - **Category:** `skills-collection`
 - **Install Status:** `installed`
-- **Python Virtualenv:** `/home/antigravity/motion-skills-hub/venvs/alirezarezvani__claude-skills` (activate or run `/home/antigravity/motion-skills-hub/venvs/alirezarezvani__claude-skills/bin/python`)
+- **Python Virtualenv:** `venvs/alirezarezvani__claude-skills` (activate or run `venvs/alirezarezvani__claude-skills/bin/python`)
 
 ### Installed Manifests & Tooling
 
-- Python (`pyproject.toml`): installed into venv `/home/antigravity/motion-skills-hub/venvs/alirezarezvani__claude-skills`
+- Python (`pyproject.toml`): installed into venv `venvs/alirezarezvani__claude-skills`
 
 ### MCP Server Configuration
 
@@ -57,7 +57,7 @@ description: "Use when working with alirezarezvani/claude-skills (skills-collect
 
 ## Included Sub-Skills (519 total)
 
-All original `SKILL.md` files and supporting scripts/references are preserved in `/home/antigravity/motion-skills-hub/skills/alirezarezvani-claude-skills/subskills/` (and in `/home/antigravity/motion-skills-hub/repos/alirezarezvani__claude-skills`).
+All original `SKILL.md` files and supporting scripts/references are preserved in `skills/alirezarezvani-claude-skills/subskills/` (and in `repos/alirezarezvani__claude-skills`).
 
 Full searchable table of all 519 sub-skills: [references/ALL_SUBSKILLS.md](./references/ALL_SUBSKILLS.md)
 
@@ -109,7 +109,7 @@ Full searchable table of all 519 sub-skills: [references/ALL_SUBSKILLS.md](./ref
 
 ## Repository Guide & Usage Excerpt
 
-Full README preserved at `references/` and `/home/antigravity/motion-skills-hub/repos/alirezarezvani__claude-skills/README.md`.
+Full README preserved at `references/` and `repos/alirezarezvani__claude-skills/README.md`.
 
 # Claude Code Skills & Plugins
 

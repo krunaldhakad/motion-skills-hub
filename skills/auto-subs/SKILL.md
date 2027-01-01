@@ -10,8 +10,8 @@ description: "Use when working with tmoroney/auto-subs (video-subtitles) \u2014 
 On-device subtitle generation connecting directly to DaVinci Resolve, Premiere, and After Effects.
 
 - **GitHub:** `https://github.com/tmoroney/auto-subs`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/tmoroney__auto-subs`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/auto-subs`
+- **Local Repository:** `repos/tmoroney__auto-subs` (relative to hub root)
+- **Skill Package:** `skills/auto-subs`
 - **Category:** `video-subtitles`
 - **Install Status:** `installed`
 

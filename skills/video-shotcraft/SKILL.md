@@ -10,8 +10,8 @@ description: "Use when working with Vincentwei1021/video-shotcraft (remotion-vid
 AI video skill for cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing export.
 
 - **GitHub:** `https://github.com/Vincentwei1021/video-shotcraft`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/Vincentwei1021__video-shotcraft`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/video-shotcraft`
+- **Local Repository:** `repos/Vincentwei1021__video-shotcraft` (relative to hub root)
+- **Skill Package:** `skills/video-shotcraft`
 - **Category:** `remotion-video`
 - **Install Status:** `installed`
 

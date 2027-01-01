@@ -1,0 +1,40 @@
+name: Suggest a Skill Repository
+description: Propose a verified open-source animation, video, 3D, audio, or agent-engineering GitHub repository for Motion Skills Hub
+title: "[Repo]: "
+labels: ["enhancement"]
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: GitHub Repository (`owner/repo`)
+      description: Must be a genuine open-source repository with readable source code or SKILL.md instructions.
+      placeholder: owner/repository
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - animation-skills
+        - motion-graphics
+        - 3d-blender
+        - 3d-web
+        - davinci-resolve
+        - video-editor
+        - color-grading
+        - audio-sfx
+        - audio-music-ai
+        - web-animation
+        - web-design-skill
+        - skills-collection
+        - other
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Why this belongs in Motion Skills Hub
+      description: Summarize what coding agents can build or automate with it.
+    validations:
+      required: true

@@ -8,8 +8,8 @@ description: Use when working with EdvinNilsson/ffmpeg_encoder_plugin — buildi
 C++20 IOEncoder plugin for **DaVinci Resolve Studio** that adds hardware- and CPU-accelerated **H.264 (x264, VAAPI, Vulkan, NVENC)**, **H.265 (x265, VAAPI, Vulkan, NVENC)**, **AV1 (SVT-AV1, VAAPI, Vulkan, NVENC)**, and **AAC** export natively inside Resolve's Deliver page via FFmpeg.
 
 - **GitHub:** `https://github.com/EdvinNilsson/ffmpeg_encoder_plugin`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/EdvinNilsson__ffmpeg_encoder_plugin`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/ffmpeg-encoder-plugin`
+- **Local Repository:** `repos/EdvinNilsson__ffmpeg_encoder_plugin`
+- **Skill Package:** `skills/ffmpeg-encoder-plugin`
 - **Install Status:** `source-ready` (C++20 CMake plugin targeting workstation DaVinci Resolve Studio `IOPlugins/`).
 
 ## Supported Encoders
@@ -27,4 +27,4 @@ C++20 IOEncoder plugin for **DaVinci Resolve Studio** that adds hardware- and CP
   - **Linux:** Extract/copy bundle to `/opt/resolve/IOPlugins/ffmpeg_encoder_plugin.dvcp.bundle/Contents/Linux-x86-64/`. Verify VAAPI drivers via `vainfo`.
   - **Windows:** `%ProgramData%\Blackmagic Design\DaVinci Resolve\Support\IOPlugins\ffmpeg_encoder_plugin.dvcp.bundle\Contents\Win64\` (alongside `avcodec`/`avutil`/`swresample` DLLs).
   - **macOS:** `/Library/Application Support/Blackmagic Design/DaVinci Resolve/IOPlugins/` (or Mac App Store container equivalent); remove quarantine (`xattr -rd com.apple.quarantine ffmpeg_encoder_plugin.dvcp.bundle`).
-- Inspect full `CMakeLists.txt` and C++ encoder sources (`x264_encoder.cpp`, `nvenc`, `vaapi`, `vulkan`, `aac_encoder.cpp`) in `/home/antigravity/motion-skills-hub/repos/EdvinNilsson__ffmpeg_encoder_plugin`.
+- Inspect full `CMakeLists.txt` and C++ encoder sources (`x264_encoder.cpp`, `nvenc`, `vaapi`, `vulkan`, `aac_encoder.cpp`) in `repos/EdvinNilsson__ffmpeg_encoder_plugin`.

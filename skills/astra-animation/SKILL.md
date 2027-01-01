@@ -10,8 +10,8 @@ description: "Use when working with systoai-design/astra-animation (3d-product-f
 Free agent skill that teaches any model to make cinematic 3D product films: continuous camera, expressive characters, beat-locked motion, original sound, checked renders.
 
 - **GitHub:** `https://github.com/systoai-design/astra-animation`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/systoai-design__astra-animation`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/astra-animation`
+- **Local Repository:** `repos/systoai-design__astra-animation` (relative to hub root)
+- **Skill Package:** `skills/astra-animation`
 - **Category:** `3d-product-film`
 - **Install Status:** `skills-ready`
 

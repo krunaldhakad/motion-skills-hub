@@ -1,21 +1,39 @@
 #!/usr/bin/env python3
 """
-Audit and install dependencies for every cloned repository in /home/antigravity/motion-skills-hub/repos/.
-Produces /home/antigravity/motion-skills-hub/logs/install_results.json.
+Audit and install dependencies for every cloned repository in <hub_root>/repos/.
+Produces <hub_root>/logs/install_results.json.
 """
 import argparse
 import concurrent.futures
 import json
 import os
+import shutil
 import subprocess
 import time
 import urllib.request
 
-HUB_ROOT = "/home/antigravity/motion-skills-hub"
+HUB_ROOT = os.environ.get("MOTION_HUB_ROOT") or os.path.dirname(os.path.dirname(os.path.realpath(__file__)))
 REPOS_DIR = os.path.join(HUB_ROOT, "repos")
 VENVS_DIR = os.path.join(HUB_ROOT, "venvs")
 AUDIT_JSON = os.path.join(HUB_ROOT, "logs", "audit.json")
 INSTALL_LOG = os.path.join(HUB_ROOT, "logs", "install_results.json")
+
+
+def resolve_hub_path(path: str) -> str:
+    if not path:
+        return HUB_ROOT
+    if os.path.isabs(path):
+        return path
+    return os.path.join(HUB_ROOT, path)
+
+
+def pnpm_base_cmd():
+    pnpm_bin = shutil.which("pnpm")
+    if pnpm_bin:
+        return [pnpm_bin]
+    if os.path.isfile("/opt/nvm/current/bin/pnpm"):
+        return ["sh", "/opt/nvm/current/bin/pnpm"]
+    return ["npx", "-y", "pnpm"]
 
 
 def run(cmd, cwd, timeout=360, env=None):
@@ -24,10 +42,12 @@ def run(cmd, cwd, timeout=360, env=None):
     merged_env["DEBIAN_FRONTEND"] = "noninteractive"
     merged_env["npm_config_yes"] = "true"
     merged_env["PIP_DISABLE_PIP_VERSION_CHECK"] = "1"
-    merged_env["PLAYWRIGHT_BROWSERS_PATH"] = "/home/antigravity/motion-skills-hub/tools/pw-browsers"
+    merged_env["PLAYWRIGHT_BROWSERS_PATH"] = os.path.join(HUB_ROOT, "tools", "pw-browsers")
     merged_env["PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD"] = "1"
     merged_env["PUPPETEER_SKIP_DOWNLOAD"] = "true"
-    merged_env["PUPPETEER_EXECUTABLE_PATH"] = "/usr/bin/google-chrome"
+    chrome_bin = shutil.which("google-chrome") or shutil.which("chromium") or shutil.which("chromium-browser")
+    if chrome_bin:
+        merged_env["PUPPETEER_EXECUTABLE_PATH"] = chrome_bin
     merged_env["ELECTRON_SKIP_BINARY_DOWNLOAD"] = "1"
     if env:
         merged_env.update(env)
@@ -44,7 +64,7 @@ def choose_node_cmd(mdir: str):
     if os.path.isfile(os.path.join(mdir, "bun.lock")) or os.path.isfile(os.path.join(mdir, "bun.lockb")):
         return ["bun", "install"]
     if os.path.isfile(os.path.join(mdir, "pnpm-lock.yaml")):
-        return ["sh", "/opt/nvm/current/bin/pnpm", "install"]
+        return pnpm_base_cmd() + ["install"]
     if os.path.isfile(os.path.join(mdir, "yarn.lock")):
         return ["yarn", "install"]
     return ["npm", "install", "--no-audit", "--no-fund"]
@@ -61,7 +81,7 @@ def pyproject_has_project_or_build(path: str) -> bool:
 def install_repo(entry):
     repo = entry["repo"]
     slug = entry["slug"]
-    rdir = entry["path"]
+    rdir = resolve_hub_path(entry["path"])
     manifests = entry.get("manifests", {})
     top = set(entry.get("top_level", []))
     t0 = time.time()
@@ -69,7 +89,7 @@ def install_repo(entry):
     result = {
         "repo": repo,
         "slug": slug,
-        "path": rdir,
+        "path": os.path.relpath(rdir, HUB_ROOT),
         "actions": [],
         "venv": None,
         "node_installed": False,
@@ -109,7 +129,7 @@ def install_repo(entry):
         cmd = choose_node_cmd(mdir)
         rc, out, err = run(cmd, cwd=mdir, timeout=420)
         if rc != 0 and "pnpm" in cmd:
-            cmd2 = ["sh", "/opt/nvm/current/bin/pnpm", "install", "--no-frozen-lockfile"]
+            cmd2 = pnpm_base_cmd() + ["install", "--no-frozen-lockfile"]
             rc, out, err = run(cmd2, cwd=mdir, timeout=420)
             if rc == 0:
                 cmd = cmd2
@@ -186,7 +206,7 @@ def install_repo(entry):
         else:
             rc, out, err = run(["uv", "venv", "--allow-existing", vdir], cwd=rdir, timeout=90)
         if rc == 0 and os.path.isfile(py_bin):
-            result["venv"] = vdir
+            result["venv"] = os.path.relpath(vdir, HUB_ROOT)
             for req_rel in py_reqs:
                 rc2, o2, e2 = run(["uv", "pip", "install", "--python", py_bin] + extra_uv_flags + ["-r", req_rel], cwd=rdir, timeout=420)
                 result["actions"].append({"type": "python-req", "rel": req_rel, "rc": rc2, "err": e2 if rc2 != 0 else ""})
@@ -198,7 +218,7 @@ def install_repo(entry):
                     py13 = os.path.join(vdir13, "bin", "python")
                     rc_v13 = 0 if os.path.isfile(py13) else run(["uv", "venv", "--allow-existing", "--python", "3.13", vdir13], cwd=pkg_dir, timeout=180)[0]
                     if rc_v13 == 0 and os.path.isfile(py13):
-                        result["venv"] = vdir13
+                        result["venv"] = os.path.relpath(vdir13, HUB_ROOT)
                         rc3, o3, e3 = run(["uv", "pip", "install", "--python", py13, "--group", "engine", "."], cwd=pkg_dir, timeout=420)
                         if rc3 != 0:
                             rc3, o3, e3 = run(["uv", "pip", "install", "--python", py13, "--no-deps", "-e", "."], cwd=pkg_dir, timeout=120)
@@ -214,7 +234,7 @@ def install_repo(entry):
                     py13 = os.path.join(vdir13, "bin", "python")
                     rc_v13 = 0 if os.path.isfile(py13) else run(["uv", "venv", "--allow-existing", "--python", "3.13", vdir13], cwd=pkg_dir, timeout=180)[0]
                     if rc_v13 == 0 and os.path.isfile(py13):
-                        result["venv"] = vdir13
+                        result["venv"] = os.path.relpath(vdir13, HUB_ROOT)
                         rc3, o3, e3 = run(["uv", "pip", "install", "--python", py13] + extra_uv_flags + ["-e", "."], cwd=pkg_dir, timeout=420)
                         if rc3 != 0:
                             rc3, o3, e3 = run(["uv", "pip", "install", "--python", py13] + extra_uv_flags + ["-r", pkg_rel], cwd=rdir, timeout=420)

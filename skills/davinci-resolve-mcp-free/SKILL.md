@@ -10,15 +10,15 @@ description: "Use when working with emircbngl/davinci-resolve-mcp-free (davinci-
 MCP server built for DaVinci Resolve Free edition via FCPXML export, Lua console snippets, and UI automation.
 
 - **GitHub:** `https://github.com/emircbngl/davinci-resolve-mcp-free`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/emircbngl__davinci-resolve-mcp-free`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/davinci-resolve-mcp-free`
+- **Local Repository:** `repos/emircbngl__davinci-resolve-mcp-free` (relative to hub root)
+- **Skill Package:** `skills/davinci-resolve-mcp-free`
 - **Category:** `davinci-resolve`
 - **Install Status:** `installed`
-- **Python Virtualenv:** `/home/antigravity/motion-skills-hub/venvs/emircbngl__davinci-resolve-mcp-free` (activate or run `/home/antigravity/motion-skills-hub/venvs/emircbngl__davinci-resolve-mcp-free/bin/python`)
+- **Python Virtualenv:** `venvs/emircbngl__davinci-resolve-mcp-free` (activate or run `venvs/emircbngl__davinci-resolve-mcp-free/bin/python`)
 
 ### Installed Manifests & Tooling
 
-- Python (`pyproject.toml`): installed into venv `/home/antigravity/motion-skills-hub/venvs/emircbngl__davinci-resolve-mcp-free`
+- Python (`pyproject.toml`): installed into venv `venvs/emircbngl__davinci-resolve-mcp-free`
 
 ### Platform & Environment Notes
 
@@ -26,7 +26,7 @@ MCP server built for DaVinci Resolve Free edition via FCPXML export, Lua console
 
 ## Included Sub-Skills (10 total)
 
-All original `SKILL.md` files and supporting scripts/references are preserved in `/home/antigravity/motion-skills-hub/skills/davinci-resolve-mcp-free/subskills/` (and in `/home/antigravity/motion-skills-hub/repos/emircbngl__davinci-resolve-mcp-free`).
+All original `SKILL.md` files and supporting scripts/references are preserved in `skills/davinci-resolve-mcp-free/subskills/` (and in `repos/emircbngl__davinci-resolve-mcp-free`).
 
 | Skill Name | Path | Trigger / Summary |
 |---|---|---|
@@ -43,7 +43,7 @@ All original `SKILL.md` files and supporting scripts/references are preserved in
 
 ## Repository Guide & Usage Excerpt
 
-Full README preserved at `references/` and `/home/antigravity/motion-skills-hub/repos/emircbngl__davinci-resolve-mcp-free/README.md`.
+Full README preserved at `references/` and `repos/emircbngl__davinci-resolve-mcp-free/README.md`.
 
 # DaVinci Resolve MCP — Works in DaVinci Resolve Free
 

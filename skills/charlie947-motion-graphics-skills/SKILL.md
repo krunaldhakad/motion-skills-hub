@@ -10,14 +10,14 @@ description: "Use when working with charlie947/motion-graphics-skills (motion-gr
 15 Claude Code skills for launch-grade motion graphics. Every frame is code. No After Effects, no video generator.
 
 - **GitHub:** `https://github.com/charlie947/motion-graphics-skills`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/charlie947__motion-graphics-skills`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/charlie947-motion-graphics-skills`
+- **Local Repository:** `repos/charlie947__motion-graphics-skills` (relative to hub root)
+- **Skill Package:** `skills/charlie947-motion-graphics-skills`
 - **Category:** `motion-graphics`
 - **Install Status:** `skills-ready`
 
 ## Included Sub-Skills (15 total)
 
-All original `SKILL.md` files and supporting scripts/references are preserved in `/home/antigravity/motion-skills-hub/skills/charlie947-motion-graphics-skills/subskills/` (and in `/home/antigravity/motion-skills-hub/repos/charlie947__motion-graphics-skills`).
+All original `SKILL.md` files and supporting scripts/references are preserved in `skills/charlie947-motion-graphics-skills/subskills/` (and in `repos/charlie947__motion-graphics-skills`).
 
 | Skill Name | Path | Trigger / Summary |
 |---|---|---|
@@ -39,7 +39,7 @@ All original `SKILL.md` files and supporting scripts/references are preserved in
 
 ## Repository Guide & Usage Excerpt
 
-Full README preserved at `references/` and `/home/antigravity/motion-skills-hub/repos/charlie947__motion-graphics-skills/README.md`.
+Full README preserved at `references/` and `repos/charlie947__motion-graphics-skills/README.md`.
 
 <p align="center">
   <a href="https://charliehills.substack.com">

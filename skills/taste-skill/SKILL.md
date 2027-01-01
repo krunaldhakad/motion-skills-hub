@@ -10,8 +10,8 @@ description: "Use when working with Leonxlnx/taste-skill (web-design-skill) \u20
 Agent skills providing art direction, reference checks, and browser UI taste.
 
 - **GitHub:** `https://github.com/Leonxlnx/taste-skill`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/Leonxlnx__taste-skill`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/taste-skill`
+- **Local Repository:** `repos/Leonxlnx__taste-skill` (relative to hub root)
+- **Skill Package:** `skills/taste-skill`
 - **Category:** `web-design-skill`
 - **Install Status:** `installed`
 
@@ -21,7 +21,7 @@ Agent skills providing art direction, reference checks, and browser UI taste.
 
 ## Included Sub-Skills (17 total)
 
-All original `SKILL.md` files and supporting scripts/references are preserved in `/home/antigravity/motion-skills-hub/skills/taste-skill/subskills/` (and in `/home/antigravity/motion-skills-hub/repos/Leonxlnx__taste-skill`).
+All original `SKILL.md` files and supporting scripts/references are preserved in `skills/taste-skill/subskills/` (and in `repos/Leonxlnx__taste-skill`).
 
 Full searchable table of all 17 sub-skills: [references/ALL_SUBSKILLS.md](./references/ALL_SUBSKILLS.md)
 
@@ -48,7 +48,7 @@ Full searchable table of all 17 sub-skills: [references/ALL_SUBSKILLS.md](./refe
 
 ## Repository Guide & Usage Excerpt
 
-Full README preserved at `references/` and `/home/antigravity/motion-skills-hub/repos/Leonxlnx__taste-skill/README.md`.
+Full README preserved at `references/` and `repos/Leonxlnx__taste-skill/README.md`.
 
 **English** · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 

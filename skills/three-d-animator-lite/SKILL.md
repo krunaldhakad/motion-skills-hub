@@ -10,8 +10,8 @@ description: "Use when working with codesiddhant/3d-animator-lite (3d-video) \u2
 3D animation skill: type one sentence, get a cinematic 3D animation as MP4 using Three.js + shaders (ocean, clouds, rain, lightning, motion blur, seamless loops, 4K).
 
 - **GitHub:** `https://github.com/codesiddhant/3d-animator-lite`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/codesiddhant__3d-animator-lite`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/three-d-animator-lite`
+- **Local Repository:** `repos/codesiddhant__3d-animator-lite` (relative to hub root)
+- **Skill Package:** `skills/three-d-animator-lite`
 - **Category:** `3d-video`
 - **Install Status:** `installed`
 

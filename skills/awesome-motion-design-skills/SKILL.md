@@ -10,8 +10,8 @@ description: "Use when working with frankxai/awesome-motion-design-agent-skills 
 Curated motion design agent skills: GSAP, Motion, Remotion, Lottie and Rive for web animation, programmatic video and motion QA.
 
 - **GitHub:** `https://github.com/frankxai/awesome-motion-design-agent-skills`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/frankxai__awesome-motion-design-agent-skills`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/awesome-motion-design-skills`
+- **Local Repository:** `repos/frankxai__awesome-motion-design-agent-skills` (relative to hub root)
+- **Skill Package:** `skills/awesome-motion-design-skills`
 - **Category:** `motion-design`
 - **Install Status:** `installed`
 
@@ -21,7 +21,7 @@ Curated motion design agent skills: GSAP, Motion, Remotion, Lottie and Rive for 
 
 ## Included Sub-Skills (5 total)
 
-All original `SKILL.md` files and supporting scripts/references are preserved in `/home/antigravity/motion-skills-hub/skills/awesome-motion-design-skills/subskills/` (and in `/home/antigravity/motion-skills-hub/repos/frankxai__awesome-motion-design-agent-skills`).
+All original `SKILL.md` files and supporting scripts/references are preserved in `skills/awesome-motion-design-skills/subskills/` (and in `repos/frankxai__awesome-motion-design-agent-skills`).
 
 | Skill Name | Path | Trigger / Summary |
 |---|---|---|
@@ -33,7 +33,7 @@ All original `SKILL.md` files and supporting scripts/references are preserved in
 
 ## Repository Guide & Usage Excerpt
 
-Full README preserved at `references/` and `/home/antigravity/motion-skills-hub/repos/frankxai__awesome-motion-design-agent-skills/README.md`.
+Full README preserved at `references/` and `repos/frankxai__awesome-motion-design-agent-skills/README.md`.
 
 # Awesome Motion Design Agent Skills [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 

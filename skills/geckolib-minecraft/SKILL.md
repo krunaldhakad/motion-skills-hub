@@ -10,9 +10,9 @@ description: "Use when working with bernie-g/geckolib — developing 3D keyframe
 Java 3D skeletal keyframe animation and rendering engine for Minecraft mods (multi-loader: `common/`, `neoforge/`, `forge/`, `fabric/`), supporting Blockbench `.geo.json` models, `.animation.json` clips, 30+ easings (`EasingType`), concurrent `AnimationController`s, stateless animations, and sound/particle/custom event keyframes.
 
 - **GitHub:** `https://github.com/bernie-g/geckolib`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/bernie-g__geckolib`
-- **Skill Folder:** `/home/antigravity/motion-skills-hub/skills/geckolib-minecraft`
-- **Core Java Source:** `/home/antigravity/motion-skills-hub/repos/bernie-g__geckolib/common/src/main/java/com/geckolib/`
+- **Local Repository:** `repos/bernie-g__geckolib`
+- **Skill Folder:** `skills/geckolib-minecraft`
+- **Core Java Source:** `repos/bernie-g__geckolib/common/src/main/java/com/geckolib/`
 
 ## Architecture & Core Interfaces
 

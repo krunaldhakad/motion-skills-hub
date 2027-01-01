@@ -10,15 +10,15 @@ description: "Use when working with marcohildebrandmh-ops/booca-all-sports (3d-b
 Free 3D compendium of human movement: one muscle figure, man or woman, 414 sports, 1,928 motions with MCP + skills.
 
 - **GitHub:** `https://github.com/marcohildebrandmh-ops/booca-all-sports`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/marcohildebrandmh-ops__booca-all-sports`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/booca-all-sports`
+- **Local Repository:** `repos/marcohildebrandmh-ops__booca-all-sports` (relative to hub root)
+- **Skill Package:** `skills/booca-all-sports`
 - **Category:** `3d-biomechanics`
 - **Install Status:** `installed`
-- **Python Virtualenv:** `/home/antigravity/motion-skills-hub/venvs/marcohildebrandmh-ops__booca-all-sports` (activate or run `/home/antigravity/motion-skills-hub/venvs/marcohildebrandmh-ops__booca-all-sports/bin/python`)
+- **Python Virtualenv:** `venvs/marcohildebrandmh-ops__booca-all-sports` (activate or run `venvs/marcohildebrandmh-ops__booca-all-sports/bin/python`)
 
 ### Installed Manifests & Tooling
 
-- Python (`requirements.txt`): installed into venv `/home/antigravity/motion-skills-hub/venvs/marcohildebrandmh-ops__booca-all-sports`
+- Python (`requirements.txt`): installed into venv `venvs/marcohildebrandmh-ops__booca-all-sports`
 
 ### MCP Server Configuration
 

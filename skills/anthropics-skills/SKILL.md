@@ -10,19 +10,19 @@ description: "Use when working with anthropics/skills (skills-collection) \u2014
 Official Anthropic public repository of Agent Skills.
 
 - **GitHub:** `https://github.com/anthropics/skills`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/anthropics__skills`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/anthropics-skills`
+- **Local Repository:** `repos/anthropics__skills` (relative to hub root)
+- **Skill Package:** `skills/anthropics-skills`
 - **Category:** `skills-collection`
 - **Install Status:** `installed`
-- **Python Virtualenv:** `/home/antigravity/motion-skills-hub/venvs/anthropics__skills` (activate or run `/home/antigravity/motion-skills-hub/venvs/anthropics__skills/bin/python`)
+- **Python Virtualenv:** `venvs/anthropics__skills` (activate or run `venvs/anthropics__skills/bin/python`)
 
 ### Installed Manifests & Tooling
 
-- Python (`requirements.txt`): installed into venv `/home/antigravity/motion-skills-hub/venvs/anthropics__skills`
+- Python (`requirements.txt`): installed into venv `venvs/anthropics__skills`
 
 ## Included Sub-Skills (20 total)
 
-All original `SKILL.md` files and supporting scripts/references are preserved in `/home/antigravity/motion-skills-hub/skills/anthropics-skills/subskills/` (and in `/home/antigravity/motion-skills-hub/repos/anthropics__skills`).
+All original `SKILL.md` files and supporting scripts/references are preserved in `skills/anthropics-skills/subskills/` (and in `repos/anthropics__skills`).
 
 Full searchable table of all 20 sub-skills: [references/ALL_SUBSKILLS.md](./references/ALL_SUBSKILLS.md)
 
@@ -52,7 +52,7 @@ Full searchable table of all 20 sub-skills: [references/ALL_SUBSKILLS.md](./refe
 
 ## Repository Guide & Usage Excerpt
 
-Full README preserved at `references/` and `/home/antigravity/motion-skills-hub/repos/anthropics__skills/README.md`.
+Full README preserved at `references/` and `repos/anthropics__skills/README.md`.
 
 > **Note:** This repository contains Anthropic's implementation of skills for Claude. For information about the Agent Skills standard, see [agentskills.io](http://agentskills.io).
 

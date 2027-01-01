@@ -10,14 +10,14 @@ description: "Use when working with remi-kailli/blender-procedural-animation-ski
 Agent skills to direct, animate, review and deliver short 3D films in Blender through Python, with a multi-agent quality pipeline (golden poses, 12 principles, hands, contacts).
 
 - **GitHub:** `https://github.com/remi-kailli/blender-procedural-animation-skill`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/remi-kailli__blender-procedural-animation-skill`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/blender-procedural-animation`
+- **Local Repository:** `repos/remi-kailli__blender-procedural-animation-skill` (relative to hub root)
+- **Skill Package:** `skills/blender-procedural-animation`
 - **Category:** `3d-blender`
 - **Install Status:** `skills-ready`
 
 ## Included Sub-Skills (13 total)
 
-All original `SKILL.md` files and supporting scripts/references are preserved in `/home/antigravity/motion-skills-hub/skills/blender-procedural-animation/subskills/` (and in `/home/antigravity/motion-skills-hub/repos/remi-kailli__blender-procedural-animation-skill`).
+All original `SKILL.md` files and supporting scripts/references are preserved in `skills/blender-procedural-animation/subskills/` (and in `repos/remi-kailli__blender-procedural-animation-skill`).
 
 | Skill Name | Path | Trigger / Summary |
 |---|---|---|
@@ -37,7 +37,7 @@ All original `SKILL.md` files and supporting scripts/references are preserved in
 
 ## Repository Guide & Usage Excerpt
 
-Full README preserved at `references/` and `/home/antigravity/motion-skills-hub/repos/remi-kailli__blender-procedural-animation-skill/README.md`.
+Full README preserved at `references/` and `repos/remi-kailli__blender-procedural-animation-skill/README.md`.
 
 # Blender Procedural Animation Skill
 

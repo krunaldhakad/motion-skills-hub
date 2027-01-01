@@ -10,8 +10,8 @@ description: "Use when working with patch-gg/pixelfx (pixel-art-fx) \u2014 244 p
 244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.
 
 - **GitHub:** `https://github.com/patch-gg/pixelfx`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/patch-gg__pixelfx`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/pixelfx`
+- **Local Repository:** `repos/patch-gg__pixelfx` (relative to hub root)
+- **Skill Package:** `skills/pixelfx`
 - **Category:** `pixel-art-fx`
 - **Install Status:** `installed`
 

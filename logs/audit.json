@@ -4,7 +4,7 @@
     "slug": "artemnovitckii__claude-animation-skills",
     "category": "animation-skills",
     "user_note": "Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more.",
-    "path": "/home/antigravity/motion-skills-hub/repos/artemnovitckii__claude-animation-skills",
+    "path": "repos/artemnovitckii__claude-animation-skills",
     "exists": true,
     "skill_files": [
       {
@@ -126,7 +126,7 @@
     "slug": "LottieFiles__motion-design-skill",
     "category": "motion-design",
     "user_note": "Universal motion design principles for AI agents \u2014 timing, easing, choreography, and Disney animation principles adapted for UI.",
-    "path": "/home/antigravity/motion-skills-hub/repos/LottieFiles__motion-design-skill",
+    "path": "repos/LottieFiles__motion-design-skill",
     "exists": true,
     "skill_files": [
       {
@@ -155,7 +155,7 @@
     "slug": "adithya-s-k__manim_skill",
     "category": "math-animation",
     "user_note": "Agent skills for Manim to create 3Blue1Brown style animations.",
-    "path": "/home/antigravity/motion-skills-hub/repos/adithya-s-k__manim_skill",
+    "path": "repos/adithya-s-k__manim_skill",
     "exists": true,
     "skill_files": [
       {
@@ -195,7 +195,7 @@
     "slug": "EL4CTEO__blender-skills",
     "category": "3d-blender",
     "user_note": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
-    "path": "/home/antigravity/motion-skills-hub/repos/EL4CTEO__blender-skills",
+    "path": "repos/EL4CTEO__blender-skills",
     "exists": true,
     "skill_files": [
       {
@@ -395,7 +395,7 @@
     "slug": "199-biotechnologies__motion-dev-animations-skill",
     "category": "web-animation",
     "user_note": "Claude Code skill for Motion.dev -- 120fps web animations, spring physics, scroll effects, gesture interactions.",
-    "path": "/home/antigravity/motion-skills-hub/repos/199-biotechnologies__motion-dev-animations-skill",
+    "path": "repos/199-biotechnologies__motion-dev-animations-skill",
     "exists": true,
     "skill_files": [
       {
@@ -434,7 +434,7 @@
     "slug": "patch-gg__pixelfx",
     "category": "pixel-art-fx",
     "user_note": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
-    "path": "/home/antigravity/motion-skills-hub/repos/patch-gg__pixelfx",
+    "path": "repos/patch-gg__pixelfx",
     "exists": true,
     "skill_files": [
       {
@@ -488,7 +488,7 @@
     "slug": "remi-kailli__blender-procedural-animation-skill",
     "category": "3d-blender",
     "user_note": "Agent skills to direct, animate, review and deliver short 3D films in Blender through Python, with a multi-agent quality pipeline (golden poses, 12 principles, hands, contacts).",
-    "path": "/home/antigravity/motion-skills-hub/repos/remi-kailli__blender-procedural-animation-skill",
+    "path": "repos/remi-kailli__blender-procedural-animation-skill",
     "exists": true,
     "skill_files": [
       {
@@ -582,7 +582,7 @@
     "slug": "charlie947__motion-graphics-skills",
     "category": "motion-graphics",
     "user_note": "15 Claude Code skills for launch-grade motion graphics. Every frame is code. No After Effects, no video generator.",
-    "path": "/home/antigravity/motion-skills-hub/repos/charlie947__motion-graphics-skills",
+    "path": "repos/charlie947__motion-graphics-skills",
     "exists": true,
     "skill_files": [
       {
@@ -686,7 +686,7 @@
     "slug": "mromidev__claude-blender-skills",
     "category": "3d-blender",
     "user_note": "Free Claude skills for realistic Blender animations: full workflows + the real scripts behind YouTube videos.",
-    "path": "/home/antigravity/motion-skills-hub/repos/mromidev__claude-blender-skills",
+    "path": "repos/mromidev__claude-blender-skills",
     "exists": true,
     "skill_files": [
       {
@@ -725,7 +725,7 @@
     "slug": "NiazMorshed2007__reanimate",
     "category": "animation-reverse-engineering",
     "user_note": "A Claude Code skill that reverse-engineers any animation frame by frame, then proves the copy moves the same.",
-    "path": "/home/antigravity/motion-skills-hub/repos/NiazMorshed2007__reanimate",
+    "path": "repos/NiazMorshed2007__reanimate",
     "exists": true,
     "skill_files": [
       {
@@ -785,7 +785,7 @@
     "slug": "Moh4696__open-3d-skills",
     "category": "3d-web",
     "user_note": "Eight agent skills for 3D and animated websites: three.js scenes from code, scroll films, transparent video, cursor rigs, exploded views, AI motion assets, browser checks and 60 fps recording.",
-    "path": "/home/antigravity/motion-skills-hub/repos/Moh4696__open-3d-skills",
+    "path": "repos/Moh4696__open-3d-skills",
     "exists": true,
     "skill_files": [
       {
@@ -875,7 +875,7 @@
     "slug": "frankxai__awesome-motion-design-agent-skills",
     "category": "motion-design",
     "user_note": "Curated motion design agent skills: GSAP, Motion, Remotion, Lottie and Rive for web animation, programmatic video and motion QA.",
-    "path": "/home/antigravity/motion-skills-hub/repos/frankxai__awesome-motion-design-agent-skills",
+    "path": "repos/frankxai__awesome-motion-design-agent-skills",
     "exists": true,
     "skill_files": [
       {
@@ -968,7 +968,7 @@
     "slug": "systoai-design__astra-animation",
     "category": "3d-product-film",
     "user_note": "Free agent skill that teaches any model to make cinematic 3D product films: continuous camera, expressive characters, beat-locked motion, original sound, checked renders.",
-    "path": "/home/antigravity/motion-skills-hub/repos/systoai-design__astra-animation",
+    "path": "repos/systoai-design__astra-animation",
     "exists": true,
     "skill_files": [
       {
@@ -1003,7 +1003,7 @@
     "slug": "doorlessai__explainer-video",
     "category": "explainer-video",
     "user_note": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code \u2014 $0 AI video cost.",
-    "path": "/home/antigravity/motion-skills-hub/repos/doorlessai__explainer-video",
+    "path": "repos/doorlessai__explainer-video",
     "exists": true,
     "skill_files": [
       {
@@ -1073,7 +1073,7 @@
     "slug": "doorlessai__stickman-video-director",
     "category": "explainer-video",
     "user_note": "AI Agent Skill: Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX.",
-    "path": "/home/antigravity/motion-skills-hub/repos/doorlessai__stickman-video-director",
+    "path": "repos/doorlessai__stickman-video-director",
     "exists": true,
     "skill_files": [
       {
@@ -1127,7 +1127,7 @@
     "slug": "signerlabs__ShipSwift",
     "category": "ios-swiftui",
     "user_note": "Agent skills and an AI-native SwiftUI component library for iOS apps: animations, Metal shaders, charts, components and full-stack modules.",
-    "path": "/home/antigravity/motion-skills-hub/repos/signerlabs__ShipSwift",
+    "path": "repos/signerlabs__ShipSwift",
     "exists": true,
     "skill_files": [
       {
@@ -1174,7 +1174,7 @@
     "slug": "Chrixtia__open-mograph",
     "category": "motion-graphics",
     "user_note": "An open-source motion graphics skill for crafting fluid, production-ready animations.",
-    "path": "/home/antigravity/motion-skills-hub/repos/Chrixtia__open-mograph",
+    "path": "repos/Chrixtia__open-mograph",
     "exists": true,
     "skill_files": [
       {
@@ -1430,7 +1430,7 @@
     "slug": "Naresh-Khatri__3d-portfolio",
     "category": "3d-web",
     "user_note": "Interactive 3D developer portfolio with a keyboard where every keycap is a skill. Built with Next.js, React, TypeScript, GSAP & Motion.",
-    "path": "/home/antigravity/motion-skills-hub/repos/Naresh-Khatri__3d-portfolio",
+    "path": "repos/Naresh-Khatri__3d-portfolio",
     "exists": true,
     "skill_files": [],
     "manifests": {
@@ -1483,7 +1483,7 @@
     "slug": "ronkenx9__motion-library-skill",
     "category": "motion-design",
     "user_note": "An agent skill for Claude Code and Codex: study great motion design, then invent original work instead of copying references.",
-    "path": "/home/antigravity/motion-skills-hub/repos/ronkenx9__motion-library-skill",
+    "path": "repos/ronkenx9__motion-library-skill",
     "exists": true,
     "skill_files": [
       {
@@ -1538,7 +1538,7 @@
     "slug": "Aaryan1524__Visualize",
     "category": "visual-explanation",
     "user_note": "An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.",
-    "path": "/home/antigravity/motion-skills-hub/repos/Aaryan1524__Visualize",
+    "path": "repos/Aaryan1524__Visualize",
     "exists": true,
     "skill_files": [
       {
@@ -1633,7 +1633,7 @@
     "slug": "signerlabs__shipswift-skills",
     "category": "ios-swiftui",
     "user_note": "Agent skills for iOS apps: production-ready SwiftUI animations, charts, components and full-stack modules.",
-    "path": "/home/antigravity/motion-skills-hub/repos/signerlabs__shipswift-skills",
+    "path": "repos/signerlabs__shipswift-skills",
     "exists": true,
     "skill_files": [
       {
@@ -1669,7 +1669,7 @@
     "slug": "kubai087__kubai-icons",
     "category": "icons-animation",
     "user_note": "An agent skill that draws animated icons in one consistent style; 5,300+ open-source icons for React, Vue, Svelte, Solid, SwiftUI and SVG.",
-    "path": "/home/antigravity/motion-skills-hub/repos/kubai087__kubai-icons",
+    "path": "repos/kubai087__kubai-icons",
     "exists": true,
     "skill_files": [
       {
@@ -1894,7 +1894,7 @@
     "slug": "codesiddhant__3d-animator-lite",
     "category": "3d-video",
     "user_note": "3D animation skill: type one sentence, get a cinematic 3D animation as MP4 using Three.js + shaders (ocean, clouds, rain, lightning, motion blur, seamless loops, 4K).",
-    "path": "/home/antigravity/motion-skills-hub/repos/codesiddhant__3d-animator-lite",
+    "path": "repos/codesiddhant__3d-animator-lite",
     "exists": true,
     "skill_files": [
       {
@@ -1943,7 +1943,7 @@
     "slug": "kelano86__reverse-video",
     "category": "video-analysis",
     "user_note": "Take any video apart and see exactly how it's made: script, pacing, cuts, captions, animation, colour, music and sound effects.",
-    "path": "/home/antigravity/motion-skills-hub/repos/kelano86__reverse-video",
+    "path": "repos/kelano86__reverse-video",
     "exists": true,
     "skill_files": [
       {
@@ -1982,7 +1982,7 @@
     "slug": "Jackywxsz__motioncool",
     "category": "motion-graphics",
     "user_note": "Art-driven, IP-ready motion graphics Agent Skill \u2014 13 art styles (6 free open-source), local watermark-free MP4s.",
-    "path": "/home/antigravity/motion-skills-hub/repos/Jackywxsz__motioncool",
+    "path": "repos/Jackywxsz__motioncool",
     "exists": true,
     "skill_files": [
       {
@@ -2019,7 +2019,7 @@
     "slug": "marcohildebrandmh-ops__booca-all-sports",
     "category": "3d-biomechanics",
     "user_note": "Free 3D compendium of human movement: one muscle figure, man or woman, 414 sports, 1,928 motions with MCP + skills.",
-    "path": "/home/antigravity/motion-skills-hub/repos/marcohildebrandmh-ops__booca-all-sports",
+    "path": "repos/marcohildebrandmh-ops__booca-all-sports",
     "exists": true,
     "skill_files": [
       {
@@ -2078,7 +2078,7 @@
     "slug": "kiselas__every-frame-is-code",
     "category": "programmatic-video",
     "user_note": "Every frame is code: Agent Skill that makes motion graphics, 3D scenes and games in HTML/JS and renders them to MP4 frame by frame (Canvas 2D, WebGL, Three.js, GLSL, Web Audio).",
-    "path": "/home/antigravity/motion-skills-hub/repos/kiselas__every-frame-is-code",
+    "path": "repos/kiselas__every-frame-is-code",
     "exists": true,
     "skill_files": [
       {
@@ -2210,7 +2210,7 @@
     "slug": "nocodehack__film-director",
     "category": "3d-film",
     "user_note": "Free Claude Code skill: direct a cinematic 3D animated film drawn only by code in seven checked steps with voice and sound.",
-    "path": "/home/antigravity/motion-skills-hub/repos/nocodehack__film-director",
+    "path": "repos/nocodehack__film-director",
     "exists": true,
     "skill_files": [
       {
@@ -2245,7 +2245,7 @@
     "slug": "motiondivision__motion",
     "category": "web-animation",
     "user_note": "A modern animation library for React and JavaScript (Motion / Framer Motion).",
-    "path": "/home/antigravity/motion-skills-hub/repos/motiondivision__motion",
+    "path": "repos/motiondivision__motion",
     "exists": true,
     "skill_files": [
       {
@@ -2563,7 +2563,7 @@
     "slug": "airbnb__lottie-ios",
     "category": "ios-animation",
     "user_note": "An iOS library to natively render After Effects vector animations.",
-    "path": "/home/antigravity/motion-skills-hub/repos/airbnb__lottie-ios",
+    "path": "repos/airbnb__lottie-ios",
     "exists": true,
     "skill_files": [],
     "manifests": {
@@ -2624,7 +2624,7 @@
     "slug": "gre__bezier-easing",
     "category": "easing-math",
     "user_note": "cubic-bezier implementation for JavaScript animation easings (MIT).",
-    "path": "/home/antigravity/motion-skills-hub/repos/gre__bezier-easing",
+    "path": "repos/gre__bezier-easing",
     "exists": true,
     "skill_files": [],
     "manifests": {
@@ -2681,7 +2681,7 @@
     "slug": "thednp__bezier-easing",
     "category": "easing-math",
     "user_note": "TypeScript based cubic-bezier-easing class to create easing functions.",
-    "path": "/home/antigravity/motion-skills-hub/repos/thednp__bezier-easing",
+    "path": "repos/thednp__bezier-easing",
     "exists": true,
     "skill_files": [],
     "manifests": {
@@ -2742,7 +2742,7 @@
     "slug": "Leonxlnx__earshot",
     "category": "audio-sfx",
     "user_note": "Sound effects for coding agents: ask in plain words and earshot renders the sound in code. CPU-only, no audio model.",
-    "path": "/home/antigravity/motion-skills-hub/repos/Leonxlnx__earshot",
+    "path": "repos/Leonxlnx__earshot",
     "exists": true,
     "skill_files": [
       {
@@ -2802,7 +2802,7 @@
     "slug": "elevenlabs__skills",
     "category": "audio-voice",
     "user_note": "Collections of skills for building with ElevenLabs.",
-    "path": "/home/antigravity/motion-skills-hub/repos/elevenlabs__skills",
+    "path": "repos/elevenlabs__skills",
     "exists": true,
     "skill_files": [
       {
@@ -2913,7 +2913,7 @@
     "slug": "Robj1925__free-sfx-library",
     "category": "audio-sfx",
     "user_note": "7,863 free sound effects (CC0 / public domain / Unlicense).",
-    "path": "/home/antigravity/motion-skills-hub/repos/Robj1925__free-sfx-library",
+    "path": "repos/Robj1925__free-sfx-library",
     "exists": true,
     "skill_files": [
       {
@@ -2947,7 +2947,7 @@
     "slug": "Aaryan6__ai-video-library",
     "category": "video-assets",
     "user_note": "Open collection of 490+ live HTML/CSS/GSAP captions, animations, themes, code backgrounds, synthesized SFX, and AI instrumental music.",
-    "path": "/home/antigravity/motion-skills-hub/repos/Aaryan6__ai-video-library",
+    "path": "repos/Aaryan6__ai-video-library",
     "exists": true,
     "skill_files": [
       {
@@ -3010,7 +3010,7 @@
     "slug": "sxhzju__sfx",
     "category": "audio-sfx",
     "user_note": "Claude Code skill: find & download free sound effects from Mixkit, Kenney, Freesound.",
-    "path": "/home/antigravity/motion-skills-hub/repos/sxhzju__sfx",
+    "path": "repos/sxhzju__sfx",
     "exists": true,
     "skill_files": [
       {
@@ -3040,7 +3040,7 @@
     "slug": "mirli-ai__soundbox",
     "category": "audio-ai",
     "user_note": "Free, open-source alternative to ElevenLabs and Suno: AI sound effects, music with lyrics, TTS and voice cloning, HTTP API, 49-tool MCP server and skills.",
-    "path": "/home/antigravity/motion-skills-hub/repos/mirli-ai__soundbox",
+    "path": "repos/mirli-ai__soundbox",
     "exists": true,
     "skill_files": [
       {
@@ -3248,7 +3248,7 @@
     "slug": "skyzhao1223__free-for-creators",
     "category": "creator-assets",
     "user_note": "License-documented free assets for creators \u2014 music, SFX, footage, photos, fonts, icons, palettes, LUTs, mockups & 3D.",
-    "path": "/home/antigravity/motion-skills-hub/repos/skyzhao1223__free-for-creators",
+    "path": "repos/skyzhao1223__free-for-creators",
     "exists": true,
     "skill_files": [],
     "manifests": {},
@@ -3286,7 +3286,7 @@
     "slug": "facebookarchive__Keyframes",
     "category": "mobile-animation",
     "user_note": "Library for converting Adobe AE shape based animations to a data format and playing it back on Android and iOS devices.",
-    "path": "/home/antigravity/motion-skills-hub/repos/facebookarchive__Keyframes",
+    "path": "repos/facebookarchive__Keyframes",
     "exists": true,
     "skill_files": [],
     "manifests": {
@@ -3353,7 +3353,7 @@
     "slug": "jeremyckahn__rekapi",
     "category": "web-animation",
     "user_note": "A keyframe animation library for JavaScript.",
-    "path": "/home/antigravity/motion-skills-hub/repos/jeremyckahn__rekapi",
+    "path": "repos/jeremyckahn__rekapi",
     "exists": true,
     "skill_files": [],
     "manifests": {
@@ -3413,7 +3413,7 @@
     "slug": "bernie-g__geckolib",
     "category": "minecraft-3d",
     "user_note": "Animation engine for Minecraft mods with complex 3D keyframe-based animations, easings, sound/particle/event keyframes.",
-    "path": "/home/antigravity/motion-skills-hub/repos/bernie-g__geckolib",
+    "path": "repos/bernie-g__geckolib",
     "exists": true,
     "skill_files": [],
     "manifests": {
@@ -3471,7 +3471,7 @@
     "slug": "EasyDarwin__EasyDarwin",
     "category": "streaming-media",
     "user_note": "High performance industrial RTSP streaming server with streaming relay, KeyFrame cache, RESTful API, web management.",
-    "path": "/home/antigravity/motion-skills-hub/repos/EasyDarwin__EasyDarwin",
+    "path": "repos/EasyDarwin__EasyDarwin",
     "exists": true,
     "skill_files": [],
     "manifests": {
@@ -3548,7 +3548,7 @@
     "slug": "Volumetenrectify__ae-motion-compiler",
     "category": "after-effects",
     "user_note": "Motion graphics automation framework for Adobe After Effects CC 2024+: procedural keyframes, expressions, layer automation, batch rendering.",
-    "path": "/home/antigravity/motion-skills-hub/repos/Volumetenrectify__ae-motion-compiler",
+    "path": "repos/Volumetenrectify__ae-motion-compiler",
     "exists": true,
     "skill_files": [],
     "manifests": {},
@@ -3570,7 +3570,7 @@
     "slug": "hypit-ai__hypit",
     "category": "ai-video-cloning",
     "user_note": "Clone any viral video with AI agents: swap face, words, B-roll, ship 100 variants in one command.",
-    "path": "/home/antigravity/motion-skills-hub/repos/hypit-ai__hypit",
+    "path": "repos/hypit-ai__hypit",
     "exists": true,
     "skill_files": [
       {
@@ -4404,7 +4404,7 @@
     "slug": "pireel__pireel",
     "category": "video-editor-mcp",
     "user_note": "Open-source AI video editor: captions, cuts, B-roll, export to Premiere and DaVinci, driven over MCP.",
-    "path": "/home/antigravity/motion-skills-hub/repos/pireel__pireel",
+    "path": "repos/pireel__pireel",
     "exists": true,
     "skill_files": [],
     "manifests": {
@@ -4500,7 +4500,7 @@
     "slug": "haidrrrry__claude-remotion-skill",
     "category": "remotion-video",
     "user_note": "Open-source Claude agent skill for creating and editing motion graphics videos with Remotion (B-roll, captions, sound design).",
-    "path": "/home/antigravity/motion-skills-hub/repos/haidrrrry__claude-remotion-skill",
+    "path": "repos/haidrrrry__claude-remotion-skill",
     "exists": true,
     "skill_files": [
       {
@@ -4535,7 +4535,7 @@
     "slug": "erwtj__IkSound",
     "category": "audio-assets",
     "user_note": "Free Epidemic Sound preview downloader web app.",
-    "path": "/home/antigravity/motion-skills-hub/repos/erwtj__IkSound",
+    "path": "repos/erwtj__IkSound",
     "exists": true,
     "skill_files": [],
     "manifests": {
@@ -4578,7 +4578,7 @@
     "slug": "ComposioHQ__awesome-claude-skills",
     "category": "skills-collection",
     "user_note": "Curated list and repository of 860+ Claude Skills, resources, and tools.",
-    "path": "/home/antigravity/motion-skills-hub/repos/ComposioHQ__awesome-claude-skills",
+    "path": "repos/ComposioHQ__awesome-claude-skills",
     "exists": true,
     "skill_files": [
       {
@@ -8961,7 +8961,7 @@
     "slug": "alirezarezvani__claude-skills",
     "category": "skills-collection",
     "user_note": "410+ Claude Code skills, agent skills & plugins (120+ agents, references, scripts) across engineering, marketing, product, research, etc.",
-    "path": "/home/antigravity/motion-skills-hub/repos/alirezarezvani__claude-skills",
+    "path": "repos/alirezarezvani__claude-skills",
     "exists": true,
     "skill_files": [
       {
@@ -11656,7 +11656,7 @@
     "slug": "VoltAgent__claude-code-skills",
     "category": "skills-collection",
     "user_note": "Curated collection/index of 1000+ agent skills from official dev teams and the community.",
-    "path": "/home/antigravity/motion-skills-hub/repos/VoltAgent__claude-code-skills",
+    "path": "repos/VoltAgent__claude-code-skills",
     "exists": true,
     "skill_files": [],
     "manifests": {},
@@ -11680,7 +11680,7 @@
     "slug": "AgriciDaniel__claude-seo",
     "category": "seo-skills",
     "user_note": "Universal SEO skill with 30 sub-skills + 20 sub-agents (technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness, reporting).",
-    "path": "/home/antigravity/motion-skills-hub/repos/AgriciDaniel__claude-seo",
+    "path": "repos/AgriciDaniel__claude-seo",
     "exists": true,
     "skill_files": [
       {
@@ -11941,7 +11941,7 @@
     "slug": "ConardLi__garden-skills",
     "category": "skills-collection",
     "user_note": "Open-source Skills collection featuring web design, knowledge retrieval, image generation, and more.",
-    "path": "/home/antigravity/motion-skills-hub/repos/ConardLi__garden-skills",
+    "path": "repos/ConardLi__garden-skills",
     "exists": true,
     "skill_files": [
       {
@@ -12092,7 +12092,7 @@
     "slug": "Nutlope__hallmark",
     "category": "web-design-skill",
     "user_note": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
-    "path": "/home/antigravity/motion-skills-hub/repos/Nutlope__hallmark",
+    "path": "repos/Nutlope__hallmark",
     "exists": true,
     "skill_files": [
       {
@@ -12147,7 +12147,7 @@
     "slug": "OpenMontageInc__OpenMontage",
     "category": "video-production",
     "user_note": "Open-source video production system turning plain-language prompts into complete videos (scripting, animation, voiceovers, editing, rendering).",
-    "path": "/home/antigravity/motion-skills-hub/repos/OpenMontageInc__OpenMontage",
+    "path": "repos/OpenMontageInc__OpenMontage",
     "exists": true,
     "skill_files": [
       {
@@ -12962,7 +12962,7 @@
     "slug": "Vincentwei1021__video-shotcraft",
     "category": "remotion-video",
     "user_note": "AI video skill for cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing export.",
-    "path": "/home/antigravity/motion-skills-hub/repos/Vincentwei1021__video-shotcraft",
+    "path": "repos/Vincentwei1021__video-shotcraft",
     "exists": true,
     "skill_files": [
       {
@@ -13075,7 +13075,7 @@
     "slug": "heygen-com__hyperframes",
     "category": "video-editor",
     "user_note": "Open-source AI video editor by HeyGen: write HTML, render MP4, edit and remake videos.",
-    "path": "/home/antigravity/motion-skills-hub/repos/heygen-com__hyperframes",
+    "path": "repos/heygen-com__hyperframes",
     "exists": true,
     "skill_files": [
       {
@@ -13718,7 +13718,7 @@
     "slug": "nexu-io__openmotion",
     "category": "motion-studio",
     "user_note": "Open-source Claude Motion & CapCut alternative: turn reference videos into editable motion graphics with brand kit, 300+ Motion.md guides.",
-    "path": "/home/antigravity/motion-skills-hub/repos/nexu-io__openmotion",
+    "path": "repos/nexu-io__openmotion",
     "exists": true,
     "skill_files": [
       {
@@ -16115,7 +16115,7 @@
     "slug": "mattypark__Motion-graphics-skill",
     "category": "motion-graphics",
     "user_note": "Motion graphics and video editing skill: plan, animate, edit, caption and sound-design complete videos rendered locally without After Effects.",
-    "path": "/home/antigravity/motion-skills-hub/repos/mattypark__Motion-graphics-skill",
+    "path": "repos/mattypark__Motion-graphics-skill",
     "exists": true,
     "skill_files": [
       {
@@ -16145,7 +16145,7 @@
     "slug": "kajisho5__ffmpeg-skill",
     "category": "video-editing",
     "user_note": "FFmpeg video editing skill for AI agents: captions, vertical crop, silence/pause removal, loudness normalization.",
-    "path": "/home/antigravity/motion-skills-hub/repos/kajisho5__ffmpeg-skill",
+    "path": "repos/kajisho5__ffmpeg-skill",
     "exists": true,
     "skill_files": [
       {
@@ -16227,7 +16227,7 @@
     "slug": "Barty-Bart__motion-graphics",
     "category": "motion-graphics",
     "user_note": "Motion-graphics skills for Claude Code and Codex.",
-    "path": "/home/antigravity/motion-skills-hub/repos/Barty-Bart__motion-graphics",
+    "path": "repos/Barty-Bart__motion-graphics",
     "exists": true,
     "skill_files": [
       {
@@ -16282,7 +16282,7 @@
     "slug": "mojs__mojs",
     "category": "web-animation",
     "user_note": "The motion graphics toolbelt for the web.",
-    "path": "/home/antigravity/motion-skills-hub/repos/mojs__mojs",
+    "path": "repos/mojs__mojs",
     "exists": true,
     "skill_files": [],
     "manifests": {
@@ -16337,7 +16337,7 @@
     "slug": "astrofox-io__astrofox",
     "category": "audio-visualizer",
     "user_note": "Motion graphics program that turns audio into visuals.",
-    "path": "/home/antigravity/motion-skills-hub/repos/astrofox-io__astrofox",
+    "path": "repos/astrofox-io__astrofox",
     "exists": true,
     "skill_files": [],
     "manifests": {
@@ -16424,7 +16424,7 @@
     "slug": "samuelgursky__davinci-resolve-mcp",
     "category": "davinci-resolve",
     "user_note": "MCP server integration for DaVinci Resolve Studio scripting API.",
-    "path": "/home/antigravity/motion-skills-hub/repos/samuelgursky__davinci-resolve-mcp",
+    "path": "repos/samuelgursky__davinci-resolve-mcp",
     "exists": true,
     "skill_files": [
       {
@@ -16748,6 +16748,7 @@
       "install.py",
       "logs",
       "look.cube",
+      "node_modules",
       "package-lock.json",
       "package.json",
       "plugins",
@@ -16764,7 +16765,7 @@
     "slug": "tmoroney__auto-subs",
     "category": "video-subtitles",
     "user_note": "On-device subtitle generation connecting directly to DaVinci Resolve, Premiere, and After Effects.",
-    "path": "/home/antigravity/motion-skills-hub/repos/tmoroney__auto-subs",
+    "path": "repos/tmoroney__auto-subs",
     "exists": true,
     "skill_files": [
       {
@@ -16876,7 +16877,7 @@
     "slug": "zelikos__davincibox",
     "category": "davinci-resolve",
     "user_note": "Linux container setup and runtime dependencies for running DaVinci Resolve via Distrobox/Podman.",
-    "path": "/home/antigravity/motion-skills-hub/repos/zelikos__davincibox",
+    "path": "repos/zelikos__davincibox",
     "exists": true,
     "skill_files": [],
     "manifests": {},
@@ -16909,7 +16910,7 @@
     "slug": "EdvinNilsson__ffmpeg_encoder_plugin",
     "category": "davinci-resolve",
     "user_note": "FFmpeg Encoder Plugin (C++ IOEncoder SDK) for DaVinci Resolve Studio.",
-    "path": "/home/antigravity/motion-skills-hub/repos/EdvinNilsson__ffmpeg_encoder_plugin",
+    "path": "repos/EdvinNilsson__ffmpeg_encoder_plugin",
     "exists": true,
     "skill_files": [],
     "manifests": {},
@@ -16976,7 +16977,7 @@
     "slug": "emircbngl__davinci-resolve-mcp-free",
     "category": "davinci-resolve",
     "user_note": "MCP server built for DaVinci Resolve Free edition via FCPXML export, Lua console snippets, and UI automation.",
-    "path": "/home/antigravity/motion-skills-hub/repos/emircbngl__davinci-resolve-mcp-free",
+    "path": "repos/emircbngl__davinci-resolve-mcp-free",
     "exists": true,
     "skill_files": [
       {
@@ -17070,7 +17071,7 @@
     "slug": "flamexnreal__davinci-resolve-ai-bridge-mcp",
     "category": "davinci-resolve",
     "user_note": "DaVinci Resolve Free & Studio MCP bridge for timeline editing, cuts, camera zoom, and color grading.",
-    "path": "/home/antigravity/motion-skills-hub/repos/flamexnreal__davinci-resolve-ai-bridge-mcp",
+    "path": "repos/flamexnreal__davinci-resolve-ai-bridge-mcp",
     "exists": true,
     "skill_files": [
       {
@@ -17160,6 +17161,7 @@
       "assets",
       "bin",
       "bridge",
+      "davinci_resolve_ai_bridge_mcp.egg-info",
       "docs",
       "index.html",
       "install-macos.command",
@@ -17167,6 +17169,7 @@
       "install.ps1",
       "install.py",
       "install.sh",
+      "node_modules",
       "package-lock.json",
       "package.json",
       "pyproject.toml",
@@ -17187,7 +17190,7 @@
     "slug": "PhiloLabs__agentic-vbench",
     "category": "video-benchmark",
     "user_note": "AgenticVBench Pro video editing and post-production benchmark across CapCut, DaVinci Resolve, Premiere Pro, and Kdenlive.",
-    "path": "/home/antigravity/motion-skills-hub/repos/PhiloLabs__agentic-vbench",
+    "path": "repos/PhiloLabs__agentic-vbench",
     "exists": true,
     "skill_files": [],
     "manifests": {
@@ -17228,7 +17231,7 @@
     "slug": "fabox-os__Picasso-Suite",
     "category": "video-editor",
     "user_note": "Non-linear video editor in Rust (egui) with DaVinci Resolve-style Cut/Edit/Deliver pages, FFmpeg support, and .drp import.",
-    "path": "/home/antigravity/motion-skills-hub/repos/fabox-os__Picasso-Suite",
+    "path": "repos/fabox-os__Picasso-Suite",
     "exists": true,
     "skill_files": [],
     "manifests": {
@@ -17321,7 +17324,7 @@
     "slug": "SublimeText-Markdown__MarkdownEditing",
     "category": "editor-plugin",
     "user_note": "Markdown package for Sublime Text with syntax definitions and color schemes.",
-    "path": "/home/antigravity/motion-skills-hub/repos/SublimeText-Markdown__MarkdownEditing",
+    "path": "repos/SublimeText-Markdown__MarkdownEditing",
     "exists": true,
     "skill_files": [],
     "manifests": {
@@ -17382,7 +17385,7 @@
     "slug": "multimodal-art-projection__YuE",
     "category": "audio-music-ai",
     "user_note": "YuE / YuE2 frontier open-source lyrics-to-song AI music generation with symbolic planning and covers.",
-    "path": "/home/antigravity/motion-skills-hub/repos/multimodal-art-projection__YuE",
+    "path": "repos/multimodal-art-projection__YuE",
     "exists": true,
     "skill_files": [
       {
@@ -17440,7 +17443,7 @@
     "slug": "Stirling-Tools__Stirling-PDF",
     "category": "pdf-tools",
     "user_note": "Open-source self-hosted PDF workstation application for merging, splitting, OCR, converting, and editing PDFs.",
-    "path": "/home/antigravity/motion-skills-hub/repos/Stirling-Tools__Stirling-PDF",
+    "path": "repos/Stirling-Tools__Stirling-PDF",
     "exists": true,
     "skill_files": [
       {
@@ -17640,7 +17643,7 @@
     "slug": "jeremieLouvaert__ComfyUI-Darkroom",
     "category": "color-grading",
     "user_note": "Professional film emulation and color grading suite for ComfyUI with 161 Capture One film stocks and physics-based H&D curves.",
-    "path": "/home/antigravity/motion-skills-hub/repos/jeremieLouvaert__ComfyUI-Darkroom",
+    "path": "repos/jeremieLouvaert__ComfyUI-Darkroom",
     "exists": true,
     "skill_files": [],
     "manifests": {
@@ -17691,7 +17694,7 @@
     "slug": "mattpocock__skills",
     "category": "skills-collection",
     "user_note": "Matt Pocock's engineering agent skills collection from .agents directory.",
-    "path": "/home/antigravity/motion-skills-hub/repos/mattpocock__skills",
+    "path": "repos/mattpocock__skills",
     "exists": true,
     "skill_files": [
       {
@@ -17940,6 +17943,7 @@
       "README.md",
       "SCOPE.md",
       "docs",
+      "node_modules",
       "package-lock.json",
       "package.json",
       "scripts",
@@ -17951,7 +17955,7 @@
     "slug": "Leonxlnx__taste-skill",
     "category": "web-design-skill",
     "user_note": "Agent skills providing art direction, reference checks, and browser UI taste.",
-    "path": "/home/antigravity/motion-skills-hub/repos/Leonxlnx__taste-skill",
+    "path": "repos/Leonxlnx__taste-skill",
     "exists": true,
     "skill_files": [
       {
@@ -18090,7 +18094,7 @@
     "slug": "anthropics__skills",
     "category": "skills-collection",
     "user_note": "Official Anthropic public repository of Agent Skills.",
-    "path": "/home/antigravity/motion-skills-hub/repos/anthropics__skills",
+    "path": "repos/anthropics__skills",
     "exists": true,
     "skill_files": [
       {
@@ -18226,7 +18230,7 @@
     "slug": "nextlevelbuilder__ui-ux-pro-max-skill",
     "category": "web-design-skill",
     "user_note": "Multi-platform AI skill providing UI/UX design intelligence and guidelines.",
-    "path": "/home/antigravity/motion-skills-hub/repos/nextlevelbuilder__ui-ux-pro-max-skill",
+    "path": "repos/nextlevelbuilder__ui-ux-pro-max-skill",
     "exists": true,
     "skill_files": [
       {

@@ -10,8 +10,8 @@ description: "Use when working with mirli-ai/soundbox (audio-ai) \u2014 Free, op
 Free, open-source alternative to ElevenLabs and Suno: AI sound effects, music with lyrics, TTS and voice cloning, HTTP API, 49-tool MCP server and skills.
 
 - **GitHub:** `https://github.com/mirli-ai/soundbox`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/mirli-ai__soundbox`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/soundbox-audio-ai`
+- **Local Repository:** `repos/mirli-ai__soundbox` (relative to hub root)
+- **Skill Package:** `skills/soundbox-audio-ai`
 - **Category:** `audio-ai`
 - **Install Status:** `installed`
 

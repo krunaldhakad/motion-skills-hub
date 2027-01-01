@@ -10,8 +10,8 @@ description: "Use when working with haidrrrry/claude-remotion-skill (remotion-vi
 Open-source Claude agent skill for creating and editing motion graphics videos with Remotion (B-roll, captions, sound design).
 
 - **GitHub:** `https://github.com/haidrrrry/claude-remotion-skill`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/haidrrrry__claude-remotion-skill`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/claude-remotion-skill`
+- **Local Repository:** `repos/haidrrrry__claude-remotion-skill` (relative to hub root)
+- **Skill Package:** `skills/claude-remotion-skill`
 - **Category:** `remotion-video`
 - **Install Status:** `skills-ready`
 

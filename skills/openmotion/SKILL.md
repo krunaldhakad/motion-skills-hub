@@ -10,8 +10,8 @@ description: "Use when working with nexu-io/openmotion (motion-studio) \u2014 Op
 Open-source Claude Motion & CapCut alternative: turn reference videos into editable motion graphics with brand kit, 300+ Motion.md guides.
 
 - **GitHub:** `https://github.com/nexu-io/openmotion`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/nexu-io__openmotion`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/openmotion`
+- **Local Repository:** `repos/nexu-io__openmotion` (relative to hub root)
+- **Skill Package:** `skills/openmotion`
 - **Category:** `motion-studio`
 - **Install Status:** `installed`
 
@@ -48,7 +48,7 @@ Open-source Claude Motion & CapCut alternative: turn reference videos into edita
 
 ## Included Sub-Skills (431 total)
 
-All original `SKILL.md` files and supporting scripts/references are preserved in `/home/antigravity/motion-skills-hub/skills/openmotion/subskills/` (and in `/home/antigravity/motion-skills-hub/repos/nexu-io__openmotion`).
+All original `SKILL.md` files and supporting scripts/references are preserved in `skills/openmotion/subskills/` (and in `repos/nexu-io__openmotion`).
 
 Full searchable table of all 431 sub-skills: [references/ALL_SUBSKILLS.md](./references/ALL_SUBSKILLS.md)
 
@@ -100,7 +100,7 @@ Full searchable table of all 431 sub-skills: [references/ALL_SUBSKILLS.md](./ref
 
 ## Repository Guide & Usage Excerpt
 
-Full README preserved at `references/` and `/home/antigravity/motion-skills-hub/repos/nexu-io__openmotion/README.md`.
+Full README preserved at `references/` and `repos/nexu-io__openmotion/README.md`.
 
 <p align="center"><img src="docs/readme/openmotion-logo.svg" width="420" alt="OpenMotion"></p>
 

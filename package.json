@@ -1,11 +1,38 @@
 {
   "name": "motion-skills-hub",
-  "version": "1.0.0",
-  "description": "All 63 GitHub repositories, their installed runtimes/dependencies, and their detailed Antigravity skills live inside this single unified folder.",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+  "version": "2.0.0",
+  "description": "All-in-one AI Agent Skills Hub for Video Editing, 3D Animation, Motion Graphics, DaVinci Resolve MCP, Color Grading & SFX — 79 curated repos, 80 skills & 2,364+ sub-skills.",
+  "homepage": "https://github.com/krunaldhakad/motion-skills-hub",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/krunaldhakad/motion-skills-hub.git"
   },
-  "keywords": [],
+  "scripts": {
+    "list": "python3 scripts/hub.py list",
+    "sync": "python3 scripts/hub.py sync-links",
+    "validate": "python3 scripts/validate_hub.py",
+    "test": "python3 scripts/validate_hub.py"
+  },
+  "keywords": [
+    "ai-agents",
+    "agent-skills",
+    "claude-code",
+    "codex",
+    "cursor",
+    "gemini-cli",
+    "antigravity",
+    "motion-graphics",
+    "video-editing",
+    "animation",
+    "blender",
+    "threejs",
+    "remotion",
+    "manim",
+    "davinci-resolve",
+    "mcp-server",
+    "sound-effects",
+    "color-grading"
+  ],
+  "license": "MIT",
   "type": "commonjs"
 }

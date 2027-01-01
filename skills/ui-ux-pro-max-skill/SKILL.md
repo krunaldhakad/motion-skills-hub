@@ -10,8 +10,8 @@ description: "Use when working with nextlevelbuilder/ui-ux-pro-max-skill (web-de
 Multi-platform AI skill providing UI/UX design intelligence and guidelines.
 
 - **GitHub:** `https://github.com/nextlevelbuilder/ui-ux-pro-max-skill`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/nextlevelbuilder__ui-ux-pro-max-skill`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/ui-ux-pro-max-skill`
+- **Local Repository:** `repos/nextlevelbuilder__ui-ux-pro-max-skill` (relative to hub root)
+- **Skill Package:** `skills/ui-ux-pro-max-skill`
 - **Category:** `web-design-skill`
 - **Install Status:** `installed`
 
@@ -46,7 +46,7 @@ Multi-platform AI skill providing UI/UX design intelligence and guidelines.
 
 ## Included Sub-Skills (13 total)
 
-All original `SKILL.md` files and supporting scripts/references are preserved in `/home/antigravity/motion-skills-hub/skills/ui-ux-pro-max-skill/subskills/` (and in `/home/antigravity/motion-skills-hub/repos/nextlevelbuilder__ui-ux-pro-max-skill`).
+All original `SKILL.md` files and supporting scripts/references are preserved in `skills/ui-ux-pro-max-skill/subskills/` (and in `repos/nextlevelbuilder__ui-ux-pro-max-skill`).
 
 | Skill Name | Path | Trigger / Summary |
 |---|---|---|
@@ -66,7 +66,7 @@ All original `SKILL.md` files and supporting scripts/references are preserved in
 
 ## Repository Guide & Usage Excerpt
 
-Full README preserved at `references/` and `/home/antigravity/motion-skills-hub/repos/nextlevelbuilder__ui-ux-pro-max-skill/README.md`.
+Full README preserved at `references/` and `repos/nextlevelbuilder__ui-ux-pro-max-skill/README.md`.
 
 # [UI UX Pro Max](https://uupm.cc)
 

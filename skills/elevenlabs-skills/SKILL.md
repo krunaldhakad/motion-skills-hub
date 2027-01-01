@@ -10,14 +10,14 @@ description: "Use when working with elevenlabs/skills (audio-voice) \u2014 Colle
 Collections of skills for building with ElevenLabs.
 
 - **GitHub:** `https://github.com/elevenlabs/skills`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/elevenlabs__skills`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/elevenlabs-skills`
+- **Local Repository:** `repos/elevenlabs__skills` (relative to hub root)
+- **Skill Package:** `skills/elevenlabs-skills`
 - **Category:** `audio-voice`
 - **Install Status:** `skills-ready`
 
 ## Included Sub-Skills (14 total)
 
-All original `SKILL.md` files and supporting scripts/references are preserved in `/home/antigravity/motion-skills-hub/skills/elevenlabs-skills/subskills/` (and in `/home/antigravity/motion-skills-hub/repos/elevenlabs__skills`).
+All original `SKILL.md` files and supporting scripts/references are preserved in `skills/elevenlabs-skills/subskills/` (and in `repos/elevenlabs__skills`).
 
 | Skill Name | Path | Trigger / Summary |
 |---|---|---|
@@ -38,7 +38,7 @@ All original `SKILL.md` files and supporting scripts/references are preserved in
 
 ## Repository Guide & Usage Excerpt
 
-Full README preserved at `references/` and `/home/antigravity/motion-skills-hub/repos/elevenlabs__skills/README.md`.
+Full README preserved at `references/` and `repos/elevenlabs__skills/README.md`.
 
 ![LOGO](/logo.png)
 

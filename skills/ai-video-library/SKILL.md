@@ -10,8 +10,8 @@ description: "Use when working with Aaryan6/ai-video-library (video-assets) \u20
 Open collection of 490+ live HTML/CSS/GSAP captions, animations, themes, code backgrounds, synthesized SFX, and AI instrumental music.
 
 - **GitHub:** `https://github.com/Aaryan6/ai-video-library`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/Aaryan6__ai-video-library`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/ai-video-library`
+- **Local Repository:** `repos/Aaryan6__ai-video-library` (relative to hub root)
+- **Skill Package:** `skills/ai-video-library`
 - **Category:** `video-assets`
 - **Install Status:** `installed`
 

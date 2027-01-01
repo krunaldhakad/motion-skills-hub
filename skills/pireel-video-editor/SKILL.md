@@ -10,14 +10,14 @@ description: "Use when working with pireel/pireel — embedding or running the o
 Open-source React/TypeScript AI video editor workbench (`@pireel/studio-ui`, `@pireel/studio-engine`, `@pireel/studio-kit`, `@pireel/ui`) with canvas editing, timeline, transcript/captions, editing-skill flags, MP4 export, Premiere Pro XML (`xmeml`), DaVinci Resolve (`fcpxml`), SRT export, and external agent connection via `bridgeUrl`.
 
 - **GitHub:** `https://github.com/pireel/pireel`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/pireel__pireel`
-- **Skill Folder:** `/home/antigravity/motion-skills-hub/skills/pireel-video-editor`
+- **Local Repository:** `repos/pireel__pireel`
+- **Skill Folder:** `skills/pireel-video-editor`
 
 ## Running & Embedding
 
 ### Run Local Workbench (`apps/studio-oss`)
 
-From `/home/antigravity/motion-skills-hub/repos/pireel__pireel`:
+From `repos/pireel__pireel`:
 
 ```bash
 pnpm dev

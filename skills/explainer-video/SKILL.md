@@ -10,8 +10,8 @@ description: "Use when working with doorlessai/explainer-video (explainer-video)
 Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost.
 
 - **GitHub:** `https://github.com/doorlessai/explainer-video`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/doorlessai__explainer-video`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/explainer-video`
+- **Local Repository:** `repos/doorlessai__explainer-video` (relative to hub root)
+- **Skill Package:** `skills/explainer-video`
 - **Category:** `explainer-video`
 - **Install Status:** `installed`
 

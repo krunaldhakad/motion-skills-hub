@@ -8,8 +8,8 @@ description: Use when working with fabox-os/Picasso-Suite — Rust (egui) non-li
 Open-source cross-platform **Non-Linear Video Editor (NLE)** written in safe Rust (`egui` + `ffmpeg-next 7.1` + pure Rust `candle` Whisper ASR), structured with **8 Resolve-style pages** (Media, Photo, Cut, Edit, Spectra, Color, Decibel, Deliver), 134 GPU/CPU effects, and CLI DaVinci Resolve `.drp` project inspection/conversion via `picasso-bridge`.
 
 - **GitHub:** `https://github.com/fabox-os/Picasso-Suite`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/fabox-os__Picasso-Suite`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/picasso-suite`
+- **Local Repository:** `repos/fabox-os__Picasso-Suite`
+- **Skill Package:** `skills/picasso-suite`
 - **Install Status:** `installed` (Rust crates prefetched via `cargo fetch`; `rustc 1.100.0` available).
 
 ## Workspace Crates & Apps
@@ -26,7 +26,7 @@ Open-source cross-platform **Non-Linear Video Editor (NLE)** written in safe Rus
 
 Desktop compilation requires FFmpeg 7.1 dev headers (`FFMPEG_DIR`), `libclang` (`LIBCLANG_PATH`, LLVM 19 recommended), and X11/Wayland/ALSA headers:
 ```bash
-cd /home/antigravity/motion-skills-hub/repos/fabox-os__Picasso-Suite
+cd repos/fabox-os__Picasso-Suite
 cargo run --release -p picasso-suite
 cargo test --workspace
 ```

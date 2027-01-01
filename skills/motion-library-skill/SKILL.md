@@ -10,15 +10,15 @@ description: "Use when working with ronkenx9/motion-library-skill (motion-design
 An agent skill for Claude Code and Codex: study great motion design, then invent original work instead of copying references.
 
 - **GitHub:** `https://github.com/ronkenx9/motion-library-skill`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/ronkenx9__motion-library-skill`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/motion-library-skill`
+- **Local Repository:** `repos/ronkenx9__motion-library-skill` (relative to hub root)
+- **Skill Package:** `skills/motion-library-skill`
 - **Category:** `motion-design`
 - **Install Status:** `installed`
-- **Python Virtualenv:** `/home/antigravity/motion-skills-hub/venvs/ronkenx9__motion-library-skill` (activate or run `/home/antigravity/motion-skills-hub/venvs/ronkenx9__motion-library-skill/bin/python`)
+- **Python Virtualenv:** `venvs/ronkenx9__motion-library-skill` (activate or run `venvs/ronkenx9__motion-library-skill/bin/python`)
 
 ### Installed Manifests & Tooling
 
-- Python (`requirements.txt`): installed into venv `/home/antigravity/motion-skills-hub/venvs/ronkenx9__motion-library-skill`
+- Python (`requirements.txt`): installed into venv `venvs/ronkenx9__motion-library-skill`
 
 ## Detailed Skill Instructions (From Repository)
 

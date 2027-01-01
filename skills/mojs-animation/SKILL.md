@@ -10,8 +10,8 @@ description: "Use when working with mojs/mojs (@mojs/core) — declarative web m
 Fast, retina-ready declarative JavaScript motion graphics toolbelt (`@mojs/core`) providing built-in geometric/particle primitives (`Shape`, `ShapeSwirl`, `Burst`, `Html`, `MotionPath`, `Spriter`, `stagger`) and composable `Timeline` / `Tween` orchestration.
 
 - **GitHub:** `https://github.com/mojs/mojs`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/mojs__mojs`
-- **Skill Folder:** `/home/antigravity/motion-skills-hub/skills/mojs-animation`
+- **Local Repository:** `repos/mojs__mojs`
+- **Skill Folder:** `skills/mojs-animation`
 - **Source Modules:** `src/mojs.babel.js`, `src/shape.babel.js`, `src/shape-swirl.babel.js`, `src/burst.babel.js`, `src/html.babel.js`, `src/motion-path.coffee`, `src/stagger.babel.js`, `src/spriter.babel.js`, `src/tween/`
 
 ## Core Primitives & API
@@ -69,7 +69,7 @@ timeline.play();
 
 ## Local Scripts
 
-Run from `/home/antigravity/motion-skills-hub/repos/mojs__mojs`:
+Run from `repos/mojs__mojs`:
 
 ```bash
 npm test

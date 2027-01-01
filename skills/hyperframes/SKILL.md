@@ -10,8 +10,8 @@ description: "Use when working with heygen-com/hyperframes (video-editor) \u2014
 Open-source AI video editor by HeyGen: write HTML, render MP4, edit and remake videos.
 
 - **GitHub:** `https://github.com/heygen-com/hyperframes`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/heygen-com__hyperframes`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/hyperframes`
+- **Local Repository:** `repos/heygen-com__hyperframes` (relative to hub root)
+- **Skill Package:** `skills/hyperframes`
 - **Category:** `video-editor`
 - **Install Status:** `installed`
 
@@ -38,7 +38,7 @@ Open-source AI video editor by HeyGen: write HTML, render MP4, edit and remake v
 
 ## Included Sub-Skills (31 total)
 
-All original `SKILL.md` files and supporting scripts/references are preserved in `/home/antigravity/motion-skills-hub/skills/hyperframes/subskills/` (and in `/home/antigravity/motion-skills-hub/repos/heygen-com__hyperframes`).
+All original `SKILL.md` files and supporting scripts/references are preserved in `skills/hyperframes/subskills/` (and in `repos/heygen-com__hyperframes`).
 
 Full searchable table of all 31 sub-skills: [references/ALL_SUBSKILLS.md](./references/ALL_SUBSKILLS.md)
 
@@ -79,7 +79,7 @@ Full searchable table of all 31 sub-skills: [references/ALL_SUBSKILLS.md](./refe
 
 ## Repository Guide & Usage Excerpt
 
-Full README preserved at `references/` and `/home/antigravity/motion-skills-hub/repos/heygen-com__hyperframes/README.md`.
+Full README preserved at `references/` and `repos/heygen-com__hyperframes/README.md`.
 
 <p align="center">
   <picture>

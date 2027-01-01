@@ -10,11 +10,11 @@ description: "Use when working with Stirling-Tools/Stirling-PDF (pdf-tools) \u20
 Open-source self-hosted PDF workstation application for merging, splitting, OCR, converting, and editing PDFs.
 
 - **GitHub:** `https://github.com/Stirling-Tools/Stirling-PDF`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/Stirling-Tools__Stirling-PDF`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/stirling-pdf`
+- **Local Repository:** `repos/Stirling-Tools__Stirling-PDF` (relative to hub root)
+- **Skill Package:** `skills/stirling-pdf`
 - **Category:** `pdf-tools`
 - **Install Status:** `installed`
-- **Python Virtualenv:** `/home/antigravity/motion-skills-hub/venvs/Stirling-Tools__Stirling-PDF-py313` (activate or run `/home/antigravity/motion-skills-hub/venvs/Stirling-Tools__Stirling-PDF-py313/bin/python`)
+- **Python Virtualenv:** `venvs/Stirling-Tools__Stirling-PDF-py313` (activate or run `venvs/Stirling-Tools__Stirling-PDF-py313/bin/python`)
 
 ### Installed Manifests & Tooling
 
@@ -23,7 +23,7 @@ Open-source self-hosted PDF workstation application for merging, splitting, OCR,
 - Node (`devTools/package.json`): package `stirling-pdf`, scripts: `lint:css:check, lint:css:fix`
 - Node (`.github/scripts/package.json`): package `None`, scripts: `none`
 - Node (`frontend/package.json`): package `frontend`, scripts: `docs:sync, update:minor, update:major, update:interactive, update:minor-strict, tauri:setup-dev-update, tauri:build-dev-update, tauri:serve-dev-update, tauri:test-update-e2e, tauri:test-update-e2e:install, tauri:dev-with-update`
-- Python (`pyproject.toml`): installed into venv `/home/antigravity/motion-skills-hub/venvs/Stirling-Tools__Stirling-PDF-py313`
+- Python (`pyproject.toml`): installed into venv `venvs/Stirling-Tools__Stirling-PDF-py313`
 - Rust (`Cargo.toml`): crates fetched via `cargo fetch`
 
 ### Platform & Environment Notes
@@ -32,7 +32,7 @@ Open-source self-hosted PDF workstation application for merging, splitting, OCR,
 
 ## Included Sub-Skills (5 total)
 
-All original `SKILL.md` files and supporting scripts/references are preserved in `/home/antigravity/motion-skills-hub/skills/stirling-pdf/subskills/` (and in `/home/antigravity/motion-skills-hub/repos/Stirling-Tools__Stirling-PDF`).
+All original `SKILL.md` files and supporting scripts/references are preserved in `skills/stirling-pdf/subskills/` (and in `repos/Stirling-Tools__Stirling-PDF`).
 
 | Skill Name | Path | Trigger / Summary |
 |---|---|---|
@@ -44,7 +44,7 @@ All original `SKILL.md` files and supporting scripts/references are preserved in
 
 ## Repository Guide & Usage Excerpt
 
-Full README preserved at `references/` and `/home/antigravity/motion-skills-hub/repos/Stirling-Tools__Stirling-PDF/README.md`.
+Full README preserved at `references/` and `repos/Stirling-Tools__Stirling-PDF/README.md`.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Stirling-Tools/Stirling-PDF/main/docs/stirling.png" width="80" alt="Stirling PDF logo">

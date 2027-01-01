@@ -10,8 +10,8 @@ description: "Use when working with signerlabs/shipswift-skills (ios-swiftui) \u
 Agent skills for iOS apps: production-ready SwiftUI animations, charts, components and full-stack modules.
 
 - **GitHub:** `https://github.com/signerlabs/shipswift-skills`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/signerlabs__shipswift-skills`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/shipswift-skills`
+- **Local Repository:** `repos/signerlabs__shipswift-skills` (relative to hub root)
+- **Skill Package:** `skills/shipswift-skills`
 - **Category:** `ios-swiftui`
 - **Install Status:** `skills-ready`
 

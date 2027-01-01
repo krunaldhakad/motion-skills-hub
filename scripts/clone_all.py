@@ -6,7 +6,7 @@ import subprocess
 import sys
 import time
 
-HUB_ROOT = "/home/antigravity/motion-skills-hub"
+HUB_ROOT = os.environ.get("MOTION_HUB_ROOT") or os.path.dirname(os.path.dirname(os.path.realpath(__file__)))
 REPOS_DIR = os.path.join(HUB_ROOT, "repos")
 REPOS_JSON = os.path.join(HUB_ROOT, "repos.json")
 LOG_FILE = os.path.join(HUB_ROOT, "logs", "clone_results.json")
@@ -39,7 +39,7 @@ def clone_one(entry):
     return {
         "repo": repo,
         "slug": slug,
-        "path": dest,
+        "path": os.path.relpath(dest, HUB_ROOT),
         "action": action,
         "status": status,
         "seconds": dt,

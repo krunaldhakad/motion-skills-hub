@@ -10,8 +10,8 @@ description: "Use when working with Robj1925/free-sfx-library (audio-sfx) \u2014
 7,863 free sound effects (CC0 / public domain / Unlicense).
 
 - **GitHub:** `https://github.com/Robj1925/free-sfx-library`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/Robj1925__free-sfx-library`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/free-sfx-library`
+- **Local Repository:** `repos/Robj1925__free-sfx-library` (relative to hub root)
+- **Skill Package:** `skills/free-sfx-library`
 - **Category:** `audio-sfx`
 - **Install Status:** `skills-ready`
 

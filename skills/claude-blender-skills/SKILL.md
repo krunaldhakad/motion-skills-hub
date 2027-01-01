@@ -10,8 +10,8 @@ description: "Use when working with mromidev/claude-blender-skills (3d-blender) 
 Free Claude skills for realistic Blender animations: full workflows + the real scripts behind YouTube videos.
 
 - **GitHub:** `https://github.com/mromidev/claude-blender-skills`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/mromidev__claude-blender-skills`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/claude-blender-skills`
+- **Local Repository:** `repos/mromidev__claude-blender-skills` (relative to hub root)
+- **Skill Package:** `skills/claude-blender-skills`
 - **Category:** `3d-blender`
 - **Install Status:** `skills-ready`
 

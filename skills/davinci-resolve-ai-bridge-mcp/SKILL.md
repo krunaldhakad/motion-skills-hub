@@ -10,17 +10,17 @@ description: "Use when working with flamexnreal/davinci-resolve-ai-bridge-mcp (d
 DaVinci Resolve Free & Studio MCP bridge for timeline editing, cuts, camera zoom, and color grading.
 
 - **GitHub:** `https://github.com/flamexnreal/davinci-resolve-ai-bridge-mcp`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/flamexnreal__davinci-resolve-ai-bridge-mcp`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/davinci-resolve-ai-bridge-mcp`
+- **Local Repository:** `repos/flamexnreal__davinci-resolve-ai-bridge-mcp` (relative to hub root)
+- **Skill Package:** `skills/davinci-resolve-ai-bridge-mcp`
 - **Category:** `davinci-resolve`
 - **Install Status:** `installed`
-- **Python Virtualenv:** `/home/antigravity/motion-skills-hub/venvs/flamexnreal__davinci-resolve-ai-bridge-mcp` (activate or run `/home/antigravity/motion-skills-hub/venvs/flamexnreal__davinci-resolve-ai-bridge-mcp/bin/python`)
+- **Python Virtualenv:** `venvs/flamexnreal__davinci-resolve-ai-bridge-mcp` (activate or run `venvs/flamexnreal__davinci-resolve-ai-bridge-mcp/bin/python`)
 
 ### Installed Manifests & Tooling
 
 - Node (`package.json`): package `davinci-resolve-ai-bridge-mcp`, scripts: `dev, build, preview, test, check:unused, check:duplicates`
-- Python (`pyproject.toml`): installed into venv `/home/antigravity/motion-skills-hub/venvs/flamexnreal__davinci-resolve-ai-bridge-mcp`
-- Python (`requirements.txt`): installed into venv `/home/antigravity/motion-skills-hub/venvs/flamexnreal__davinci-resolve-ai-bridge-mcp`
+- Python (`pyproject.toml`): installed into venv `venvs/flamexnreal__davinci-resolve-ai-bridge-mcp`
+- Python (`requirements.txt`): installed into venv `venvs/flamexnreal__davinci-resolve-ai-bridge-mcp`
 
 ### Platform & Environment Notes
 

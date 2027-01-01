@@ -10,8 +10,8 @@ description: "Use when working with adithya-s-k/manim_skill (math-animation) \u2
 Agent skills for Manim to create 3Blue1Brown style animations.
 
 - **GitHub:** `https://github.com/adithya-s-k/manim_skill`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/adithya-s-k__manim_skill`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/manim-skill`
+- **Local Repository:** `repos/adithya-s-k__manim_skill` (relative to hub root)
+- **Skill Package:** `skills/manim-skill`
 - **Category:** `math-animation`
 - **Install Status:** `skills-ready`
 

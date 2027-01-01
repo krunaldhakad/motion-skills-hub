@@ -10,11 +10,11 @@ description: "Use when working with hypit-ai/hypit (ai-video-cloning) \u2014 Clo
 Clone any viral video with AI agents: swap face, words, B-roll, ship 100 variants in one command.
 
 - **GitHub:** `https://github.com/hypit-ai/hypit`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/hypit-ai__hypit`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/hypit-video`
+- **Local Repository:** `repos/hypit-ai__hypit` (relative to hub root)
+- **Skill Package:** `skills/hypit-video`
 - **Category:** `ai-video-cloning`
 - **Install Status:** `installed`
-- **Python Virtualenv:** `/home/antigravity/motion-skills-hub/venvs/hypit-ai__hypit` (activate or run `/home/antigravity/motion-skills-hub/venvs/hypit-ai__hypit/bin/python`)
+- **Python Virtualenv:** `venvs/hypit-ai__hypit` (activate or run `venvs/hypit-ai__hypit/bin/python`)
 
 ### Installed Manifests & Tooling
 
@@ -109,7 +109,7 @@ Clone any viral video with AI agents: swap face, words, B-roll, ship 100 variant
 - Node (`packages/grok-imagine/package.json`): package `@hypit/grok-imagine`, scripts: `none`
 - Node (`packages/workspace/package.json`): package `@hypit/workspace`, scripts: `none`
 - Node (`packages/text-fine/package.json`): package `@hypit/text-fine`, scripts: `none`
-- Python (`pyproject.toml`): installed into venv `/home/antigravity/motion-skills-hub/venvs/hypit-ai__hypit`
+- Python (`pyproject.toml`): installed into venv `venvs/hypit-ai__hypit`
 
 ## Detailed Skill Instructions (From Repository)
 

@@ -10,19 +10,19 @@ description: "Use when working with Moh4696/open-3d-skills (3d-web) \u2014 Eight
 Eight agent skills for 3D and animated websites: three.js scenes from code, scroll films, transparent video, cursor rigs, exploded views, AI motion assets, browser checks and 60 fps recording.
 
 - **GitHub:** `https://github.com/Moh4696/open-3d-skills`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/Moh4696__open-3d-skills`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/open-3d-skills`
+- **Local Repository:** `repos/Moh4696__open-3d-skills` (relative to hub root)
+- **Skill Package:** `skills/open-3d-skills`
 - **Category:** `3d-web`
 - **Install Status:** `installed`
-- **Python Virtualenv:** `/home/antigravity/motion-skills-hub/venvs/Moh4696__open-3d-skills` (activate or run `/home/antigravity/motion-skills-hub/venvs/Moh4696__open-3d-skills/bin/python`)
+- **Python Virtualenv:** `venvs/Moh4696__open-3d-skills` (activate or run `venvs/Moh4696__open-3d-skills/bin/python`)
 
 ### Installed Manifests & Tooling
 
-- Python (`requirements.txt`): installed into venv `/home/antigravity/motion-skills-hub/venvs/Moh4696__open-3d-skills`
+- Python (`requirements.txt`): installed into venv `venvs/Moh4696__open-3d-skills`
 
 ## Included Sub-Skills (9 total)
 
-All original `SKILL.md` files and supporting scripts/references are preserved in `/home/antigravity/motion-skills-hub/skills/open-3d-skills/subskills/` (and in `/home/antigravity/motion-skills-hub/repos/Moh4696__open-3d-skills`).
+All original `SKILL.md` files and supporting scripts/references are preserved in `skills/open-3d-skills/subskills/` (and in `repos/Moh4696__open-3d-skills`).
 
 | Skill Name | Path | Trigger / Summary |
 |---|---|---|
@@ -38,7 +38,7 @@ All original `SKILL.md` files and supporting scripts/references are preserved in
 
 ## Repository Guide & Usage Excerpt
 
-Full README preserved at `references/` and `/home/antigravity/motion-skills-hub/repos/Moh4696__open-3d-skills/README.md`.
+Full README preserved at `references/` and `repos/Moh4696__open-3d-skills/README.md`.
 
 <p align="center">
   <picture>

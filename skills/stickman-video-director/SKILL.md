@@ -10,11 +10,11 @@ description: "Use when working with doorlessai/stickman-video-director (explaine
 AI Agent Skill: Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX.
 
 - **GitHub:** `https://github.com/doorlessai/stickman-video-director`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/doorlessai__stickman-video-director`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/stickman-video-director`
+- **Local Repository:** `repos/doorlessai__stickman-video-director` (relative to hub root)
+- **Skill Package:** `skills/stickman-video-director`
 - **Category:** `explainer-video`
 - **Install Status:** `installed`
-- **Python Virtualenv:** `/home/antigravity/motion-skills-hub/venvs/doorlessai__stickman-video-director` (activate or run `/home/antigravity/motion-skills-hub/venvs/doorlessai__stickman-video-director/bin/python`)
+- **Python Virtualenv:** `venvs/doorlessai__stickman-video-director` (activate or run `venvs/doorlessai__stickman-video-director/bin/python`)
 
 ### Installed Manifests & Tooling
 

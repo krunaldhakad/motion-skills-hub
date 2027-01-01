@@ -10,8 +10,8 @@ description: "Use when working with mattpocock/skills (skills-collection) \u2014
 Matt Pocock's engineering agent skills collection from .agents directory.
 
 - **GitHub:** `https://github.com/mattpocock/skills`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/mattpocock__skills`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/mattpocock-skills`
+- **Local Repository:** `repos/mattpocock__skills` (relative to hub root)
+- **Skill Package:** `skills/mattpocock-skills`
 - **Category:** `skills-collection`
 - **Install Status:** `installed`
 
@@ -21,7 +21,7 @@ Matt Pocock's engineering agent skills collection from .agents directory.
 
 ## Included Sub-Skills (41 total)
 
-All original `SKILL.md` files and supporting scripts/references are preserved in `/home/antigravity/motion-skills-hub/skills/mattpocock-skills/subskills/` (and in `/home/antigravity/motion-skills-hub/repos/mattpocock__skills`).
+All original `SKILL.md` files and supporting scripts/references are preserved in `skills/mattpocock-skills/subskills/` (and in `repos/mattpocock__skills`).
 
 Full searchable table of all 41 sub-skills: [references/ALL_SUBSKILLS.md](./references/ALL_SUBSKILLS.md)
 
@@ -73,7 +73,7 @@ Full searchable table of all 41 sub-skills: [references/ALL_SUBSKILLS.md](./refe
 
 ## Repository Guide & Usage Excerpt
 
-Full README preserved at `references/` and `/home/antigravity/motion-skills-hub/repos/mattpocock__skills/README.md`.
+Full README preserved at `references/` and `repos/mattpocock__skills/README.md`.
 
 <p>
   <a href="https://www.aihero.dev/s/skills-newsletter">

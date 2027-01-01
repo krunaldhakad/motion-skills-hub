@@ -10,8 +10,8 @@ description: "Use when working with kubai087/kubai-icons (icons-animation) \u201
 An agent skill that draws animated icons in one consistent style; 5,300+ open-source icons for React, Vue, Svelte, Solid, SwiftUI and SVG.
 
 - **GitHub:** `https://github.com/kubai087/kubai-icons`
-- **Local Repository:** `/home/antigravity/motion-skills-hub/repos/kubai087__kubai-icons`
-- **Skill Package:** `/home/antigravity/motion-skills-hub/skills/kubai-icons`
+- **Local Repository:** `repos/kubai087__kubai-icons` (relative to hub root)
+- **Skill Package:** `skills/kubai-icons`
 - **Category:** `icons-animation`
 - **Install Status:** `installed`
 
